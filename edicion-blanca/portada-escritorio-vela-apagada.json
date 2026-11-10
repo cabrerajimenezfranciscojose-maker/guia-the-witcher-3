@@ -1,0 +1,19 @@
+{
+  "imagen": "edicion-blanca/color/portada-escritorio-vela-apagada.png",
+  "preview": "edicion-blanca/portada-escritorio-vela-apagada-final.png",
+  "cambios": [
+    "Mesa elevada a proporción de escritorio para escribir sentado",
+    "Espacio libre para las piernas bajo el tablero",
+    "Vela apagada, sin llama ni resplandor"
+  ],
+  "conservados": [
+    "Logo oficial como único título",
+    "Libro y vela pequeños",
+    "Sin guantes",
+    "Espadas emblemáticas",
+    "Retrato validado en página 2"
+  ],
+  "metodo": "Edición mediante herramienta integrada de imágenes; logo compuesto en PDF",
+  "instruccion": "Elevar tablero y patas respecto a la silla; apagar la vela conservando su tamaño y el resto de la escena.",
+  "validacion_usuario": "Validada"
+}

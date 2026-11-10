@@ -1,0 +1,975 @@
+[
+  {
+    "origen": 17,
+    "titulo": "1 · Misiones principales",
+    "pagina": 5,
+    "ilustracion": "edicion-blanca/color/apertura-misiones-principales-completa.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 18,
+    "titulo": "Prólogo · Kaer Morhen",
+    "pagina": 6,
+    "ilustracion": "edicion-blanca/color/prologo-kaer-morhen-nuevo.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 21,
+    "titulo": "Lila y grosellas · Huerto Blanco",
+    "pagina": 7,
+    "ilustracion": "edicion-blanca/color/renovada-mision-021.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 22,
+    "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
+    "pagina": 9,
+    "ilustracion": "edicion-blanca/color/renovada-mision-022.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 23,
+    "titulo": "El incidente de Huerto Blanco · Huerto Blanco",
+    "pagina": 11,
+    "ilustracion": "edicion-blanca/color/renovada-mision-023.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 25,
+    "titulo": "Una audiencia con el emperador · Wyzima",
+    "pagina": 13,
+    "ilustracion": "edicion-blanca/color/renovada-mision-025.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 26,
+    "titulo": "Tras los pasos de Ciri · Wyzima",
+    "pagina": 16,
+    "ilustracion": "edicion-blanca/color/renovada-mision-026.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 28,
+    "titulo": "La conexión nilfgaardiana · Velen",
+    "pagina": 17,
+    "ilustracion": "edicion-blanca/color/renovada-mision-028.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 29,
+    "titulo": "El Barón Sanguinario · Velen",
+    "pagina": 19,
+    "ilustracion": "edicion-blanca/color/renovada-mision-029.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 30,
+    "titulo": "La historia de Ciri: El Rey de los Lobos · Velen",
+    "pagina": 21,
+    "ilustracion": "edicion-blanca/color/pagina-030-corregida.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 31,
+    "titulo": "Asuntos familiares — La investigación · Velen",
+    "pagina": 23,
+    "ilustracion": "edicion-blanca/color/renovada-mision-031.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 32,
+    "titulo": "Una princesa en apuros · Velen",
+    "pagina": 25,
+    "ilustracion": "edicion-blanca/color/renovada-mision-032.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 33,
+    "titulo": "Asuntos familiares — La maldición y la doméstica · Velen",
+    "pagina": 27,
+    "ilustracion": "edicion-blanca/color/renovada-mision-033.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 34,
+    "titulo": "Asuntos familiares — El ritual y los testigos · Velen",
+    "pagina": 29,
+    "ilustracion": "edicion-blanca/color/renovada-mision-034.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 35,
+    "titulo": "La historia de Ciri: La carrera · Velen",
+    "pagina": 31,
+    "ilustracion": "edicion-blanca/color/renovada-mision-035.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 36,
+    "titulo": "La persecución de la bruja · Velen",
+    "pagina": 33,
+    "ilustracion": "edicion-blanca/color/renovada-mision-036.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 37,
+    "titulo": "Deambulando en la oscuridad — Los símbolos del mago · Velen",
+    "pagina": 35,
+    "ilustracion": "edicion-blanca/color/renovada-mision-037.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 38,
+    "titulo": "Deambulando en la oscuridad — La Cacería y la salida · Velen",
+    "pagina": 37,
+    "ilustracion": "edicion-blanca/color/renovada-mision-038.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 39,
+    "titulo": "Las Damas del Bosque — El rastro de dulces · Velen",
+    "pagina": 39,
+    "ilustracion": "edicion-blanca/color/renovada-mision-039.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 40,
+    "titulo": "Las Damas del Bosque — El encargo de las Damas · Velen",
+    "pagina": 41,
+    "ilustracion": "edicion-blanca/color/renovada-mision-040.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 41,
+    "titulo": "La Loma de los Susurros · Velen",
+    "pagina": 43,
+    "ilustracion": "edicion-blanca/color/renovada-mision-041.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 42,
+    "titulo": "La historia de Ciri: La huida de la ciénaga · Velen",
+    "pagina": 45,
+    "ilustracion": "edicion-blanca/color/renovada-mision-042.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 43,
+    "titulo": "La historia de Ciri: Desde las sombras · Velen",
+    "pagina": 47,
+    "ilustracion": "edicion-blanca/color/renovada-mision-043.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 45,
+    "titulo": "Las piras de Novigrado · Novigrado",
+    "pagina": 49,
+    "ilustracion": "edicion-blanca/color/renovada-mision-045.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 46,
+    "titulo": "Soñando en Novigrado · Novigrado",
+    "pagina": 51,
+    "ilustracion": "edicion-blanca/color/renovada-mision-046.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 47,
+    "titulo": "Flores rotas · Novigrado",
+    "pagina": 53,
+    "ilustracion": "edicion-blanca/color/renovada-mision-047.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 48,
+    "titulo": "En busca de Bastardo Hijo — Las pistas de la ciudad · Novigrado",
+    "pagina": 55,
+    "ilustracion": "edicion-blanca/color/renovada-mision-048.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 49,
+    "titulo": "En busca de Bastardo Hijo — Roche y Oxenfurt · Novigrado",
+    "pagina": 58,
+    "ilustracion": "edicion-blanca/color/renovada-mision-049.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 50,
+    "titulo": "La historia de Ciri: La visita a Bastardo Hijo · Novigrado",
+    "pagina": 60,
+    "ilustracion": "edicion-blanca/color/renovada-mision-050.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 51,
+    "titulo": "Un favor para Radovid · Novigrado",
+    "pagina": 62,
+    "ilustracion": "edicion-blanca/color/renovada-mision-051.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 52,
+    "titulo": "El tesoro del conde Reuven — El robo y sus huellas · Novigrado",
+    "pagina": 64,
+    "ilustracion": "edicion-blanca/color/renovada-mision-052.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 53,
+    "titulo": "El tesoro del conde Reuven — Menge y las decisiones · Novigrado",
+    "pagina": 66,
+    "ilustracion": "edicion-blanca/color/renovada-mision-053.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 54,
+    "titulo": "Una solución teatral · Novigrado",
+    "pagina": 69,
+    "ilustracion": "edicion-blanca/color/renovada-mision-054.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 55,
+    "titulo": "Poeta bajo presión · Novigrado",
+    "pagina": 71,
+    "ilustracion": "edicion-blanca/color/renovada-mision-055.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 56,
+    "titulo": "La historia de Ciri: A velocidad de vértigo · Novigrado",
+    "pagina": 72,
+    "ilustracion": "edicion-blanca/color/renovada-mision-056.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 58,
+    "titulo": "Destino: Skellige · Skellige",
+    "pagina": 73,
+    "ilustracion": "edicion-blanca/color/renovada-mision-058.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 59,
+    "titulo": "El rey ha muerto: ¡larga vida al rey! · Skellige",
+    "pagina": 75,
+    "ilustracion": "edicion-blanca/color/renovada-mision-059.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 60,
+    "titulo": "Ecos del pasado · Skellige",
+    "pagina": 77,
+    "ilustracion": "edicion-blanca/color/renovada-mision-060.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 61,
+    "titulo": "Desaparecidos · Skellige",
+    "pagina": 78,
+    "ilustracion": "edicion-blanca/color/renovada-mision-061.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 62,
+    "titulo": "El que no tiene nombre · Skellige",
+    "pagina": 79,
+    "ilustracion": "edicion-blanca/color/renovada-mision-062.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 63,
+    "titulo": "La calma antes de la tormenta · Skellige",
+    "pagina": 80,
+    "ilustracion": "edicion-blanca/color/renovada-mision-063.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 64,
+    "titulo": "Un pasajero misterioso · Skellige",
+    "pagina": 81,
+    "ilustracion": "edicion-blanca/color/renovada-mision-064.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 66,
+    "titulo": "Patito feo · Velen",
+    "pagina": 82,
+    "ilustracion": "edicion-blanca/color/renovada-mision-066.png",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 68,
+    "titulo": "Alteraciones · Kaer Morhen",
+    "pagina": 83,
+    "ilustracion": "edicion-blanca/color/pagina-068.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 69,
+    "titulo": "La prueba final · Kaer Morhen",
+    "pagina": 84,
+    "ilustracion": "edicion-blanca/color/pagina-069.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 70,
+    "titulo": "Cebo para un colihendido · Kaer Morhen",
+    "pagina": 86,
+    "ilustracion": "edicion-blanca/color/pagina-070.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 71,
+    "titulo": "No hay sitio como el hogar · Kaer Morhen",
+    "pagina": 87,
+    "ilustracion": "edicion-blanca/color/pagina-071.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 72,
+    "titulo": "Va fail, Elaine · Kaer Morhen",
+    "pagina": 89,
+    "ilustracion": "edicion-blanca/color/pagina-072.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 74,
+    "titulo": "Camaradas de armas: Velen · Velen",
+    "pagina": 90,
+    "ilustracion": "edicion-blanca/color/pagina-074.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 75,
+    "titulo": "Camaradas de armas: Velen · Velen",
+    "pagina": 91,
+    "ilustracion": "edicion-blanca/color/pagina-075.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 77,
+    "titulo": "Camaradas de armas: Novigrado · Novigrado",
+    "pagina": 92,
+    "ilustracion": "edicion-blanca/color/pagina-077.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 79,
+    "titulo": "Camaradas de armas: Skellige · Skellige",
+    "pagina": 93,
+    "ilustracion": "edicion-blanca/color/pagina-079.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 81,
+    "titulo": "Camaradas de armas: Nilfgaard · Wyzima",
+    "pagina": 94,
+    "ilustracion": "edicion-blanca/color/pagina-081-corregida.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 83,
+    "titulo": "La Isla de las Brumas · Isla de las Brumas",
+    "pagina": 95,
+    "ilustracion": "edicion-blanca/color/pagina-083.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 85,
+    "titulo": "La batalla de Kaer Morhen · Kaer Morhen",
+    "pagina": 96,
+    "ilustracion": "edicion-blanca/color/pagina-085.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 86,
+    "titulo": "La batalla de Kaer Morhen · Kaer Morhen",
+    "pagina": 98,
+    "ilustracion": "edicion-blanca/color/pagina-086.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 87,
+    "titulo": "Sangre en el campo de batalla · Kaer Morhen",
+    "pagina": 99,
+    "ilustracion": "edicion-blanca/color/pagina-087.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 89,
+    "titulo": "Montaña Calva · Velen",
+    "pagina": 102,
+    "ilustracion": "edicion-blanca/color/pagina-089.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 90,
+    "titulo": "Montaña Calva · Velen",
+    "pagina": 103,
+    "ilustracion": "edicion-blanca/color/pagina-090.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 92,
+    "titulo": "Preparativos finales · Novigrado",
+    "pagina": 105,
+    "ilustracion": "edicion-blanca/color/pagina-092.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 93,
+    "titulo": "La gran fuga · Novigrado",
+    "pagina": 107,
+    "ilustracion": "edicion-blanca/color/pagina-093.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 94,
+    "titulo": "Agradecimiento · Novigrado",
+    "pagina": 109,
+    "ilustracion": "edicion-blanca/color/pagina-094.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 95,
+    "titulo": "Obviedad aplastante · Novigrado",
+    "pagina": 111,
+    "ilustracion": "edicion-blanca/color/pagina-095.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 96,
+    "titulo": "Un último favor · Novigrado",
+    "pagina": 113,
+    "ilustracion": "edicion-blanca/color/pagina-096.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 97,
+    "titulo": "Tres no son multitud · Novigrado",
+    "pagina": 115,
+    "ilustracion": "edicion-blanca/color/pagina-097.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 99,
+    "titulo": "A través del tiempo y el espacio · Otros mundos",
+    "pagina": 117,
+    "ilustracion": "edicion-blanca/color/pagina-099.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 101,
+    "titulo": "Preparativos de batalla · Skellige",
+    "pagina": 118,
+    "ilustracion": "edicion-blanca/color/pagina-101.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 102,
+    "titulo": "Veni Vidi Vigo · Skellige",
+    "pagina": 119,
+    "ilustracion": "edicion-blanca/color/pagina-102.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 103,
+    "titulo": "La piedra solar · Skellige",
+    "pagina": 120,
+    "ilustracion": "edicion-blanca/color/pagina-103.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 104,
+    "titulo": "La piedra solar · Skellige",
+    "pagina": 121,
+    "ilustracion": "edicion-blanca/color/pagina-104.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 105,
+    "titulo": "Una hija de la vieja sangre · Skellige",
+    "pagina": 122,
+    "ilustracion": "edicion-blanca/color/pagina-105.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 106,
+    "titulo": "La tumba de Skjall · Skellige",
+    "pagina": 124,
+    "ilustracion": "edicion-blanca/color/pagina-106.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 107,
+    "titulo": "Hielo quebradizo · Skellige",
+    "pagina": 125,
+    "ilustracion": "edicion-blanca/color/pagina-107.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 108,
+    "titulo": "Hielo quebradizo · Skellige",
+    "pagina": 126,
+    "ilustracion": "edicion-blanca/color/pagina-108.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 109,
+    "titulo": "Tedd Deireadh, la Era Final · Skellige",
+    "pagina": 127,
+    "ilustracion": "edicion-blanca/color/pagina-109.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 111,
+    "titulo": "Algo termina, algo comienza · Velen",
+    "pagina": 129,
+    "ilustracion": "edicion-blanca/color/pagina-111.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 113,
+    "titulo": "Algo termina, algo comienza · Wyzima",
+    "pagina": 131,
+    "ilustracion": "edicion-blanca/color/pagina-113.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 115,
+    "titulo": "Algo termina, algo comienza · Huerto Blanco",
+    "pagina": 132,
+    "ilustracion": "edicion-blanca/color/pagina-115.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 116,
+    "titulo": "Algo termina, algo comienza · Huerto Blanco",
+    "pagina": 133,
+    "ilustracion": "edicion-blanca/color/pagina-116.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 117,
+    "titulo": "Hearts of Stone",
+    "pagina": 134,
+    "ilustracion": "edicion-blanca/color/pagina-117.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 119,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
+    "pagina": 135,
+    "ilustracion": "edicion-blanca/color/pagina-119.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 120,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
+    "pagina": 136,
+    "ilustracion": "edicion-blanca/color/pagina-120.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 121,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
+    "pagina": 137,
+    "ilustracion": "edicion-blanca/color/pagina-121.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 122,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
+    "pagina": 138,
+    "ilustracion": "edicion-blanca/color/pagina-122.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 123,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt",
+    "pagina": 140,
+    "ilustracion": "edicion-blanca/color/pagina-123.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 124,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt",
+    "pagina": 141,
+    "ilustracion": "edicion-blanca/color/pagina-124.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 125,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt",
+    "pagina": 142,
+    "ilustracion": "edicion-blanca/color/pagina-125.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 126,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
+    "pagina": 143,
+    "ilustracion": "edicion-blanca/color/pagina-126.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 127,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
+    "pagina": 144,
+    "ilustracion": "edicion-blanca/color/pagina-127.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 128,
+    "titulo": "Ábrete, sésamo: Allanamiento de morada · Novigrado y Oxenfurt",
+    "pagina": 145,
+    "ilustracion": "edicion-blanca/color/pagina-128.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 129,
+    "titulo": "Ábrete, sésamo: El ladrón de cajas fuertes · Novigrado y Oxenfurt",
+    "pagina": 146,
+    "ilustracion": "edicion-blanca/color/pagina-129.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 130,
+    "titulo": "Ábrete, sésamo: Condimentos de brujo · Novigrado y Oxenfurt",
+    "pagina": 148,
+    "ilustracion": "edicion-blanca/color/pagina-130.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 131,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
+    "pagina": 150,
+    "ilustracion": "edicion-blanca/color/pagina-131.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 132,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
+    "pagina": 151,
+    "ilustracion": "edicion-blanca/color/pagina-132.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 133,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
+    "pagina": 153,
+    "ilustracion": "edicion-blanca/color/pagina-133.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 134,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
+    "pagina": 154,
+    "ilustracion": "edicion-blanca/color/pagina-134.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 135,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
+    "pagina": 155,
+    "ilustracion": "edicion-blanca/color/pagina-135.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 136,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
+    "pagina": 156,
+    "ilustracion": "edicion-blanca/color/pagina-136.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 137,
+    "titulo": "Quien siembra vientos... · Novigrado y Oxenfurt",
+    "pagina": 158,
+    "ilustracion": "edicion-blanca/color/pagina-137.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 139,
+    "titulo": "Quien siembra vientos... · Velen",
+    "pagina": 159,
+    "ilustracion": "edicion-blanca/color/pagina-139.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 140,
+    "titulo": "Quien siembra vientos... · Velen",
+    "pagina": 161,
+    "ilustracion": "edicion-blanca/color/pagina-140.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 141,
+    "titulo": "Quien siembra vientos... · Velen",
+    "pagina": 163,
+    "ilustracion": "edicion-blanca/color/pagina-141.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 142,
+    "titulo": "Blood and Wine",
+    "pagina": 164,
+    "ilustracion": "edicion-blanca/color/pagina-142.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 144,
+    "titulo": "Embajadores de la tierra del vino · Velen",
+    "pagina": 165,
+    "ilustracion": "edicion-blanca/color/pagina-144.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 146,
+    "titulo": "La bestia de Toussaint · Toussaint",
+    "pagina": 167,
+    "ilustracion": "edicion-blanca/color/pagina-146.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 147,
+    "titulo": "La bestia de Toussaint · Toussaint",
+    "pagina": 168,
+    "ilustracion": "edicion-blanca/color/pagina-147.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 148,
+    "titulo": "La bestia de Toussaint · Toussaint",
+    "pagina": 169,
+    "ilustracion": "edicion-blanca/color/pagina-148.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 149,
+    "titulo": "La bestia de Toussaint · Toussaint",
+    "pagina": 170,
+    "ilustracion": "edicion-blanca/color/pagina-149.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 150,
+    "titulo": "La bestia de Toussaint · Toussaint",
+    "pagina": 172,
+    "ilustracion": "edicion-blanca/color/pagina-150.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 151,
+    "titulo": "Regueros de sangre · Toussaint",
+    "pagina": 173,
+    "ilustracion": "edicion-blanca/color/pagina-151.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 152,
+    "titulo": "Pasar el trance · Toussaint",
+    "pagina": 174,
+    "ilustracion": "edicion-blanca/color/pagina-152.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 153,
+    "titulo": "Pasar el trance · Toussaint",
+    "pagina": 175,
+    "ilustracion": "edicion-blanca/color/pagina-153.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 154,
+    "titulo": "Pasar el trance · Toussaint",
+    "pagina": 177,
+    "ilustracion": "edicion-blanca/color/pagina-154.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 155,
+    "titulo": "Dime quién te limpia las botas y te diré quién eres · Toussaint",
+    "pagina": 178,
+    "ilustracion": "edicion-blanca/color/pagina-155.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 156,
+    "titulo": "El vino es sagrado · Toussaint",
+    "pagina": 179,
+    "ilustracion": "edicion-blanca/color/pagina-156.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 157,
+    "titulo": "El vino es sagrado · Toussaint",
+    "pagina": 180,
+    "ilustracion": "edicion-blanca/color/pagina-157.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 158,
+    "titulo": "El hombre de Cintra · Toussaint",
+    "pagina": 181,
+    "ilustracion": "edicion-blanca/color/pagina-158.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 159,
+    "titulo": "El hombre de Cintra · Toussaint",
+    "pagina": 182,
+    "ilustracion": "edicion-blanca/color/pagina-159.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 160,
+    "titulo": "La toma del castillo · Toussaint",
+    "pagina": 183,
+    "ilustracion": "edicion-blanca/color/pagina-160.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 161,
+    "titulo": "La toma del castillo · Toussaint",
+    "pagina": 185,
+    "ilustracion": "edicion-blanca/color/pagina-161.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 162,
+    "titulo": "La noche de los colmillos largos · Toussaint",
+    "pagina": 186,
+    "ilustracion": "edicion-blanca/color/pagina-162.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 163,
+    "titulo": "La noche de los colmillos largos · Toussaint",
+    "pagina": 188,
+    "ilustracion": "edicion-blanca/color/pagina-163.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 164,
+    "titulo": "La noche de los colmillos largos · Toussaint",
+    "pagina": 189,
+    "ilustracion": "edicion-blanca/color/pagina-164.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 166,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas",
+    "pagina": 190,
+    "ilustracion": "edicion-blanca/color/pagina-166.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 167,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas",
+    "pagina": 191,
+    "ilustracion": "edicion-blanca/color/pagina-167.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 168,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas",
+    "pagina": 193,
+    "ilustracion": "edicion-blanca/color/pagina-168.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 170,
+    "titulo": "Sangre fácil · Toussaint",
+    "pagina": 195,
+    "ilustracion": "edicion-blanca/color/pagina-170.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 171,
+    "titulo": "Sangre fácil · Toussaint",
+    "pagina": 196,
+    "ilustracion": "edicion-blanca/color/pagina-171.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 172,
+    "titulo": "De lo antiguo y lo oculto · Toussaint",
+    "pagina": 197,
+    "ilustracion": "edicion-blanca/color/pagina-172.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 173,
+    "titulo": "De lo antiguo y lo oculto · Toussaint",
+    "pagina": 198,
+    "ilustracion": "edicion-blanca/color/pagina-173.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 174,
+    "titulo": "Tesham Mutna · Toussaint",
+    "pagina": 199,
+    "ilustracion": "edicion-blanca/color/pagina-174.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 175,
+    "titulo": "Tesham Mutna · Toussaint",
+    "pagina": 201,
+    "ilustracion": "edicion-blanca/color/pagina-175.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 176,
+    "titulo": "Pompa y extraña circunstancia · Toussaint",
+    "pagina": 202,
+    "ilustracion": "edicion-blanca/color/pagina-176.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 177,
+    "titulo": "Pompa y extraña circunstancia · Toussaint",
+    "pagina": 203,
+    "ilustracion": "edicion-blanca/color/pagina-177.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 178,
+    "titulo": "Pompa y extraña circunstancia · Toussaint",
+    "pagina": 205,
+    "ilustracion": "edicion-blanca/color/pagina-178.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 179,
+    "titulo": "Pompa y extraña circunstancia · Toussaint",
+    "pagina": 206,
+    "ilustracion": "edicion-blanca/color/pagina-179.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 180,
+    "titulo": "Las arpilleras son las nuevas rayas · Toussaint",
+    "pagina": 207,
+    "ilustracion": "edicion-blanca/color/pagina-180.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 181,
+    "titulo": "Las arpilleras son las nuevas rayas · Toussaint",
+    "pagina": 208,
+    "ilustracion": "edicion-blanca/color/pagina-181.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  },
+  {
+    "origen": 182,
+    "titulo": "Por muy humilde que sea... · Toussaint",
+    "pagina": 210,
+    "ilustracion": "edicion-blanca/color/pagina-182.jpg",
+    "formato": "Fondo a toda pagina; aclarado difuminado detras del texto y el folio"
+  }
+]

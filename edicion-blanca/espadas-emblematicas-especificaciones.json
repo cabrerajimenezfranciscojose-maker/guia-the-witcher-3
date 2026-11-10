@@ -1,0 +1,10 @@
+{
+  "imagen": "edicion-blanca/color/portada-espadas-emblematicas-geralt.png",
+  "metodo": "Edición con la herramienta de generación de imágenes integrada, usando la portada anterior y dos referencias oficiales.",
+  "prompt_resumen": "Sustituir únicamente las dos espadas junto a la mesa por las de Geralt de The Witcher 3, copiando las referencias de las réplicas oficiales: izquierda plata, mango negro, pomo de lobos, guarda angular hacia la hoja y grabados; derecha acero, mango marrón, pomo facetado, guarda recta retorcida y doble acanaladura. Conservar toda la escena y a Geralt sin espadas en la espalda.",
+  "referencias": [
+    "https://ravenforge.com/products/geralts-silver-sword-the-witcher",
+    "https://ravenforge.com/products/geralts-steel-sword-the-witcher"
+  ],
+  "revisión": "Portada integrada a página completa; logo oficial y títulos conservados."
+}

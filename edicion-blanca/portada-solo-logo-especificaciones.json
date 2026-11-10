@@ -1,0 +1,16 @@
+{
+  "imagen": "edicion-blanca/color/portada-mesa-alta-libro-vela-reducidos.png",
+  "preview": "edicion-blanca/portada-solo-logo-final.png",
+  "texto_portada": "Únicamente el logo oficial del videojuego",
+  "eliminados": [
+    "El diario de Geralt de Rivia",
+    "Nube del título",
+    "El Carnicero de Blaviken"
+  ],
+  "conservados": [
+    "Mesa elevada",
+    "Libro y vela reducidos",
+    "Sin guantes",
+    "Espadas emblemáticas de Geralt"
+  ]
+}

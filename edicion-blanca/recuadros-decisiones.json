@@ -1,0 +1,2168 @@
+{
+  "25": [
+    {
+      "tema": "El pasado de Letho",
+      "opciones": [
+        {
+          "respuesta": "Indicar que Letho sigue vivo al simular The Witcher 2.",
+          "consecuencia": "Permite encontrarlo en Fantasmas del pasado. Su presencia depende también de haber activado la simulación o importado una partida compatible."
+        },
+        {
+          "respuesta": "Indicar que Letho murió.",
+          "consecuencia": "Letho no aparece en Fantasmas del pasado."
+        }
+      ]
+    }
+  ],
+  "29": [
+    {
+      "tema": "La entrada a Percha del Cuervo",
+      "opciones": [
+        {
+          "respuesta": "Evitar matar a los hombres del Barón en la posada.",
+          "consecuencia": "La recepción en la fortaleza permite el acceso normal."
+        },
+        {
+          "respuesta": "Haber matado a los hombres de la posada.",
+          "consecuencia": "Los guardias bloquean la entrada. Debo acceder por la cueva bajo la fortaleza; la investigación de Ciri continúa."
+        }
+      ]
+    }
+  ],
+  "33": [
+    {
+      "tema": "La malograda",
+      "opciones": [
+        {
+          "respuesta": "Intentar levantar la maldición y calmarla con Axii.",
+          "consecuencia": "Protejo al Barón durante el traslado, entierro a la criatura y sigo a la doméstica hasta el pescador."
+        },
+        {
+          "respuesta": "Atacar a la malograda, o no conseguir calmarla.",
+          "consecuencia": "Combato, recojo su sangre y realizo el ritual del conjurador. La pista también conduce al pescador."
+        }
+      ]
+    }
+  ],
+  "36": [
+    {
+      "tema": "Las indicaciones hacia la bruja",
+      "opciones": [
+        {
+          "respuesta": "Pagar al marido de la campesina.",
+          "consecuencia": "Obtengo indicaciones a cambio de coronas."
+        },
+        {
+          "respuesta": "Persuadirlo con Axii, si tengo la habilidad necesaria.",
+          "consecuencia": "Obtengo las indicaciones sin pagar."
+        },
+        {
+          "respuesta": "Investigar los otros testimonios o buscar la cabaña.",
+          "consecuencia": "Puedo llegar a Keira por otra ruta; no es obligatorio resolver esta conversación de una sola manera."
+        }
+      ]
+    }
+  ],
+  "39": [
+    {
+      "tema": "Distraer a la anciana",
+      "opciones": [
+        {
+          "respuesta": "Dar dulces a los niños.",
+          "consecuencia": "Los pequeños distraen a la anciana y puedo hablar con Travik."
+        },
+        {
+          "respuesta": "Jugar al escondite y encontrar a todos los niños.",
+          "consecuencia": "Consigo la misma ayuda sin entregar dulces."
+        }
+      ]
+    }
+  ],
+  "41": [
+    {
+      "tema": "El espíritu de la loma",
+      "opciones": [
+        {
+          "respuesta": "Liberar al espíritu durante el encargo de Las Damas del Bosque.",
+          "consecuencia": "Salva a los huérfanos del cenagal y arrasa Madriguera. Las Moiras castigan a Anna con una maldición; su muerte posterior lleva al suicidio del Barón."
+        },
+        {
+          "respuesta": "Destruir al espíritu o engañarlo durante el ritual.",
+          "consecuencia": "Madriguera se salva del espíritu; los huérfanos no se salvan de las Moiras. Anna queda trastornada y el Barón puede llevársela en busca de tratamiento."
+        }
+      ],
+      "condicion": "Estas consecuencias corresponden a la ruta normal iniciada por Las Damas del Bosque. Liberar al espíritu antes de recibir el encargo altera las condiciones; no equivale a salvar a todos."
+    }
+  ],
+  "46": [
+    {
+      "tema": "Sarah y la casa",
+      "opciones": [
+        {
+          "respuesta": "Pactar con Sarah y permitir que se quede.",
+          "consecuencia": "Despierta a Corinne. Más adelante puedo comprobar la convivencia de ambas en Casa encantada."
+        },
+        {
+          "respuesta": "Expulsar a Sarah quemando bardana en el horno.",
+          "consecuencia": "Corinne despierta y Sarah abandona la casa. La investigación de Jaskier continúa por ambas rutas. Más adelante puedo encontrar a Sarah junto a Johnny."
+        }
+      ]
+    }
+  ],
+  "48": [
+    {
+      "tema": "La investigación de Bastardo",
+      "opciones": [
+        {
+          "respuesta": "Infiltrarme en el casino o la arena.",
+          "consecuencia": "Investigo por mi cuenta y reúno las pruebas que conducen a la siguiente pista."
+        },
+        {
+          "respuesta": "Aceptar el apoyo de Sacabuche.",
+          "consecuencia": "Entro con los enanos y resuelvo las localizaciones mediante el asalto. La búsqueda principal puede continuar."
+        }
+      ]
+    }
+  ],
+  "49": [
+    {
+      "tema": "El destino de Bastardo Hijo",
+      "opciones": [
+        {
+          "respuesta": "Matar a Bastardo Hijo.",
+          "consecuencia": "Dudu acaba ocupando su identidad y transforma sus negocios. La búsqueda de Ciri continúa."
+        },
+        {
+          "respuesta": "Perdonarle la vida.",
+          "consecuencia": "Pierde su poder y acaba en la miseria; volveré a ver las consecuencias más adelante."
+        }
+      ]
+    }
+  ],
+  "54": [
+    {
+      "tema": "El género de la representación",
+      "opciones": [
+        {
+          "respuesta": "Elegir comedia.",
+          "consecuencia": "La función evita la pelea final con los espectadores."
+        },
+        {
+          "respuesta": "Elegir drama.",
+          "consecuencia": "La representación puede terminar en pelea. El plan para encontrar a Dudu sigue adelante."
+        }
+      ]
+    }
+  ],
+  "58": [
+    {
+      "tema": "La disputa con Steingrim",
+      "opciones": [
+        {
+          "respuesta": "Responder con calma.",
+          "consecuencia": "Evito la pelea y continúo hacia Yennefer."
+        },
+        {
+          "respuesta": "Darle una lección usando solo los puños.",
+          "consecuencia": "Resuelvo la disputa sin convertirla en un enfrentamiento de espadas."
+        },
+        {
+          "respuesta": "Desenvainar y combatir con armas.",
+          "consecuencia": "La pelea puede ser mortal y perderé la posibilidad de reencontrarlo vivo."
+        }
+      ]
+    }
+  ],
+  "59": [
+    {
+      "tema": "La huida del laboratorio de Ermion",
+      "opciones": [
+        {
+          "respuesta": "Expresar que quiero besar a Yennefer y continuar el acercamiento.",
+          "consecuencia": "Nos trasladamos a su habitación y puedo compartir un encuentro íntimo."
+        },
+        {
+          "respuesta": "Advertir que nos estamos asfixiando.",
+          "consecuencia": "Regresamos al velatorio. Ambas rutas permiten continuar la historia."
+        }
+      ]
+    }
+  ],
+  "69": [
+    {
+      "tema": "El gigante dormido",
+      "opciones": [
+        {
+          "respuesta": "Pasar sin despertar al Viejo Punta de Lanza.",
+          "consecuencia": "Evito el combate y continúo con Lambert."
+        },
+        {
+          "respuesta": "Despertarlo o decidir combatir.",
+          "consecuencia": "Debo derrotar al gigante para seguir por esa ruta."
+        }
+      ]
+    }
+  ],
+  "85": [
+    {
+      "tema": "Preparación del laboratorio",
+      "opciones": [
+        {
+          "respuesta": "Preparar pociones.",
+          "consecuencia": "Recibo recursos consumibles para la defensa."
+        },
+        {
+          "respuesta": "Preparar trampas de brujo.",
+          "consecuencia": "Las trampas dañan a los asaltantes en los patios."
+        }
+      ]
+    },
+    {
+      "tema": "Preparación del taller",
+      "opciones": [
+        {
+          "respuesta": "Reparar el muro.",
+          "consecuencia": "Reduzco las oleadas enemigas de la fase final."
+        },
+        {
+          "respuesta": "Despejar la armería.",
+          "consecuencia": "Obtengo una espada de plata y mejoro el armamento de los brujos. Ninguna preparación permite salvar a Vesemir."
+        }
+      ]
+    }
+  ],
+  "87": [
+    {
+      "tema": "Animar a Ciri",
+      "opciones": [
+        {
+          "respuesta": "Proponer una distracción y jugar a las bolas de nieve.",
+          "consecuencia": "Cuenta como apoyo positivo a su confianza. Ganar o perder la pelea de nieve no cambia ese efecto."
+        },
+        {
+          "respuesta": "Intentar consolarla bebiendo.",
+          "consecuencia": "Cuenta como una decisión negativa para su confianza. Una elección aislada no determina todo su final."
+        }
+      ]
+    },
+    {
+      "tema": "La visita a Emhyr",
+      "opciones": [
+        {
+          "respuesta": "Ir primero a Wyzima con Ciri.",
+          "consecuencia": "Abro una condición necesaria para el final de emperatriz; además deben cumplirse la supervivencia de Ciri y el resultado político adecuado."
+        },
+        {
+          "respuesta": "Viajar directamente a Montaña Calva.",
+          "consecuencia": "No se cumple la visita necesaria para el final de emperatriz. Su supervivencia sigue dependiendo de las decisiones de confianza."
+        }
+      ]
+    },
+    {
+      "tema": "El pago del emperador",
+      "opciones": [
+        {
+          "respuesta": "Rechazar el dinero por encontrar a Ciri.",
+          "consecuencia": "Refuerzo su confianza: cuenta como una decisión positiva."
+        },
+        {
+          "respuesta": "Aceptar el dinero.",
+          "consecuencia": "Ciri siente que he cobrado por llevarla ante su padre: cuenta como una decisión negativa."
+        }
+      ]
+    }
+  ],
+  "92": [
+    {
+      "tema": "La reunión de Ciri con las hechiceras",
+      "opciones": [
+        {
+          "respuesta": "Confiar en Ciri y dejarla entrar sola.",
+          "consecuencia": "Cuenta como una decisión positiva para su desenlace."
+        },
+        {
+          "respuesta": "Entrar con ella y hablar en su nombre.",
+          "consecuencia": "Cuenta como una decisión negativa. El resultado se acumula con las otras elecciones sobre su confianza."
+        }
+      ]
+    }
+  ],
+  "105": [
+    {
+      "tema": "El laboratorio de Avallac’h",
+      "opciones": [
+        {
+          "respuesta": "Adelante: permitir que Ciri destroce el laboratorio.",
+          "consecuencia": "Cuenta favorablemente para su confianza."
+        },
+        {
+          "respuesta": "Tranquilízate: frenar su desahogo.",
+          "consecuencia": "Cuenta desfavorablemente."
+        }
+      ]
+    },
+    {
+      "tema": "La despedida de Skjall",
+      "opciones": [
+        {
+          "respuesta": "Sí, iré contigo: acompañarla a la tumba de Skjall.",
+          "consecuencia": "Abro La tumba de Skjall y sumo una decisión favorable. Las respuestas posteriores a los vecinos no añaden otro punto."
+        },
+        {
+          "respuesta": "No hay tiempo: rechazar la visita.",
+          "consecuencia": "La visita no se realiza y la decisión cuenta desfavorablemente."
+        }
+      ]
+    }
+  ],
+  "129": [
+    {
+      "tema": "El especialista de la cámara",
+      "opciones": [
+        {
+          "respuesta": "Reclutar a Casimir.",
+          "consecuencia": "Durante el asalto usa explosivos, provoca el combate de la negociación y destruye la trampa. En la disputa de los Borsodi apoya a Ewald."
+        },
+        {
+          "respuesta": "Reclutar a Quinto.",
+          "consecuencia": "Puedo ganar tiempo mediante la negociación con los soldados; después debo superar la trampa del foso. En la disputa apoya a Horst."
+        }
+      ]
+    }
+  ],
+  "136": [
+    {
+      "tema": "La rosa de Iris",
+      "opciones": [
+        {
+          "respuesta": "Llevarme la rosa.",
+          "consecuencia": "Iris abandona ese mundo y el gato y el perro quedan libres. La flor sirve para cumplir el deseo de Olgierd."
+        },
+        {
+          "respuesta": "Dejar la rosa con Iris.",
+          "consecuencia": "Ese mundo y sus habitantes permanecen. Recojo del cuadro la imagen de Iris con la rosa, que también permite cumplir el deseo."
+        }
+      ]
+    }
+  ],
+  "139": [
+    {
+      "tema": "El pacto de O’Dimm",
+      "opciones": [
+        {
+          "respuesta": "Investigar previamente con Shani y el profesor e intervenir por Olgierd.",
+          "consecuencia": "Puedo desafiar a O’Dimm. Si resuelvo el acertijo a tiempo, Olgierd sobrevive y me entrega la espada Iris. Si fracaso, pierdo el desafío y mi vida. La clave está en el reflejo del agua. Llego a la fuente y uso Aard para liberarla. Al vencer, desaparece la marca."
+        },
+        {
+          "respuesta": "Dejar que O’Dimm cobre el alma.",
+          "consecuencia": "Olgierd muere. O’Dimm retira la marca y ofrece una recompensa; esta ruta excluye recibir Iris de Olgierd."
+        }
+      ]
+    }
+  ],
+  "153": [
+    {
+      "tema": "La maldición de la criatura manchada",
+      "opciones": [
+        {
+          "respuesta": "Investigar las pistas, compartir la comida y comer sin cucharas.",
+          "consecuencia": "Rompo la maldición y recupero a Marlene. La llevo a Corvo Bianco y obtengo lo necesario para Regis."
+        },
+        {
+          "respuesta": "Comer usando o intercambiando las cucharas.",
+          "consecuencia": "No rompo la maldición. Conservo una muestra del brebaje y puedo continuar sin matar a la criatura."
+        },
+        {
+          "respuesta": "Atacar y matar a la criatura.",
+          "consecuencia": "Obtengo la glándula salival para Regis, pero Marlene no puede ser rescatada."
+        }
+      ]
+    }
+  ],
+  "162": [
+    {
+      "tema": "La ruta durante el ataque a Beauclair",
+      "opciones": [
+        {
+          "respuesta": "Buscar a Syanna y entrar en el libro del País de las Mil Fábulas.",
+          "consecuencia": "Sigo la ruta de los cuentos. Puedo conseguir el lazo y preparar la reconciliación de las hermanas; entrar en el libro cierra la visita al Anciano."
+        },
+        {
+          "respuesta": "Seguir a Orianna, mantener esa decisión ante Regis y entrar en la cueva del Anciano.",
+          "consecuencia": "Sigo De lo antiguo y lo oculto. Ya no puedo visitar los cuentos ni preparar la reconciliación por esa ruta."
+        }
+      ]
+    }
+  ],
+  "167": [
+    {
+      "tema": "El lazo de Syanna",
+      "opciones": [
+        {
+          "respuesta": "Comprar el lazo a la vendedora o ganarlo al gwynt.",
+          "consecuencia": "Syanna lo recibe y queda protegida frente al ataque de Dettlaff en Tesham Mutna. Debo combatir a Dettlaff."
+        },
+        {
+          "respuesta": "Abandonar los cuentos sin conseguir el lazo.",
+          "consecuencia": "Syanna queda expuesta y Dettlaff la mata en Tesham Mutna. Geralt acaba encarcelado por ese desenlace."
+        }
+      ]
+    }
+  ],
+  "168": [
+    {
+      "tema": "El acercamiento de Syanna",
+      "opciones": [
+        {
+          "respuesta": "Aceptar el encuentro íntimo.",
+          "consecuencia": "Se desarrolla el romance opcional; por sí solo no decide el final de la expansión."
+        },
+        {
+          "respuesta": "Rechazarlo.",
+          "consecuencia": "Continúo el recorrido sin romance. El lazo y las otras decisiones mantienen sus propios efectos."
+        }
+      ]
+    }
+  ],
+  "174": [
+    {
+      "tema": "Dettlaff después de la muerte de Syanna",
+      "opciones": [
+        {
+          "respuesta": "Dejar marchar a Dettlaff cuando Syanna ha muerto por no llevar el lazo.",
+          "consecuencia": "Evito su combate final, pero Geralt es encarcelado por la muerte de Syanna."
+        },
+        {
+          "respuesta": "Decidir combatirlo en esa misma situación.",
+          "consecuencia": "Debo vencerlo y Regis interviene para acabar con él. La muerte de Syanna sigue conduciendo a la prisión."
+        }
+      ]
+    }
+  ],
+  "177": [
+    {
+      "tema": "La reconciliación de las hermanas",
+      "opciones": [
+        {
+          "respuesta": "Haber leído el diario, escuchado a Syanna y conseguido el lazo; investigar la quinta víctima y animarla a perdonar a Anna.",
+          "consecuencia": "Mantengo abierta la reconciliación y el final en que ambas hermanas sobreviven. Debo completar ese camino antes de iniciar la ceremonia. Durante la ceremonia, cuando Anna pida mi parecer, respondo con comprensión hacia el dolor de Syanna."
+        },
+        {
+          "respuesta": "Omitir las condiciones o rechazar la posibilidad de perdón.",
+          "consecuencia": "No preparo la reconciliación. Syanna puede matar a Anna durante la ceremonia y Damien mata a Syanna. Advertir a Damien no sustituye los requisitos."
+        },
+        {
+          "respuesta": "Llegar por la ruta del Anciano Oculto.",
+          "consecuencia": "La reconciliación no está disponible por esa ruta; investigar la quinta víctima no basta para cambiarlo."
+        }
+      ]
+    }
+  ],
+  "189": [
+    {
+      "tema": "El incendiario",
+      "opciones": [
+        {
+          "respuesta": "Entregar al culpable al herrero.",
+          "consecuencia": "Los nilfgaardianos se hacen cargo de él y lo ejecutan."
+        },
+        {
+          "respuesta": "Aceptar su soborno y ocultar que lo encontré.",
+          "consecuencia": "El incendiario queda libre y regreso al herrero sin entregarlo."
+        }
+      ]
+    }
+  ],
+  "196": [
+    {
+      "tema": "Anabelle y Graham",
+      "opciones": [
+        {
+          "respuesta": "Llevar los restos de Anabelle a Graham.",
+          "consecuencia": "Libero a la doncella de la peste; Graham muere y la maldición se extiende fuera de la torre."
+        },
+        {
+          "respuesta": "Rechazar el traslado, descubrir el engaño y llevar a Graham a la torre.",
+          "consecuencia": "Graham acepta besar a Anabelle y muere, pero la maldición queda levantada. No existe una ruta que salve a ambos amantes."
+        }
+      ]
+    }
+  ],
+  "197": [
+    {
+      "tema": "La cena con Keira",
+      "opciones": [
+        {
+          "respuesta": "Aceptar su acercamiento.",
+          "consecuencia": "Puedo compartir el encuentro íntimo. El hechizo me duerme y la historia continúa hacia la torre."
+        },
+        {
+          "respuesta": "Rechazarlo o preferir mirar las estrellas.",
+          "consecuencia": "No hay encuentro íntimo; también termino dormido. Esta elección no determina por sí sola el destino de Keira."
+        }
+      ]
+    }
+  ],
+  "198": [
+    {
+      "tema": "El futuro de Keira",
+      "opciones": [
+        {
+          "respuesta": "Explicar que ir a Radovid sería un suicidio y ofrecerle refugio en Kaer Morhen.",
+          "consecuencia": "Keira sobrevive y puede ayudar en la defensa. Después puedo pedirle las notas sin matarla. Después puede partir con Lambert."
+        },
+        {
+          "respuesta": "Permitir que vaya a negociar con Radovid.",
+          "consecuencia": "Radovid la hace ejecutar."
+        },
+        {
+          "respuesta": "Amenazarla e impedir por la fuerza que se lleve las notas.",
+          "consecuencia": "La discusión termina en combate; debo matarla y no estará en Kaer Morhen."
+        }
+      ]
+    }
+  ],
+  "200": [
+    {
+      "tema": "La investigación de Hanna",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la propuesta de Margaret y abandonar la búsqueda.",
+          "consecuencia": "Regreso a Niellen y cierro el encargo sin resolver toda la verdad."
+        },
+        {
+          "respuesta": "Continuar la investigación e impedir que Niellen mate a Margaret.",
+          "consecuencia": "Debo matar a Niellen; Margaret sobrevive."
+        },
+        {
+          "respuesta": "Continuar y permitir la venganza de Niellen.",
+          "consecuencia": "Margaret muere. Después Niellen pide que termine con su sufrimiento."
+        }
+      ]
+    }
+  ],
+  "201": [
+    {
+      "tema": "El Supremo",
+      "opciones": [
+        {
+          "respuesta": "Amenazar al silvano para que acepte ofrendas humildes.",
+          "consecuencia": "Los campesinos pueden mantener el culto con una exigencia menor."
+        },
+        {
+          "respuesta": "Permitir que siga exigiendo las mismas ofrendas.",
+          "consecuencia": "Los campesinos conservan la carga anterior."
+        },
+        {
+          "respuesta": "Matar al silvano.",
+          "consecuencia": "Termino sus exigencias mediante el combate."
+        },
+        {
+          "respuesta": "Dejarlo vivo y revelar a los campesinos la entrada del sótano.",
+          "consecuencia": "La visita posterior muestra a los campesinos muertos. No es una salida inocua."
+        }
+      ]
+    }
+  ],
+  "207": [
+    {
+      "tema": "Los muñecos de Anna",
+      "opciones": [
+        {
+          "respuesta": "Escoger el muñeco con malva real, si Anna está maldita.",
+          "consecuencia": "Recupera su aspecto humano y puede despedirse, pero muere. Después el Barón se suicida."
+        },
+        {
+          "respuesta": "Escoger cualquiera de los otros muñecos.",
+          "consecuencia": "Anna muere quemada. Ningún muñeco salva su vida en esta rama."
+        }
+      ]
+    }
+  ],
+  "214": [
+    {
+      "tema": "La elfa en la cabaña",
+      "opciones": [
+        {
+          "respuesta": "Intervenir a tiempo y abrir la salida tras vencer a los bandidos.",
+          "consecuencia": "Puedo rescatar a la elfa del incendio."
+        },
+        {
+          "respuesta": "Abandonarla o tardar demasiado.",
+          "consecuencia": "El incendio la mata; no podré rescatarla después."
+        }
+      ]
+    }
+  ],
+  "220": [
+    {
+      "tema": "El trol del fuerte",
+      "opciones": [
+        {
+          "respuesta": "Ayudarlo y comprar la pintura.",
+          "consecuencia": "Completo el encargo por la vía pacífica; puedo pintar yo o dejar que pinte él."
+        },
+        {
+          "respuesta": "Atacarlo.",
+          "consecuencia": "Resuelvo el encuentro mediante su muerte y renuncio a la solución de la pintura."
+        }
+      ]
+    }
+  ],
+  "230": [
+    {
+      "tema": "Los acosadores de Rosa",
+      "opciones": [
+        {
+          "respuesta": "Pagar para que se marchen.",
+          "consecuencia": "Protejo a Rosa a cambio de coronas."
+        },
+        {
+          "respuesta": "Usar Axii, si la opción está disponible.",
+          "consecuencia": "Los aparto sin pagar ni combatir."
+        },
+        {
+          "respuesta": "Enfrentarme a ellos.",
+          "consecuencia": "Debo vencerlos antes de hablar con Rosa."
+        }
+      ]
+    }
+  ],
+  "234": [
+    {
+      "tema": "El vampiro de la tumba",
+      "opciones": [
+        {
+          "respuesta": "Respetar su petición y dejarlo dormir.",
+          "consecuencia": "Evito el combate."
+        },
+        {
+          "respuesta": "Volver a despertarlo.",
+          "consecuencia": "El vampiro se vuelve hostil y debo combatirlo."
+        }
+      ]
+    }
+  ],
+  "246": [
+    {
+      "tema": "La relación con Triss",
+      "opciones": [
+        {
+          "respuesta": "Besarla en la fuente durante la fiesta.",
+          "consecuencia": "Cumplo una condición del romance, que debo confirmar después en Ahora o nunca."
+        },
+        {
+          "respuesta": "Dejar pasar el beso.",
+          "consecuencia": "No cumplo esa condición. La búsqueda de los magos puede continuar."
+        }
+      ]
+    }
+  ],
+  "247": [
+    {
+      "tema": "Berthold, Anisse y Olivier",
+      "opciones": [
+        {
+          "respuesta": "Buscar primero a Berthold y Anisse.",
+          "consecuencia": "Puedo rescatar a los dos magos, pero Olivier muere antes de que lleguemos a la posada."
+        },
+        {
+          "respuesta": "Ir directamente al Martín Pescador.",
+          "consecuencia": "Olivier sobrevive; renuncio al rescate de Berthold y Anisse."
+        }
+      ]
+    }
+  ],
+  "249": [
+    {
+      "tema": "La despedida de Triss",
+      "opciones": [
+        {
+          "respuesta": "Con los requisitos previos cumplidos, pedirle que se quede y declararle mi amor.",
+          "consecuencia": "Triss regresa y se consolida el romance."
+        },
+        {
+          "respuesta": "Despedirme o no cumplir los requisitos del romance.",
+          "consecuencia": "Triss parte hacia Kovir. La evacuación puede completarse igualmente."
+        }
+      ]
+    }
+  ],
+  "253": [
+    {
+      "tema": "El soldado superviviente",
+      "opciones": [
+        {
+          "respuesta": "Apoyar a Roche y perdonarlo.",
+          "consecuencia": "El soldado vive; la misión termina."
+        },
+        {
+          "respuesta": "Apoyar a Veo y permitir su muerte.",
+          "consecuencia": "El soldado muere; la misión también termina."
+        }
+      ]
+    }
+  ],
+  "260": [
+    {
+      "tema": "Bertram y Caperucita",
+      "opciones": [
+        {
+          "respuesta": "Dejar que Caperucita actúe.",
+          "consecuencia": "Mata a Bertram y me paga; evito combatir contra su banda."
+        },
+        {
+          "respuesta": "Proteger a Bertram y exigir que se marchen.",
+          "consecuencia": "Caperucita se transforma en licántropo. Debo vencerla junto a su banda y volver con el regidor."
+        }
+      ]
+    }
+  ],
+  "261": [
+    {
+      "tema": "La yegua entre los elfos",
+      "opciones": [
+        {
+          "respuesta": "Pagar cien coronas.",
+          "consecuencia": "Recupero la yegua por una vía pacífica."
+        },
+        {
+          "respuesta": "Usar Axii con Engaño de nivel dos.",
+          "consecuencia": "Recupero la yegua sin pagar."
+        },
+        {
+          "respuesta": "Combatir.",
+          "consecuencia": "Recupero el animal tras vencer a los elfos."
+        },
+        {
+          "respuesta": "Permitir que los elfos se queden con los animales.",
+          "consecuencia": "La misión queda fallida."
+        }
+      ]
+    }
+  ],
+  "271": [
+    {
+      "tema": "El amaño del combate",
+      "opciones": [
+        {
+          "respuesta": "Rechazar la propuesta de perder.",
+          "consecuencia": "Intento vencer al rival y superar la prueba normalmente."
+        },
+        {
+          "respuesta": "Aceptar y perder a propósito.",
+          "consecuencia": "Cobro el arreglo, pero necesito volver a combatir y ganar para superar la prueba."
+        }
+      ]
+    }
+  ],
+  "277": [
+    {
+      "tema": "El destino de Karadin",
+      "opciones": [
+        {
+          "respuesta": "Matarlo.",
+          "consecuencia": "Combato junto a Lambert y cierro su venganza."
+        },
+        {
+          "respuesta": "Perdonarlo.",
+          "consecuencia": "Lambert protesta, pero ambos nos marchamos y la misión termina."
+        }
+      ]
+    }
+  ],
+  "280": [
+    {
+      "tema": "La traición de Dijkstra",
+      "opciones": [
+        {
+          "respuesta": "Proteger a Roche, Veo y Thaler.",
+          "consecuencia": "Debo matar a Dijkstra y sus hombres. Los temerios sobreviven y Nilfgaard gana la guerra. Temeria recupera su lugar bajo el acuerdo con el Imperio."
+        },
+        {
+          "respuesta": "Marcharme y dejar actuar a Dijkstra.",
+          "consecuencia": "Roche, Veo y Thaler mueren. Dijkstra se impone y gobierna el Norte."
+        },
+        {
+          "respuesta": "No completar el asesinato de Radovid.",
+          "consecuencia": "Radovid sigue vivo y vence en la guerra. Esta alternativa depende de las misiones previas, no de la última discusión."
+        }
+      ]
+    }
+  ],
+  "284": [
+    {
+      "tema": "El hym de Udalryk",
+      "opciones": [
+        {
+          "respuesta": "Confiar en Cerys y poner al bebé en el horno durante su plan.",
+          "consecuencia": "El niño sale ileso por la parte trasera. El engaño hace que el hym abandone a Udalryk."
+        },
+        {
+          "respuesta": "Rechazar el plan o elegir la solución de brujo.",
+          "consecuencia": "Preparo las antorchas y debo combatir al hym. También puedo liberar a Udalryk por esta ruta."
+        }
+      ]
+    }
+  ],
+  "289": [
+    {
+      "tema": "El futuro de Skellige",
+      "opciones": [
+        {
+          "respuesta": "Ayudar a Cerys a investigar el hidromiel.",
+          "consecuencia": "Descubro la conspiración de Birna y Cerys acaba coronada. Cerys vuelca sus esfuerzos en las islas."
+        },
+        {
+          "respuesta": "Acompañar a Hjalmar a Fornhala.",
+          "consecuencia": "Elimino a los responsables materiales y Hjalmar acaba coronado; no identifico a la instigadora de la misma manera. Hjalmar mantiene los ataques contra Nilfgaard."
+        },
+        {
+          "respuesta": "No ayudar a ninguno de los dos.",
+          "consecuencia": "Svanrige llega al trono. No obtengo el mismo desenlace que al apoyar a los an Craite. Svanrige impone una monarquía absoluta entre los clanes."
+        }
+      ]
+    }
+  ],
+  "294": [
+    {
+      "tema": "La relación con Yennefer",
+      "opciones": [
+        {
+          "respuesta": "Decirle que sigo amándola después de romper el vínculo del djinn.",
+          "consecuencia": "Mantengo y consolido el romance con Yennefer."
+        },
+        {
+          "respuesta": "Reconocer que ya no quiero seguir como pareja.",
+          "consecuencia": "La relación romántica termina, pero completo el encargo."
+        }
+      ]
+    }
+  ],
+  "296": [
+    {
+      "tema": "La maldición de Morkvarg",
+      "opciones": [
+        {
+          "respuesta": "Darle su propia carne después de derrotarlo.",
+          "consecuencia": "Muere definitivamente; puedo cobrar a las sacerdotisas."
+        },
+        {
+          "respuesta": "Conseguir el colmillo maldito y usarlo para levantar la maldición.",
+          "consecuencia": "Vuelve a ser humano. Puedo escuchar la información sobre su recompensa y decidir después si lo dejo marchar o lo mato."
+        }
+      ]
+    }
+  ],
+  "301": [
+    {
+      "tema": "La maldición del nithing",
+      "opciones": [
+        {
+          "respuesta": "Negarme a volver la maldición contra Jonna.",
+          "consecuencia": "Lothar acepta su exigencia para salvar a su hijo."
+        },
+        {
+          "respuesta": "Grabar el nombre de Jonna en el nithing.",
+          "consecuencia": "La maldición recae sobre ella y la mata. Informo a Lothar para cerrar el encargo."
+        }
+      ]
+    }
+  ],
+  "314": [
+    {
+      "tema": "Salir de la prisión",
+      "opciones": [
+        {
+          "respuesta": "Aceptar el favor de Simun Brambling.",
+          "consecuencia": "Consigo ayuda, pero adquiero una deuda que puede abrir Una deuda sin saldar."
+        },
+        {
+          "respuesta": "Usar Axii con la habilidad necesaria o ganar la pelea entre presos.",
+          "consecuencia": "Consigo audiencia por otra vía. El jarl sigue pidiendo ayuda para su hijo; no necesito contraer el favor de Simun."
+        }
+      ]
+    }
+  ],
+  "317": [
+    {
+      "tema": "Liberar a los esclavos",
+      "opciones": [
+        {
+          "respuesta": "Mantener el engaño y pagar por la llave o usar Axii.",
+          "consecuencia": "Abro la celda y conduzco a los prisioneros fuera de la aldea."
+        },
+        {
+          "respuesta": "Romper el engaño y enfrentarme a los piratas.",
+          "consecuencia": "Debo derrotarlos para liberar a los cautivos."
+        }
+      ]
+    }
+  ],
+  "330": [
+    {
+      "tema": "El leshen de Fayrlund",
+      "opciones": [
+        {
+          "respuesta": "Seguir a Harald y ofrecer cinco corazones de lobo.",
+          "consecuencia": "Apaciguo al leshen. Después debo decidir si protejo a Harald del ataque de Sven."
+        },
+        {
+          "respuesta": "Seguir a Sven, tratar a la persona marcada y matar al leshen.",
+          "consecuencia": "Debo destruir los tótems y combatir al monstruo. Al regresar, la violencia de Sven también ha alcanzado a los ancianos."
+        }
+      ]
+    }
+  ],
+  "346": [
+    {
+      "tema": "Gaetan",
+      "opciones": [
+        {
+          "respuesta": "Perdonar al brujo de la Escuela del Gato.",
+          "consecuencia": "Gaetan sobrevive y ofrece información sobre su escondite. Todavía debo poner a Millie a salvo."
+        },
+        {
+          "respuesta": "Condenarlo por la matanza.",
+          "consecuencia": "Debo combatir y matar a Gaetan. El rescate de Millie sigue pendiente."
+        }
+      ]
+    }
+  ],
+  "352": [
+    {
+      "tema": "La pareja de Sin rastro",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la primera explicación y volver sin investigar.",
+          "consecuencia": "Cierro el encargo sin descubrir toda la verdad."
+        },
+        {
+          "respuesta": "Investigar los restos y perdonar a la pareja tras descubrirlos.",
+          "consecuencia": "Conozco su responsabilidad y puedo informar al herborista sin matarlos."
+        },
+        {
+          "respuesta": "Investigar y matar a la pareja.",
+          "consecuencia": "La pareja muere; regreso al herborista para contar lo averiguado."
+        }
+      ]
+    }
+  ],
+  "353": [
+    {
+      "tema": "El paseo con Shani",
+      "opciones": [
+        {
+          "respuesta": "Continuar el acercamiento y evitar que mezcle bebidas.",
+          "consecuencia": "Puedo completar el encuentro romántico junto al lago."
+        },
+        {
+          "respuesta": "Mantener el paseo en amistad o dejar que el exceso de alcohol estropee el momento.",
+          "consecuencia": "No se desarrolla el mismo encuentro íntimo."
+        }
+      ]
+    }
+  ],
+  "359": [
+    {
+      "tema": "El futuro de Marlene",
+      "opciones": [
+        {
+          "respuesta": "Ofrecerle quedarse en Corvo Bianco.",
+          "consecuencia": "Trabaja como cocinera y me habla de los bienes que dejó atrás."
+        },
+        {
+          "respuesta": "Aconsejarle empezar una vida nueva en la ciudad.",
+          "consecuencia": "Marlene se marcha y concluye el encuentro."
+        }
+      ]
+    }
+  ],
+  "366": [
+    {
+      "tema": "Las urnas de los Corentin",
+      "opciones": [
+        {
+          "respuesta": "Retirar la urna de Louis para ayudar a Margot.",
+          "consecuencia": "Llevo a Louis a la cámara de los aficionados al gwynt; Margot indica dónde buscar las cartas prometidas."
+        },
+        {
+          "respuesta": "Retirar la urna de Margot para ayudar a Louis.",
+          "consecuencia": "La llevo a la tumba de su madre y continúo la recompensa de Louis por esa ruta."
+        }
+      ]
+    }
+  ],
+  "373": [
+    {
+      "tema": "Daphne y el ritual",
+      "opciones": [
+        {
+          "respuesta": "Investigar la cabaña de la bruja y realizar el ritual con los restos necesarios.",
+          "consecuencia": "Puedo liberar a Daphne por la ruta que resuelve su historia."
+        },
+        {
+          "respuesta": "Realizar el ritual sin los restos necesarios.",
+          "consecuencia": "Daphne aparece como espectro hostil y debo combatirla; recibir el pago no significa haber logrado la misma liberación."
+        }
+      ]
+    }
+  ],
+  "381": [
+    {
+      "tema": "La maldición de Vivienne",
+      "opciones": [
+        {
+          "respuesta": "Guardar el secreto y seguir el ritual del huevo.",
+          "consecuencia": "Vivienne queda libre de la transformación, pero conserva el riesgo de vivir siete años; decide viajar."
+        },
+        {
+          "respuesta": "Contar la verdad a Guillaume y preparar la transferencia con su participación.",
+          "consecuencia": "Abro el ritual que traslada la maldición a Guillaume, con una manifestación más leve. Vivienne puede quedar junto a él."
+        }
+      ]
+    }
+  ],
+  "392": [
+    {
+      "tema": "La apuesta de Hamal",
+      "opciones": [
+        {
+          "respuesta": "Aceptar apostar mi espada de plata.",
+          "consecuencia": "Si gano, obtengo Farolera; si pierdo, debo entregar mi espada."
+        },
+        {
+          "respuesta": "Rechazar la apuesta especial.",
+          "consecuencia": "Juego con la apuesta normal y no arriesgo esa espada."
+        }
+      ]
+    }
+  ],
+  "399": [
+    {
+      "tema": "Duvall y sus hombres",
+      "opciones": [
+        {
+          "respuesta": "Cuestionar su conducta de caballero y aceptar el duelo.",
+          "consecuencia": "Combato solo contra Duvall mientras los otros observan."
+        },
+        {
+          "respuesta": "Escalar la disputa hacia un enfrentamiento general.",
+          "consecuencia": "Puedo terminar luchando contra el grupo entero."
+        }
+      ]
+    }
+  ],
+  "402": [
+    {
+      "tema": "Yocasta",
+      "opciones": [
+        {
+          "respuesta": "Apoyar a los Saqueadores y matar al basilisco.",
+          "consecuencia": "Debo combatir con el apoyo acordado de los cazadores; Yocasta muere."
+        },
+        {
+          "respuesta": "Aceptar la compensación de Borhis y perdonar a Yocasta.",
+          "consecuencia": "Los cazadores se marchan. Cobro del conde y puedo exigir mejores avisos para los viajeros; aparecen puestos de vigilancia."
+        }
+      ]
+    }
+  ],
+  "416": [
+    {
+      "tema": "La recompensa de Chet",
+      "opciones": [
+        {
+          "respuesta": "Aceptar el pago.",
+          "consecuencia": "Recibo la recompensa del contrato."
+        },
+        {
+          "respuesta": "Dejarle las monedas para Symko.",
+          "consecuencia": "Renuncio a ese dinero para ayudar al niño. El monstruo ya está eliminado en ambas rutas."
+        }
+      ]
+    }
+  ],
+  "421": [
+    {
+      "tema": "Los Scoia’tael del bosque",
+      "opciones": [
+        {
+          "respuesta": "Atacar o negarme a entregar las armas.",
+          "consecuencia": "Combato contra ellos. Recojo una cola de ardilla como prueba y cobro al capitán, que entrega el pase."
+        },
+        {
+          "respuesta": "Prometer dejarlos en paz y mantener el silencio.",
+          "consecuencia": "Recupero mis armas y recibo provisiones, pero no cobro la recompensa del capitán."
+        },
+        {
+          "respuesta": "Prometer silencio y delatarlos después.",
+          "consecuencia": "Puedo provocar una emboscada posterior cerca de Novigrado."
+        }
+      ]
+    }
+  ],
+  "424": [
+    {
+      "tema": "El pago de Bruno",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la cantidad reducida.",
+          "consecuencia": "Cobro menos de lo pactado."
+        },
+        {
+          "respuesta": "Usar Axii con la habilidad requerida para exigir el acuerdo.",
+          "consecuencia": "Recibo el pago completo."
+        },
+        {
+          "respuesta": "Renunciar al dinero.",
+          "consecuencia": "Cierro el contrato sin cobrar."
+        }
+      ]
+    }
+  ],
+  "431": [
+    {
+      "tema": "Salma",
+      "opciones": [
+        {
+          "respuesta": "Exigir que abandone Novigrado.",
+          "consecuencia": "La súcubo vive y entrega lo necesario para acreditar el encargo; conservo ese acto de misericordia."
+        },
+        {
+          "respuesta": "Decidir matarla.",
+          "consecuencia": "Combato, recojo su trofeo y puedo obtener los materiales de su cadáver."
+        }
+      ]
+    }
+  ],
+  "433": [
+    {
+      "tema": "El doppler de Novigrado",
+      "opciones": [
+        {
+          "respuesta": "Perdonarlo con la promesa de que se marche.",
+          "consecuencia": "Recibo su agradecimiento, pero Sylvester paga solo la mitad al no recibir el trofeo."
+        },
+        {
+          "respuesta": "Matarlo.",
+          "consecuencia": "Recojo el trofeo y reclamo la recompensa del contrato."
+        }
+      ]
+    }
+  ],
+  "446": [
+    {
+      "tema": "Zas Zas",
+      "opciones": [
+        {
+          "respuesta": "Perdonarlo y exigir que no vuelva a matar.",
+          "consecuencia": "El trol entrega monedas y mineral, pero el anciano paga menos. Ese perdón puede servir como argumento en El más buscado de Skellige."
+        },
+        {
+          "respuesta": "Matarlo.",
+          "consecuencia": "Recojo el trofeo y reclamo la recompensa mayor al anciano."
+        }
+      ]
+    }
+  ],
+  "448": [
+    {
+      "tema": "El juicio de los monstruos",
+      "opciones": [
+        {
+          "respuesta": "Aportar al menos dos actos de misericordia reconocidos por el diálogo.",
+          "consecuencia": "Convenzo al doppler y al trol. Solo el hombre lobo insiste en combatir; después recibo las botas de piel de nekker."
+        },
+        {
+          "respuesta": "Amenazar al grupo o no conseguir convencerlo.",
+          "consecuencia": "Debo luchar contra el doppler, el trol y el hombre lobo. El supuesto contrato no tiene un cliente real al que cobrar."
+        }
+      ]
+    }
+  ],
+  "22": [
+    {
+      "tema": "El pago nilfgaardiano",
+      "opciones": [
+        {
+          "respuesta": "Aceptar las coronas del capitán.",
+          "consecuencia": "Recibo el dinero y la pista de Yennefer."
+        },
+        {
+          "respuesta": "Rechazar las monedas.",
+          "consecuencia": "Renuncio al pago, pero recibo igualmente la información para continuar."
+        }
+      ]
+    }
+  ],
+  "38": [
+    {
+      "tema": "La petición de Keira",
+      "opciones": [
+        {
+          "respuesta": "Ayudarla a buscar la lámpara.",
+          "consecuencia": "Abro La lámpara mágica y puedo seguir su cadena de misiones secundarias."
+        },
+        {
+          "respuesta": "Salir sin ayudarla.",
+          "consecuencia": "Continúo la investigación principal por otra pista; no completo esa ayuda en este momento."
+        }
+      ]
+    }
+  ],
+  "53": [
+    {
+      "tema": "La infiltración ante Menge",
+      "opciones": [
+        {
+          "respuesta": "Mantener la cobertura y preguntar por el oro antes de romper el engaño.",
+          "consecuencia": "Puedo averiguar el paradero del tesoro de Dijkstra. Debo soportar que interroguen a Triss mientras mantengo la conversación."
+        },
+        {
+          "respuesta": "Priorizar la liberación de Jaskier en la conversación.",
+          "consecuencia": "Obtengo la pista del poeta, pero no la misma información sobre el oro."
+        },
+        {
+          "respuesta": "Romper la cobertura y defender a Triss.",
+          "consecuencia": "El encuentro termina en combate. Recojo las pruebas y continúo la búsqueda mediante el contacto del espía."
+        }
+      ]
+    },
+    {
+      "tema": "El contacto del espía",
+      "opciones": [
+        {
+          "respuesta": "Matarlo después del interrogatorio.",
+          "consecuencia": "El testigo muere; conservo la información obtenida."
+        },
+        {
+          "respuesta": "Permitir que Triss borre su memoria.",
+          "consecuencia": "El testigo vive sin recordar el encuentro y puedo continuar con la pista."
+        }
+      ]
+    }
+  ],
+  "71": [
+    {
+      "tema": "La llamada del megascopio",
+      "opciones": [
+        {
+          "respuesta": "Retirarme a descansar cuando Lambert propone la llamada.",
+          "consecuencia": "Evito la escena de la llamada y la noche continúa hasta la mañana."
+        },
+        {
+          "respuesta": "Participar en el plan y subir a la habitación de Yennefer.",
+          "consecuencia": "Se desarrolla la llamada de los brujos. No cambia por sí sola el desenlace de Ciri."
+        }
+      ]
+    }
+  ],
+  "90": [
+    {
+      "tema": "La Bellota mágica",
+      "opciones": [
+        {
+          "respuesta": "Pedir tiempo antes de partir, recogerla del cadáver y consumirla.",
+          "consecuencia": "Obtengo dos puntos de habilidad."
+        },
+        {
+          "respuesta": "Recogerla y entregarla a los aldeanos.",
+          "consecuencia": "Los aldeanos reciben la bellota; no la consumo para obtener esos puntos."
+        },
+        {
+          "respuesta": "Marcharme sin registrar a Imlerith.",
+          "consecuencia": "Pierdo la oportunidad de recogerla en esa visita."
+        }
+      ]
+    }
+  ],
+  "93": [
+    {
+      "tema": "El sufrimiento de Síle",
+      "opciones": [
+        {
+          "respuesta": "Acabar personalmente con su sufrimiento, si sobrevivió a The Witcher 2.",
+          "consecuencia": "Síle muere por mi mano; no hay una respuesta que la cure en esta escena."
+        },
+        {
+          "respuesta": "Dejar que Yennefer lo haga.",
+          "consecuencia": "Yennefer pone fin a su sufrimiento. Margarita puede ser rescatada igualmente."
+        }
+      ]
+    }
+  ],
+  "94": [
+    {
+      "tema": "Las monturas de los artistas",
+      "opciones": [
+        {
+          "respuesta": "Aceptar ayudar a Aegar en los establos.",
+          "consecuencia": "Participo en el robo; si despierto al guardia debo resolver el enfrentamiento y calmar a los caballos."
+        },
+        {
+          "respuesta": "Negarme por completo.",
+          "consecuencia": "La discusión acaba a puñetazos y abandono el campamento. La búsqueda principal puede continuar."
+        }
+      ]
+    }
+  ],
+  "95": [
+    {
+      "tema": "Bart",
+      "opciones": [
+        {
+          "respuesta": "Explicar que quiero ayudar a Philippa.",
+          "consecuencia": "El trol me deja pasar sin combatir."
+        },
+        {
+          "respuesta": "Exigir que me entregue a la hechicera.",
+          "consecuencia": "Tengo que enfrentarme a Bart."
+        }
+      ]
+    },
+    {
+      "tema": "La salida con Philippa",
+      "opciones": [
+        {
+          "respuesta": "Resolverlo hablando y contar a Dijkstra los planes de Emhyr.",
+          "consecuencia": "Con los preparativos previos cumplidos, conservo el acceso a Razón de estado."
+        },
+        {
+          "respuesta": "Apartarlo por la fuerza.",
+          "consecuencia": "Le rompo una pierna y cierro el acceso a Razón de estado, con efectos posteriores sobre el resultado de la guerra."
+        }
+      ]
+    }
+  ],
+  "96": [
+    {
+      "tema": "Retirar el cuerpo de Keira",
+      "opciones": [
+        {
+          "respuesta": "Usar Axii con la habilidad exigida.",
+          "consecuencia": "Aparto a los guardias y Triss recoge el cuerpo sin ese combate."
+        },
+        {
+          "respuesta": "Combatir contra los guardias.",
+          "consecuencia": "Debo vencerlos antes de que Triss pueda llevarse el cuerpo. Ninguna de las dos rutas revive a Keira."
+        }
+      ]
+    }
+  ],
+  "97": [
+    {
+      "tema": "Los dos compromisos",
+      "opciones": [
+        {
+          "respuesta": "Consolidar el romance tanto con Triss como con Yennefer.",
+          "consecuencia": "Se abre este encuentro y pierdo a ambas como pareja; no hay una respuesta en la habitación que conserve los dos romances."
+        },
+        {
+          "respuesta": "Mantener un solo compromiso en sus misiones respectivas.",
+          "consecuencia": "Evito esta ruptura doble. La decisión se toma antes de la invitación, no al llegar con el vino."
+        }
+      ]
+    }
+  ],
+  "111": [
+    {
+      "tema": "Berem",
+      "opciones": [
+        {
+          "respuesta": "Perdonarlo.",
+          "consecuencia": "Me guía hasta la última de las Damas del Bosque y puedo intervenir en el encuentro de la loba."
+        },
+        {
+          "respuesta": "Matarlo.",
+          "consecuencia": "Debo seguir el camino por mi cuenta. Esta elección tardía no cambia las decisiones que llevaron al desenlace de Ciri."
+        }
+      ]
+    }
+  ],
+  "122": [
+    {
+      "tema": "El duelo de Olgierd",
+      "opciones": [
+        {
+          "respuesta": "Aceptar el desafío e intervenir.",
+          "consecuencia": "Debo vencer a Olgierd en el duelo antes de continuar con sus encargos."
+        },
+        {
+          "respuesta": "No participar en el duelo.",
+          "consecuencia": "No realizo ese enfrentamiento opcional y continúo la cadena de los deseos por la conversación."
+        }
+      ]
+    }
+  ],
+  "130": [
+    {
+      "tema": "El cocinero de la guardia",
+      "opciones": [
+        {
+          "respuesta": "Pagar el soborno.",
+          "consecuencia": "Maarten acepta administrar la mezcla."
+        },
+        {
+          "respuesta": "Usar Axii con la habilidad requerida.",
+          "consecuencia": "Obtengo su colaboración sin ese pago. El preparado debilita a la guardia."
+        }
+      ]
+    }
+  ],
+  "132": [
+    {
+      "tema": "Los hermanos Borsodi",
+      "opciones": [
+        {
+          "respuesta": "Apoyar a Ewald.",
+          "consecuencia": "Combato contra Horst y sus aliados; Casimir mantiene el apoyo a Ewald y Quinto favorece a Horst."
+        },
+        {
+          "respuesta": "Apoyar a Horst.",
+          "consecuencia": "Combato contra Ewald y los aliados que lo apoyen. La elección del especialista determina con quién lucho."
+        }
+      ]
+    },
+    {
+      "tema": "La casa de Maximilian",
+      "opciones": [
+        {
+          "respuesta": "Negociar que solo necesito la casa y dejar los documentos al vencedor.",
+          "consecuencia": "Puedo obtener el recipiente necesario para Olgierd sin insistir en otro combate."
+        },
+        {
+          "respuesta": "Insistir en llevarme también los documentos.",
+          "consecuencia": "Provoco otro enfrentamiento antes de conseguir el objeto."
+        }
+      ]
+    }
+  ],
+  "140": [
+    {
+      "tema": "La recompensa de O’Dimm",
+      "opciones": [
+        {
+          "respuesta": "Pedir velocidad.",
+          "consecuencia": "Recibo una montura que aumenta cien puntos la resistencia del caballo."
+        },
+        {
+          "respuesta": "Pedir no pasar hambre.",
+          "consecuencia": "Recibo una fuente de comida que no se agota."
+        },
+        {
+          "respuesta": "Pedir una botella siempre llena.",
+          "consecuencia": "Recibo alcohol inagotable."
+        },
+        {
+          "respuesta": "Pedir riquezas.",
+          "consecuencia": "Recibo cinco mil coronas."
+        },
+        {
+          "respuesta": "Rechazar sus regalos.",
+          "consecuencia": "No recibo un objeto de recompensa; la marca desaparece igualmente."
+        }
+      ],
+      "condicion": "Estas recompensas pertenecen a la rama en la que permito que O’Dimm cobre el alma. No se suman a la recompensa de salvar a Olgierd."
+    }
+  ],
+  "144": [
+    {
+      "tema": "Los bandidos de la aldea",
+      "opciones": [
+        {
+          "respuesta": "Ayudar a los dos caballeros a combatir.",
+          "consecuencia": "Debo derrotar a los salteadores junto a ellos antes de partir."
+        },
+        {
+          "respuesta": "Convencerlos de que la intervención no protegerá siempre a los campesinos.",
+          "consecuencia": "Evito la pelea y puedo continuar el viaje hacia Toussaint."
+        }
+      ]
+    }
+  ],
+  "149": [
+    {
+      "tema": "El shaelmaar de la arena",
+      "opciones": [
+        {
+          "respuesta": "Perdonarlo después de vencerlo.",
+          "consecuencia": "Cuenta como prueba de compasión para Solo puede quedar uno."
+        },
+        {
+          "respuesta": "Matarlo.",
+          "consecuencia": "El shaelmaar muere y no obtengo por ese acto la prueba de compasión; existen otras ocasiones para demostrarla."
+        }
+      ]
+    }
+  ],
+  "160": [
+    {
+      "tema": "El herido del castillo",
+      "opciones": [
+        {
+          "respuesta": "Darle algo para contener la hemorragia.",
+          "consecuencia": "Puedo salvarle la vida después de derrotarlo."
+        },
+        {
+          "respuesta": "Dejarlo sin ayuda.",
+          "consecuencia": "No detengo la hemorragia y lo abandono a su suerte."
+        }
+      ]
+    }
+  ],
+  "181": [
+    {
+      "tema": "La quinta víctima después de la prisión",
+      "opciones": [
+        {
+          "respuesta": "Seguir investigando con Regis.",
+          "consecuencia": "Descubro la carta que señala a Anna Henrietta y puedo informar de la amenaza."
+        },
+        {
+          "respuesta": "Cerrar la investigación e ir a beber con Regis.",
+          "consecuencia": "No completo esa averiguación. Syanna ya ha muerto en esta rama; investigar no permite recuperarla."
+        }
+      ]
+    }
+  ],
+  "186": [
+    {
+      "tema": "El desertor que ayudó a Bastien",
+      "opciones": [
+        {
+          "respuesta": "Defender que Dune lo acoja junto a su hermano.",
+          "consecuencia": "Consigo que el hombre que ayudó a Bastien reciba refugio."
+        },
+        {
+          "respuesta": "Apoyar la desconfianza hacia el nilfgaardiano.",
+          "consecuencia": "El desertor no obtiene ese refugio; la conversación resuelve la búsqueda de Bastien."
+        }
+      ]
+    }
+  ],
+  "205": [
+    {
+      "tema": "El plan de Letho",
+      "opciones": [
+        {
+          "respuesta": "Convencer a Vester de llevarse el medallón y dejarlo marchar.",
+          "consecuencia": "Los testigos creen que Letho murió y su estratagema funciona."
+        },
+        {
+          "respuesta": "Combatir y matar a los testigos.",
+          "consecuencia": "Letho sobrevive, pero estropeo su plan de fingir la muerte."
+        }
+      ]
+    },
+    {
+      "tema": "El refugio de Letho",
+      "opciones": [
+        {
+          "respuesta": "Ayudar hasta el final e invitarlo a Kaer Morhen.",
+          "consecuencia": "Puedo contar con él en la defensa de la fortaleza."
+        },
+        {
+          "respuesta": "Marcharme o no ofrecerle el refugio.",
+          "consecuencia": "No cuento con él como aliado de esa batalla."
+        }
+      ]
+    }
+  ],
+  "216": [
+    {
+      "tema": "La noticia para la madre",
+      "opciones": [
+        {
+          "respuesta": "Decir que murió en combate.",
+          "consecuencia": "Oculto las circunstancias de la deserción y captura."
+        },
+        {
+          "respuesta": "Explicar lo descubierto y entregar la carta.",
+          "consecuencia": "La madre conoce la verdad. La conversación cierra el encargo en ambas rutas."
+        }
+      ]
+    }
+  ],
+  "217": [
+    {
+      "tema": "El falso brujo",
+      "opciones": [
+        {
+          "respuesta": "Cubrir su mentira ante los aldeanos.",
+          "consecuencia": "No lo desenmascaro y termino el encuentro por esa vía."
+        },
+        {
+          "respuesta": "Revelar el engaño y exigir trabajo como compensación.",
+          "consecuencia": "El impostor debe compensar al regidor."
+        },
+        {
+          "respuesta": "Revelar el engaño y exigir que se marche.",
+          "consecuencia": "Abandona la aldea en vez de pagar con trabajo."
+        }
+      ]
+    }
+  ],
+  "221": [
+    {
+      "tema": "La paga de la búsqueda",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la recompensa.",
+          "consecuencia": "Recibo las monedas ofrecidas."
+        },
+        {
+          "respuesta": "Rechazarla.",
+          "consecuencia": "La mujer conserva su dinero. La búsqueda concluye igualmente."
+        }
+      ]
+    }
+  ],
+  "223": [
+    {
+      "tema": "La petición de Stan",
+      "opciones": [
+        {
+          "respuesta": "Dejarme vencer.",
+          "consecuencia": "Puedo ayudarlo con esa victoria, pero necesito volver a desafiarlo y ganar para superar la prueba."
+        },
+        {
+          "respuesta": "Ganar desde el principio.",
+          "consecuencia": "Supero directamente ese combate del circuito."
+        }
+      ]
+    }
+  ],
+  "236": [
+    {
+      "tema": "El castigo de los ladrones",
+      "opciones": [
+        {
+          "respuesta": "Recuperar mis pertenencias y dejar el asunto.",
+          "consecuencia": "Me marcho con mi equipo, sin imponer otra humillación."
+        },
+        {
+          "respuesta": "Exigir también sus ropas.",
+          "consecuencia": "Recupero mis pertenencias y les impongo ese castigo adicional."
+        }
+      ]
+    }
+  ],
+  "237": [
+    {
+      "tema": "El trato de Ginter",
+      "opciones": [
+        {
+          "respuesta": "Respaldarlo durante la negociación.",
+          "consecuencia": "Ginter cierra el negocio y me paga."
+        },
+        {
+          "respuesta": "Negarme a intervenir por él.",
+          "consecuencia": "Los negociantes se ocupan de Ginter y me entregan la paga."
+        }
+      ]
+    }
+  ],
+  "239": [
+    {
+      "tema": "Los carteles del cabaré",
+      "opciones": [
+        {
+          "respuesta": "Pagar la deuda de Rautlec o ganar una carrera por él.",
+          "consecuencia": "Rautlec puede entregar los carteles."
+        },
+        {
+          "respuesta": "Prescindir de los carteles.",
+          "consecuencia": "La inauguración puede seguir adelante sin completar esa publicidad."
+        }
+      ]
+    }
+  ],
+  "242": [
+    {
+      "tema": "Nathaniel y el verdadero asesino",
+      "opciones": [
+        {
+          "respuesta": "Escucharlo y preguntar por la carta antes de atacarlo.",
+          "consecuencia": "Descubro la pista de Hubert Rejk y puedo continuar hacia el asesino real. Después puedo detener a Nathaniel con Axii o por la fuerza."
+        },
+        {
+          "respuesta": "Matarlo sin obtener la explicación.",
+          "consecuencia": "Puedo dar por cerrado el caso con una conclusión equivocada y perder la pista del verdadero asesino."
+        }
+      ]
+    }
+  ],
+  "244": [
+    {
+      "tema": "La recompensa de Zoltan",
+      "opciones": [
+        {
+          "respuesta": "Elegir las cartas.",
+          "consecuencia": "Conservo las cartas necesarias para la colección; renuncio a la recompensa monetaria alternativa."
+        },
+        {
+          "respuesta": "Elegir las coronas.",
+          "consecuencia": "Cobro el dinero y renuncio a esas cartas, con consecuencias para Colecciónalas todas."
+        }
+      ]
+    }
+  ],
+  "252": [
+    {
+      "tema": "El cristal de Philippa",
+      "opciones": [
+        {
+          "respuesta": "Entregarlo a los cazadores o a Radovid.",
+          "consecuencia": "Dejo de conservar esa prueba para decidir después con las hechiceras."
+        },
+        {
+          "respuesta": "Conservarlo y mostrárselo a Triss o Yennefer cuando estén disponibles.",
+          "consecuencia": "Puedo conocer la grabación y decidir si lo dejo con la hechicera o lo guardo."
+        }
+      ]
+    }
+  ],
+  "265": [
+    {
+      "tema": "El hombre que buscan los bandidos",
+      "opciones": [
+        {
+          "respuesta": "Impedir que lo maten.",
+          "consecuencia": "Debo combatir contra los tres bandidos y puedo llevar al herido al médico."
+        },
+        {
+          "respuesta": "Permitir que actúen.",
+          "consecuencia": "El hombre muere; renuncio a ese rescate."
+        }
+      ]
+    }
+  ],
+  "276": [
+    {
+      "tema": "Vienne",
+      "opciones": [
+        {
+          "respuesta": "Pedir a Lambert que la deje en paz.",
+          "consecuencia": "Evito que el interrogatorio termine por esa vía en una pelea."
+        },
+        {
+          "respuesta": "Permitir que la disputa termine en combate.",
+          "consecuencia": "Debo enfrentarme a quienes intervengan antes de seguir la búsqueda de Karadin."
+        }
+      ]
+    }
+  ],
+  "287": [
+    {
+      "tema": "Folan en el caldero",
+      "opciones": [
+        {
+          "respuesta": "Resolver el acertijo de los troles.",
+          "consecuencia": "Puedo liberar a Folan sin matar a sus captores."
+        },
+        {
+          "respuesta": "Combatir contra los troles.",
+          "consecuencia": "Debo vencerlos a tiempo para rescatarlo."
+        },
+        {
+          "respuesta": "Tardar demasiado o abandonar al prisionero.",
+          "consecuencia": "Folan puede morir y no acompañará a Hjalmar posteriormente."
+        }
+      ]
+    }
+  ],
+  "288": [
+    {
+      "tema": "Vigi en la jaula",
+      "opciones": [
+        {
+          "respuesta": "Buscar la llave y liberarlo antes de despertar al gigante.",
+          "consecuencia": "Vigi puede sobrevivir al combate y acompañar más adelante a Hjalmar."
+        },
+        {
+          "respuesta": "Despertar al gigante sin liberarlo.",
+          "consecuencia": "El gigante destroza la jaula y Vigi muere."
+        }
+      ]
+    }
+  ],
+  "298": [
+    {
+      "tema": "La invitación de Jutta",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la visita nocturna y su acercamiento.",
+          "consecuencia": "Puedo compartir el encuentro íntimo."
+        },
+        {
+          "respuesta": "Rechazarlo.",
+          "consecuencia": "Completo la misión sin iniciar ese encuentro."
+        }
+      ]
+    }
+  ],
+  "305": [
+    {
+      "tema": "Yorg encadenado",
+      "opciones": [
+        {
+          "respuesta": "Romper sus ataduras.",
+          "consecuencia": "Salvo a Yorg y completo la ayuda."
+        },
+        {
+          "respuesta": "Dejarlo encadenado.",
+          "consecuencia": "Lo condeno a morir y el encargo fracasa."
+        }
+      ]
+    }
+  ],
+  "306": [
+    {
+      "tema": "El dinero de Timmon",
+      "opciones": [
+        {
+          "respuesta": "Entregarle el dinero recuperado.",
+          "consecuencia": "Timmon recibe esas monedas y cierro la misión."
+        },
+        {
+          "respuesta": "Quedármelo.",
+          "consecuencia": "Conservo el dinero; la conversación también concluye el encargo."
+        }
+      ]
+    }
+  ],
+  "311": [
+    {
+      "tema": "La ayuda a Frett",
+      "opciones": [
+        {
+          "respuesta": "Colaborar y mantenerlo vivo durante el combate.",
+          "consecuencia": "Puedo completar la ayuda contra los Grossbart con Frett a salvo."
+        },
+        {
+          "respuesta": "Rechazar la colaboración o no protegerlo.",
+          "consecuencia": "Puedo perder la misión o al aliado durante el enfrentamiento."
+        }
+      ]
+    }
+  ],
+  "335": [
+    {
+      "tema": "Los saqueadores",
+      "opciones": [
+        {
+          "respuesta": "Pagar 150 coronas.",
+          "consecuencia": "Resuelvo el acceso sin combatir por ese precio."
+        },
+        {
+          "respuesta": "Usar Axii con la habilidad necesaria.",
+          "consecuencia": "Consigo que se aparten sin pagar."
+        },
+        {
+          "respuesta": "Enfrentarme a ellos.",
+          "consecuencia": "Debo vencerlos antes de registrar la cámara."
+        }
+      ]
+    }
+  ],
+  "438": [
+    {
+      "tema": "El farero Mikkjal",
+      "opciones": [
+        {
+          "respuesta": "Tras leer la carta, permitir que permanezca.",
+          "consecuencia": "Mikkjal conserva su puesto pese a lo descubierto."
+        },
+        {
+          "respuesta": "Tras leer la carta, exigir que abandone la isla.",
+          "consecuencia": "El farero se marcha. La maldición del penitente ya está resuelta en ambas rutas."
+        }
+      ]
+    }
+  ],
+  "439": [
+    {
+      "tema": "El supuesto dragón",
+      "opciones": [
+        {
+          "respuesta": "Mantener ante Vagn la historia del dragón.",
+          "consecuencia": "Cobro la recompensa acordada."
+        },
+        {
+          "respuesta": "Explicar que era un colihendido.",
+          "consecuencia": "Vagn reduce el pago a la mitad."
+        }
+      ]
+    }
+  ],
+  "440": [
+    {
+      "tema": "La oferta de Britt",
+      "opciones": [
+        {
+          "respuesta": "Aceptar su recompensa adicional.",
+          "consecuencia": "Cobro el dinero que ofrece tras conocer la muerte de Nils."
+        },
+        {
+          "respuesta": "Rechazarla.",
+          "consecuencia": "Britt conserva esas monedas. El contrato de Kevan ya puede cerrarse igualmente."
+        }
+      ]
+    }
+  ],
+  "453": [
+    {
+      "tema": "El colgante de Jean-Luc",
+      "opciones": [
+        {
+          "respuesta": "Entregarlo al marido y revelar la relación.",
+          "consecuencia": "Él conoce la verdad y puedo recibir una recompensa adicional."
+        },
+        {
+          "respuesta": "Entregárselo a la esposa y guardar el secreto.",
+          "consecuencia": "Ella conserva el secreto y puedo recibir la recompensa adicional de esa ruta."
+        }
+      ]
+    }
+  ],
+  "456": [
+    {
+      "tema": "El espíritu del caballero",
+      "opciones": [
+        {
+          "respuesta": "Permitir que Sardinilla decida y favorecer el perdón.",
+          "consecuencia": "El caballero encuentra reposo sin ese combate."
+        },
+        {
+          "respuesta": "Negarle la misericordia.",
+          "consecuencia": "Debo derrotar al espíritu. Después regreso con Pinastri."
+        }
+      ]
+    }
+  ],
+  "320": [
+    {
+      "tema": "La deuda con Simun",
+      "opciones": [
+        {
+          "respuesta": "Cumplir la promesa y atacar a Volund.",
+          "consecuencia": "Combato contra Volund y cierro la deuda por esa ruta."
+        },
+        {
+          "respuesta": "Negarme a matar a Volund.",
+          "consecuencia": "Simun se vuelve contra mí y debo combatirlo."
+        }
+      ]
+    }
+  ],
+  "328": [
+    {
+      "tema": "La mujer y el niño",
+      "opciones": [
+        {
+          "respuesta": "Defenderlos del perseguidor.",
+          "consecuencia": "Debo combatir al guerrero. Después puedo aceptar el medallón ofrecido o devolverlo."
+        },
+        {
+          "respuesta": "Retirarme y no intervenir.",
+          "consecuencia": "Dejo a la mujer y al niño a merced del perseguidor."
+        }
+      ]
+    }
+  ],
+  "345": [
+    {
+      "tema": "Yontek después de la maldición",
+      "opciones": [
+        {
+          "respuesta": "Impedir que los aldeanos le hagan daño.",
+          "consecuencia": "Protejo a Yontek después de devolverles su forma humana."
+        },
+        {
+          "respuesta": "Dejarlo en manos de los aldeanos.",
+          "consecuencia": "No impido que se venguen de él; levantar la maldición no garantiza su seguridad."
+        }
+      ]
+    }
+  ],
+  "356": [
+    {
+      "tema": "Las respuestas al recaudador",
+      "opciones": [
+        {
+          "respuesta": "Negar al menos dos de las tres acusaciones.",
+          "consecuencia": "Recibo el diploma de buena conducta tributaria y no pago la multa."
+        },
+        {
+          "respuesta": "Admitir al menos dos acusaciones.",
+          "consecuencia": "Recibo un requerimiento de mil coronas. El banco Vivaldi limita sus servicios hasta que pague la deuda."
+        }
+      ]
+    }
+  ],
+  "360": [
+    {
+      "tema": "La caja vacía del banco",
+      "opciones": [
+        {
+          "respuesta": "Conceder una semana a Cianfanelli y regresar.",
+          "consecuencia": "Cobro quinientas coronas y recibo la espada Calculadora."
+        },
+        {
+          "respuesta": "Exigir el dinero inmediatamente.",
+          "consecuencia": "El conflicto termina con los guardias y doscientas coronas; quedo excluido del banco."
+        }
+      ]
+    }
+  ],
+  "363": [
+    {
+      "tema": "Los hermanos y la herencia",
+      "opciones": [
+        {
+          "respuesta": "Impedir que corra sangre y escuchar las explicaciones.",
+          "consecuencia": "Puedo resolver la disputa familiar mediante la conversación."
+        },
+        {
+          "respuesta": "Aceptar las sospechas de Hugo y pelear.",
+          "consecuencia": "Combato contra sus hermanos y la ruptura familiar continúa."
+        }
+      ]
+    }
+  ],
+  "364": [
+    {
+      "tema": "Las piezas de Reginald",
+      "opciones": [
+        {
+          "respuesta": "Recuperarlas inmediatamente.",
+          "consecuencia": "Restauro la estatua y el conservador entrega la estatuilla de Reginald."
+        },
+        {
+          "respuesta": "Prestárselas a Hughes un día y volver a recogerlas.",
+          "consecuencia": "Tras esperar, puedo recuperarlas y restaurar igualmente la estatua."
+        },
+        {
+          "respuesta": "Permitir que Hughes se las quede.",
+          "consecuencia": "Cobro un adelanto, pero la estatua no se restaura. Una semana después Hughes ha muerto y no recibo el segundo pago."
+        }
+      ]
+    },
+    {
+      "tema": "El marido celoso",
+      "opciones": [
+        {
+          "respuesta": "Usar Axii para que se marche.",
+          "consecuencia": "Evito el combate y las piezas permanecen intactas."
+        },
+        {
+          "respuesta": "Resolverlo a puñetazos.",
+          "consecuencia": "Si pierdo, el marido puede romper las piezas mientras estoy inconsciente y ya no podré devolverlas intactas."
+        }
+      ]
+    }
+  ],
+  "372": [
+    {
+      "tema": "La bruja del Risco del Lince",
+      "opciones": [
+        {
+          "respuesta": "Pedir ayuda con humildad después de leer el libro y aceptar el trato del mechón de pelo.",
+          "consecuencia": "Aprendo el ritual que permite dar reposo a Daphne."
+        },
+        {
+          "respuesta": "Investigar qué ocurrió con Gareth y hacer el ritual por mi cuenta con su hueso y el pañuelo.",
+          "consecuencia": "También puedo liberar a Daphne en paz si reúno las condiciones."
+        },
+        {
+          "respuesta": "Amenazar a la bruja para que levante la maldición.",
+          "consecuencia": "Tras el enfrentamiento, su manera de liberar a Daphne acaba provocando la muerte de Jacob."
+        }
+      ]
+    }
+  ],
+  "379": [
+    {
+      "tema": "El nombre del torneo",
+      "opciones": [
+        {
+          "respuesta": "Inscribirme como Geralt de Rivia.",
+          "consecuencia": "Los premios llevan esa heráldica y cambia el encuentro personal vinculado a la inscripción."
+        },
+        {
+          "respuesta": "Inscribirme como Ravix.",
+          "consecuencia": "Los premios usan la heráldica de Ravix y se desarrolla la variante correspondiente del encuentro. No decide por sí solo el ritual de Vivienne."
+        }
+      ]
+    }
+  ],
+  "414": [
+    {
+      "tema": "El pago de Odolan",
+      "opciones": [
+        {
+          "respuesta": "Aceptar las monedas.",
+          "consecuencia": "Cobro la recompensa acordada."
+        },
+        {
+          "respuesta": "Renunciar al dinero.",
+          "consecuencia": "Odolan conserva las coronas y entrega una amatista como agradecimiento."
+        }
+      ]
+    }
+  ],
+  "457": [
+    {
+      "tema": "El regreso de François",
+      "opciones": [
+        {
+          "respuesta": "Mantenerlo vivo y convencerlo de regresar con Jacquette.",
+          "consecuencia": "El caballero vuelve con su prometida y puedo informar de su regreso."
+        },
+        {
+          "respuesta": "Dejar que siga buscando otras hazañas.",
+          "consecuencia": "No vuelve a preparar la boda en ese momento y puedo conservar el trofeo."
+        },
+        {
+          "respuesta": "No conseguir protegerlo durante el combate.",
+          "consecuencia": "François muere. Debo comunicarlo a Jacquette; no hay una conversación posterior que lo devuelva a la vida."
+        }
+      ]
+    }
+  ],
+  "109": [
+    {
+      "tema": "El destino de Ciri",
+      "opciones": [
+        {
+          "respuesta": "Apoyar a Ciri durante el viaje y seguir hacia Montaña Calva sin visitar a Emhyr.",
+          "consecuencia": "Si Ciri sobrevive, puede emprender el camino de bruja. En el epílogo le entrego Zireael."
+        },
+        {
+          "respuesta": "Apoyarla, llevarla ante Emhyr y asegurar la victoria de Nilfgaard.",
+          "consecuencia": "Si Ciri sobrevive y se cumplen esas condiciones, puede convertirse en emperatriz. Para la victoria imperial, elimino a Radovid y defiendo a Roche, Veo y Thaler en Razón de estado."
+        },
+        {
+          "respuesta": "Acumular decisiones que debilitan su confianza.",
+          "consecuencia": "Ciri no regresa del Frío Blanco. En el epílogo de Velen busco a la Moira superviviente y el medallón de Vesemir."
+        }
+      ]
+    }
+  ],
+  "182": [
+    {
+      "tema": "La visita a Corvo Bianco",
+      "opciones": [
+        {
+          "respuesta": "Consolidar una relación con Yennefer o Triss en sus misiones.",
+          "consecuencia": "La pareja que resulte de esas decisiones puede visitarme en Corvo Bianco."
+        },
+        {
+          "respuesta": "Llegar sin una pareja consolidada.",
+          "consecuencia": "La visita puede corresponder a Ciri o Jaskier según el desenlace del juego base. Si inicio Blood and Wine como aventura independiente, me visita Jaskier."
+        }
+      ]
+    }
+  ]
+}

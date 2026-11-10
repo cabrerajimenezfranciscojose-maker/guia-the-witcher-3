@@ -1,0 +1,15 @@
+{
+  "pagina": 2,
+  "imagen": "edicion-blanca/color/retrato-encuadre-completo.png",
+  "personas": 15,
+  "validacion_usuario": "Validada por el usuario",
+  "correcciones": [
+    "Encuadre ampliado: ningún personaje recortado",
+    "Ciri con dos piernas y dos botas visibles",
+    "Todos los brujos con medallón colgado",
+    "Geralt sin espadas en la espalda",
+    "Retirados adornos verticales en extremos de segunda fila"
+  ],
+  "metodo": "Ediciones sucesivas con la herramienta de imágenes integrada",
+  "instruccion_final": "Mantener los quince personajes completos, anatomía corregida de Ciri y medallones de cada escuela; añadir únicamente el medallón del lobo que faltaba a Geralt."
+}

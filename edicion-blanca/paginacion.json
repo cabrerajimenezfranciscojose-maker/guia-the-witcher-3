@@ -1,0 +1,3832 @@
+[
+  {
+    "origen": 1,
+    "pagina": 1,
+    "titulo": "The Witcher 3 Remastered · El diario de Geralt"
+  },
+  {
+    "origen": "retrato",
+    "pagina": 2,
+    "titulo": "Retrato de los brujos de la trilogía en Kaer Morhen"
+  },
+  {
+    "origen": 2,
+    "pagina": 3,
+    "titulo": "Relato de Geralt"
+  },
+  {
+    "origen": 3,
+    "pagina": 4,
+    "titulo": "Índice"
+  },
+  {
+    "origen": 17,
+    "pagina": 5,
+    "titulo": "1 · Misiones principales"
+  },
+  {
+    "origen": 18,
+    "pagina": 6,
+    "titulo": "Prólogo · Kaer Morhen"
+  },
+  {
+    "origen": 21,
+    "pagina": 7,
+    "titulo": "Lila y grosellas · Huerto Blanco"
+  },
+  {
+    "origen": 22,
+    "pagina": 9,
+    "titulo": "La bestia de Huerto Blanco · Huerto Blanco"
+  },
+  {
+    "origen": 23,
+    "pagina": 11,
+    "titulo": "El incidente de Huerto Blanco · Huerto Blanco"
+  },
+  {
+    "origen": 25,
+    "pagina": 13,
+    "titulo": "Una audiencia con el emperador · Wyzima"
+  },
+  {
+    "origen": 26,
+    "pagina": 16,
+    "titulo": "Tras los pasos de Ciri · Wyzima"
+  },
+  {
+    "origen": 28,
+    "pagina": 17,
+    "titulo": "La conexión nilfgaardiana · Velen"
+  },
+  {
+    "origen": 29,
+    "pagina": 19,
+    "titulo": "El Barón Sanguinario · Velen"
+  },
+  {
+    "origen": 30,
+    "pagina": 21,
+    "titulo": "La historia de Ciri: El Rey de los Lobos · Velen"
+  },
+  {
+    "origen": 31,
+    "pagina": 23,
+    "titulo": "Asuntos familiares — La investigación · Velen"
+  },
+  {
+    "origen": 32,
+    "pagina": 25,
+    "titulo": "Una princesa en apuros · Velen"
+  },
+  {
+    "origen": 33,
+    "pagina": 27,
+    "titulo": "Asuntos familiares — La maldición y la doméstica · Velen"
+  },
+  {
+    "origen": 34,
+    "pagina": 29,
+    "titulo": "Asuntos familiares — El ritual y los testigos · Velen"
+  },
+  {
+    "origen": 35,
+    "pagina": 31,
+    "titulo": "La historia de Ciri: La carrera · Velen"
+  },
+  {
+    "origen": 36,
+    "pagina": 33,
+    "titulo": "La persecución de la bruja · Velen"
+  },
+  {
+    "origen": 37,
+    "pagina": 35,
+    "titulo": "Deambulando en la oscuridad — Los símbolos del mago · Velen"
+  },
+  {
+    "origen": 38,
+    "pagina": 37,
+    "titulo": "Deambulando en la oscuridad — La Cacería y la salida · Velen"
+  },
+  {
+    "origen": 39,
+    "pagina": 39,
+    "titulo": "Las Damas del Bosque — El rastro de dulces · Velen"
+  },
+  {
+    "origen": 40,
+    "pagina": 41,
+    "titulo": "Las Damas del Bosque — El encargo de las Damas · Velen"
+  },
+  {
+    "origen": 41,
+    "pagina": 43,
+    "titulo": "La Loma de los Susurros · Velen"
+  },
+  {
+    "origen": 42,
+    "pagina": 45,
+    "titulo": "La historia de Ciri: La huida de la ciénaga · Velen"
+  },
+  {
+    "origen": 43,
+    "pagina": 47,
+    "titulo": "La historia de Ciri: Desde las sombras · Velen"
+  },
+  {
+    "origen": 45,
+    "pagina": 49,
+    "titulo": "Las piras de Novigrado · Novigrado"
+  },
+  {
+    "origen": 46,
+    "pagina": 51,
+    "titulo": "Soñando en Novigrado · Novigrado"
+  },
+  {
+    "origen": 47,
+    "pagina": 53,
+    "titulo": "Flores rotas · Novigrado"
+  },
+  {
+    "origen": 48,
+    "pagina": 55,
+    "titulo": "En busca de Bastardo Hijo — Las pistas de la ciudad · Novigrado"
+  },
+  {
+    "origen": 49,
+    "pagina": 58,
+    "titulo": "En busca de Bastardo Hijo — Roche y Oxenfurt · Novigrado"
+  },
+  {
+    "origen": 50,
+    "pagina": 60,
+    "titulo": "La historia de Ciri: La visita a Bastardo Hijo · Novigrado"
+  },
+  {
+    "origen": 51,
+    "pagina": 62,
+    "titulo": "Un favor para Radovid · Novigrado"
+  },
+  {
+    "origen": 52,
+    "pagina": 64,
+    "titulo": "El tesoro del conde Reuven — El robo y sus huellas · Novigrado"
+  },
+  {
+    "origen": 53,
+    "pagina": 66,
+    "titulo": "El tesoro del conde Reuven — Menge y las decisiones · Novigrado"
+  },
+  {
+    "origen": 54,
+    "pagina": 69,
+    "titulo": "Una solución teatral · Novigrado"
+  },
+  {
+    "origen": 55,
+    "pagina": 71,
+    "titulo": "Poeta bajo presión · Novigrado"
+  },
+  {
+    "origen": 56,
+    "pagina": 72,
+    "titulo": "La historia de Ciri: A velocidad de vértigo · Novigrado"
+  },
+  {
+    "origen": 58,
+    "pagina": 73,
+    "titulo": "Destino: Skellige · Skellige"
+  },
+  {
+    "origen": 59,
+    "pagina": 75,
+    "titulo": "El rey ha muerto: ¡larga vida al rey! · Skellige"
+  },
+  {
+    "origen": 60,
+    "pagina": 77,
+    "titulo": "Ecos del pasado · Skellige"
+  },
+  {
+    "origen": 61,
+    "pagina": 78,
+    "titulo": "Desaparecidos · Skellige"
+  },
+  {
+    "origen": 62,
+    "pagina": 79,
+    "titulo": "El que no tiene nombre · Skellige"
+  },
+  {
+    "origen": 63,
+    "pagina": 80,
+    "titulo": "La calma antes de la tormenta · Skellige"
+  },
+  {
+    "origen": 64,
+    "pagina": 81,
+    "titulo": "Un pasajero misterioso · Skellige"
+  },
+  {
+    "origen": 66,
+    "pagina": 82,
+    "titulo": "Patito feo · Velen"
+  },
+  {
+    "origen": 68,
+    "pagina": 83,
+    "titulo": "Alteraciones · Kaer Morhen"
+  },
+  {
+    "origen": 69,
+    "pagina": 84,
+    "titulo": "La prueba final · Kaer Morhen"
+  },
+  {
+    "origen": 70,
+    "pagina": 86,
+    "titulo": "Cebo para un colihendido · Kaer Morhen"
+  },
+  {
+    "origen": 71,
+    "pagina": 87,
+    "titulo": "No hay sitio como el hogar · Kaer Morhen"
+  },
+  {
+    "origen": 72,
+    "pagina": 89,
+    "titulo": "Va fail, Elaine · Kaer Morhen"
+  },
+  {
+    "origen": 74,
+    "pagina": 90,
+    "titulo": "Camaradas de armas: Velen · Velen"
+  },
+  {
+    "origen": 75,
+    "pagina": 91,
+    "titulo": "Camaradas de armas: Velen · Velen"
+  },
+  {
+    "origen": 77,
+    "pagina": 92,
+    "titulo": "Camaradas de armas: Novigrado · Novigrado"
+  },
+  {
+    "origen": 79,
+    "pagina": 93,
+    "titulo": "Camaradas de armas: Skellige · Skellige"
+  },
+  {
+    "origen": 81,
+    "pagina": 94,
+    "titulo": "Camaradas de armas: Nilfgaard · Wyzima"
+  },
+  {
+    "origen": 83,
+    "pagina": 95,
+    "titulo": "La Isla de las Brumas · Isla de las Brumas"
+  },
+  {
+    "origen": 85,
+    "pagina": 96,
+    "titulo": "La batalla de Kaer Morhen · Kaer Morhen"
+  },
+  {
+    "origen": 86,
+    "pagina": 98,
+    "titulo": "La batalla de Kaer Morhen · Kaer Morhen"
+  },
+  {
+    "origen": 87,
+    "pagina": 99,
+    "titulo": "Sangre en el campo de batalla · Kaer Morhen"
+  },
+  {
+    "origen": 89,
+    "pagina": 102,
+    "titulo": "Montaña Calva · Velen"
+  },
+  {
+    "origen": 90,
+    "pagina": 103,
+    "titulo": "Montaña Calva · Velen"
+  },
+  {
+    "origen": 92,
+    "pagina": 105,
+    "titulo": "Preparativos finales · Novigrado"
+  },
+  {
+    "origen": 93,
+    "pagina": 107,
+    "titulo": "La gran fuga · Novigrado"
+  },
+  {
+    "origen": 94,
+    "pagina": 109,
+    "titulo": "Agradecimiento · Novigrado"
+  },
+  {
+    "origen": 95,
+    "pagina": 111,
+    "titulo": "Obviedad aplastante · Novigrado"
+  },
+  {
+    "origen": 96,
+    "pagina": 113,
+    "titulo": "Un último favor · Novigrado"
+  },
+  {
+    "origen": 97,
+    "pagina": 115,
+    "titulo": "Tres no son multitud · Novigrado"
+  },
+  {
+    "origen": 99,
+    "pagina": 117,
+    "titulo": "A través del tiempo y el espacio · Otros mundos"
+  },
+  {
+    "origen": 101,
+    "pagina": 118,
+    "titulo": "Preparativos de batalla · Skellige"
+  },
+  {
+    "origen": 102,
+    "pagina": 119,
+    "titulo": "Veni Vidi Vigo · Skellige"
+  },
+  {
+    "origen": 103,
+    "pagina": 120,
+    "titulo": "La piedra solar · Skellige"
+  },
+  {
+    "origen": 104,
+    "pagina": 121,
+    "titulo": "La piedra solar · Skellige"
+  },
+  {
+    "origen": 105,
+    "pagina": 122,
+    "titulo": "Una hija de la vieja sangre · Skellige"
+  },
+  {
+    "origen": 106,
+    "pagina": 124,
+    "titulo": "La tumba de Skjall · Skellige"
+  },
+  {
+    "origen": 107,
+    "pagina": 125,
+    "titulo": "Hielo quebradizo · Skellige"
+  },
+  {
+    "origen": 108,
+    "pagina": 126,
+    "titulo": "Hielo quebradizo · Skellige"
+  },
+  {
+    "origen": 109,
+    "pagina": 127,
+    "titulo": "Tedd Deireadh, la Era Final · Skellige"
+  },
+  {
+    "origen": 111,
+    "pagina": 129,
+    "titulo": "Algo termina, algo comienza · Velen"
+  },
+  {
+    "origen": 113,
+    "pagina": 131,
+    "titulo": "Algo termina, algo comienza · Wyzima"
+  },
+  {
+    "origen": 115,
+    "pagina": 132,
+    "titulo": "Algo termina, algo comienza · Huerto Blanco"
+  },
+  {
+    "origen": 116,
+    "pagina": 133,
+    "titulo": "Algo termina, algo comienza · Huerto Blanco"
+  },
+  {
+    "origen": 117,
+    "pagina": 134,
+    "titulo": "Hearts of Stone"
+  },
+  {
+    "origen": 119,
+    "pagina": 135,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 120,
+    "pagina": 136,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 121,
+    "pagina": 137,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 122,
+    "pagina": 138,
+    "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 123,
+    "pagina": 140,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 124,
+    "pagina": 141,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 125,
+    "pagina": 142,
+    "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 126,
+    "pagina": 143,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 127,
+    "pagina": 144,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 128,
+    "pagina": 145,
+    "titulo": "Ábrete, sésamo: Allanamiento de morada · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 129,
+    "pagina": 146,
+    "titulo": "Ábrete, sésamo: El ladrón de cajas fuertes · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 130,
+    "pagina": 148,
+    "titulo": "Ábrete, sésamo: Condimentos de brujo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 131,
+    "pagina": 150,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 132,
+    "pagina": 151,
+    "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 133,
+    "pagina": 153,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 134,
+    "pagina": 154,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 135,
+    "pagina": 155,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 136,
+    "pagina": 156,
+    "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 137,
+    "pagina": 158,
+    "titulo": "Quien siembra vientos... · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 139,
+    "pagina": 159,
+    "titulo": "Quien siembra vientos... · Velen"
+  },
+  {
+    "origen": 140,
+    "pagina": 161,
+    "titulo": "Quien siembra vientos... · Velen"
+  },
+  {
+    "origen": 141,
+    "pagina": 163,
+    "titulo": "Quien siembra vientos... · Velen"
+  },
+  {
+    "origen": 142,
+    "pagina": 164,
+    "titulo": "Blood and Wine"
+  },
+  {
+    "origen": 144,
+    "pagina": 165,
+    "titulo": "Embajadores de la tierra del vino · Velen"
+  },
+  {
+    "origen": 146,
+    "pagina": 167,
+    "titulo": "La bestia de Toussaint · Toussaint"
+  },
+  {
+    "origen": 147,
+    "pagina": 168,
+    "titulo": "La bestia de Toussaint · Toussaint"
+  },
+  {
+    "origen": 148,
+    "pagina": 169,
+    "titulo": "La bestia de Toussaint · Toussaint"
+  },
+  {
+    "origen": 149,
+    "pagina": 170,
+    "titulo": "La bestia de Toussaint · Toussaint"
+  },
+  {
+    "origen": 150,
+    "pagina": 172,
+    "titulo": "La bestia de Toussaint · Toussaint"
+  },
+  {
+    "origen": 151,
+    "pagina": 173,
+    "titulo": "Regueros de sangre · Toussaint"
+  },
+  {
+    "origen": 152,
+    "pagina": 174,
+    "titulo": "Pasar el trance · Toussaint"
+  },
+  {
+    "origen": 153,
+    "pagina": 175,
+    "titulo": "Pasar el trance · Toussaint"
+  },
+  {
+    "origen": 154,
+    "pagina": 177,
+    "titulo": "Pasar el trance · Toussaint"
+  },
+  {
+    "origen": 155,
+    "pagina": 178,
+    "titulo": "Dime quién te limpia las botas y te diré quién eres · Toussaint"
+  },
+  {
+    "origen": 156,
+    "pagina": 179,
+    "titulo": "El vino es sagrado · Toussaint"
+  },
+  {
+    "origen": 157,
+    "pagina": 180,
+    "titulo": "El vino es sagrado · Toussaint"
+  },
+  {
+    "origen": 158,
+    "pagina": 181,
+    "titulo": "El hombre de Cintra · Toussaint"
+  },
+  {
+    "origen": 159,
+    "pagina": 182,
+    "titulo": "El hombre de Cintra · Toussaint"
+  },
+  {
+    "origen": 160,
+    "pagina": 183,
+    "titulo": "La toma del castillo · Toussaint"
+  },
+  {
+    "origen": 161,
+    "pagina": 185,
+    "titulo": "La toma del castillo · Toussaint"
+  },
+  {
+    "origen": 162,
+    "pagina": 186,
+    "titulo": "La noche de los colmillos largos · Toussaint"
+  },
+  {
+    "origen": 163,
+    "pagina": 188,
+    "titulo": "La noche de los colmillos largos · Toussaint"
+  },
+  {
+    "origen": 164,
+    "pagina": 189,
+    "titulo": "La noche de los colmillos largos · Toussaint"
+  },
+  {
+    "origen": 166,
+    "pagina": 190,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas"
+  },
+  {
+    "origen": 167,
+    "pagina": 191,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas"
+  },
+  {
+    "origen": 168,
+    "pagina": 193,
+    "titulo": "Por colinas y valles... · País de las Mil Fábulas"
+  },
+  {
+    "origen": 170,
+    "pagina": 195,
+    "titulo": "Sangre fácil · Toussaint"
+  },
+  {
+    "origen": 171,
+    "pagina": 196,
+    "titulo": "Sangre fácil · Toussaint"
+  },
+  {
+    "origen": 172,
+    "pagina": 197,
+    "titulo": "De lo antiguo y lo oculto · Toussaint"
+  },
+  {
+    "origen": 173,
+    "pagina": 198,
+    "titulo": "De lo antiguo y lo oculto · Toussaint"
+  },
+  {
+    "origen": 174,
+    "pagina": 199,
+    "titulo": "Tesham Mutna · Toussaint"
+  },
+  {
+    "origen": 175,
+    "pagina": 201,
+    "titulo": "Tesham Mutna · Toussaint"
+  },
+  {
+    "origen": 176,
+    "pagina": 202,
+    "titulo": "Pompa y extraña circunstancia · Toussaint"
+  },
+  {
+    "origen": 177,
+    "pagina": 203,
+    "titulo": "Pompa y extraña circunstancia · Toussaint"
+  },
+  {
+    "origen": 178,
+    "pagina": 205,
+    "titulo": "Pompa y extraña circunstancia · Toussaint"
+  },
+  {
+    "origen": 179,
+    "pagina": 206,
+    "titulo": "Pompa y extraña circunstancia · Toussaint"
+  },
+  {
+    "origen": 180,
+    "pagina": 207,
+    "titulo": "Las arpilleras son las nuevas rayas · Toussaint"
+  },
+  {
+    "origen": 181,
+    "pagina": 208,
+    "titulo": "Las arpilleras son las nuevas rayas · Toussaint"
+  },
+  {
+    "origen": 182,
+    "pagina": 210,
+    "titulo": "Por muy humilde que sea... · Toussaint"
+  },
+  {
+    "origen": 183,
+    "pagina": 212,
+    "titulo": "2 · Misiones secundarias"
+  },
+  {
+    "origen": 184,
+    "pagina": 213,
+    "titulo": "2.1 · Huerto Blanco"
+  },
+  {
+    "origen": 185,
+    "pagina": 214,
+    "titulo": "2.1.1 · Una sartén inmaculada · Huerto Blanco"
+  },
+  {
+    "origen": 186,
+    "pagina": 216,
+    "titulo": "2.1.2 · Desaparecido en combate · Huerto Blanco"
+  },
+  {
+    "origen": 187,
+    "pagina": 218,
+    "titulo": "2.1.3 · En el lecho de muerte · Huerto Blanco"
+  },
+  {
+    "origen": 188,
+    "pagina": 220,
+    "titulo": "2.1.4 · Un cargamento precioso · Huerto Blanco"
+  },
+  {
+    "origen": 189,
+    "pagina": 222,
+    "titulo": "2.1.5 · Un incendiario retorcido · Huerto Blanco"
+  },
+  {
+    "origen": 190,
+    "pagina": 225,
+    "titulo": "2.1.6 · Un amigo fiel · Huerto Blanco"
+  },
+  {
+    "origen": 712,
+    "pagina": 226,
+    "titulo": "2.1.7 · Oro de los desertores — Búsqueda del tesoro — Huerto Blanco"
+  },
+  {
+    "origen": 713,
+    "pagina": 227,
+    "titulo": "2.1.8 · Dinero sucio — Búsqueda del tesoro — Huerto Blanco"
+  },
+  {
+    "origen": 714,
+    "pagina": 228,
+    "titulo": "2.1.9 · Objetos valiosos temerios — Búsqueda del tesoro — Huerto Blanco"
+  },
+  {
+    "origen": 191,
+    "pagina": 229,
+    "titulo": "2.2 · Velen"
+  },
+  {
+    "origen": 192,
+    "pagina": 230,
+    "titulo": "2.2.1 · La habitación de Ciri · Velen"
+  },
+  {
+    "origen": 193,
+    "pagina": 231,
+    "titulo": "2.2.2 · La lámpara mágica · Velen"
+  },
+  {
+    "origen": 194,
+    "pagina": 232,
+    "titulo": "2.2.3 · La invitación de Keira Metz · Velen"
+  },
+  {
+    "origen": 195,
+    "pagina": 233,
+    "titulo": "2.2.4 · Una torre llena de ratones · Velen"
+  },
+  {
+    "origen": 196,
+    "pagina": 234,
+    "titulo": "2.2.4 · Una torre llena de ratones · Velen"
+  },
+  {
+    "origen": 197,
+    "pagina": 236,
+    "titulo": "2.2.5 · Un favor para un amigo · Velen"
+  },
+  {
+    "origen": 198,
+    "pagina": 238,
+    "titulo": "2.2.6 · Para el avance del saber · Velen"
+  },
+  {
+    "origen": 199,
+    "pagina": 240,
+    "titulo": "2.2.7 · La Víspera de los Antepasados · Velen"
+  },
+  {
+    "origen": 200,
+    "pagina": 241,
+    "titulo": "2.2.8 · Corazón salvaje · Velen"
+  },
+  {
+    "origen": 201,
+    "pagina": 243,
+    "titulo": "2.2.9 · Un dios codicioso · Velen"
+  },
+  {
+    "origen": 202,
+    "pagina": 245,
+    "titulo": "2.2.10 · La verdad está en las estrellas · Velen"
+  },
+  {
+    "origen": 203,
+    "pagina": 246,
+    "titulo": "2.2.11 · La caída de la casa de Reardon · Velen"
+  },
+  {
+    "origen": 204,
+    "pagina": 247,
+    "titulo": "2.2.12 · Fantasmas del pasado · Velen"
+  },
+  {
+    "origen": 205,
+    "pagina": 248,
+    "titulo": "2.2.12 · Fantasmas del pasado · Velen"
+  },
+  {
+    "origen": 206,
+    "pagina": 250,
+    "titulo": "2.2.13 · Vuelve al Cenagal del Jorobado · Velen"
+  },
+  {
+    "origen": 207,
+    "pagina": 251,
+    "titulo": "2.2.13 · Vuelve al Cenagal del Jorobado · Velen"
+  },
+  {
+    "origen": 208,
+    "pagina": 253,
+    "titulo": "2.2.14 · No pasarás · Velen"
+  },
+  {
+    "origen": 209,
+    "pagina": 254,
+    "titulo": "2.2.15 · Documentos falsos · Velen"
+  },
+  {
+    "origen": 210,
+    "pagina": 255,
+    "titulo": "2.2.16 · Cosecha amarga · Velen"
+  },
+  {
+    "origen": 211,
+    "pagina": 256,
+    "titulo": "2.2.17 · Piras fúnebres · Velen"
+  },
+  {
+    "origen": 212,
+    "pagina": 257,
+    "titulo": "2.2.18 · Defensor de la fe · Velen"
+  },
+  {
+    "origen": 213,
+    "pagina": 258,
+    "titulo": "2.2.19 · Ritual de despedida · Velen"
+  },
+  {
+    "origen": 214,
+    "pagina": 259,
+    "titulo": "2.2.20 · Morir en la hoguera · Velen"
+  },
+  {
+    "origen": 215,
+    "pagina": 261,
+    "titulo": "2.2.21 · Mercancías peligrosas · Velen"
+  },
+  {
+    "origen": 216,
+    "pagina": 262,
+    "titulo": "2.2.22 · Lazos de sangre · Velen"
+  },
+  {
+    "origen": 217,
+    "pagina": 264,
+    "titulo": "2.2.23 · Un brujo de pacotilla · Velen"
+  },
+  {
+    "origen": 218,
+    "pagina": 266,
+    "titulo": "2.2.24 · Maestros armeros · Velen"
+  },
+  {
+    "origen": 219,
+    "pagina": 267,
+    "titulo": "2.2.24 · Maestros armeros · Velen"
+  },
+  {
+    "origen": 220,
+    "pagina": 268,
+    "titulo": "2.2.25 · Voluntario · Velen"
+  },
+  {
+    "origen": 221,
+    "pagina": 270,
+    "titulo": "2.2.26 · Las crueles trampas del amor · Velen"
+  },
+  {
+    "origen": 222,
+    "pagina": 272,
+    "titulo": "2.2.27 · Carreras: Percha del Cuervo · Velen"
+  },
+  {
+    "origen": 223,
+    "pagina": 273,
+    "titulo": "2.2.28 · Puños de furia: Velen · Velen"
+  },
+  {
+    "origen": 224,
+    "pagina": 275,
+    "titulo": "2.2.29 · Gwynt: jugadores de Velen · Velen"
+  },
+  {
+    "origen": 225,
+    "pagina": 276,
+    "titulo": "2.2.30 · Gwynt: jugar contra posaderos · Velen"
+  },
+  {
+    "origen": 226,
+    "pagina": 277,
+    "titulo": "2.2.31 · Colecciónalas todas · Velen"
+  },
+  {
+    "origen": 716,
+    "pagina": 278,
+    "titulo": "2.2.32 · Un desafortunado giro de los acontecimientos — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 717,
+    "pagina": 279,
+    "titulo": "2.2.33 · Las cosas que los hombres hacen por dinero... — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 718,
+    "pagina": 280,
+    "titulo": "2.2.34 · Dote — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 719,
+    "pagina": 281,
+    "titulo": "2.2.35 · Oro manchado de sangre — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 720,
+    "pagina": 282,
+    "titulo": "2.2.36 · Mala suerte — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 721,
+    "pagina": 283,
+    "titulo": "2.2.37 · Objetos perdidos — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 722,
+    "pagina": 284,
+    "titulo": "2.2.38 · De la sartén al fuego — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 723,
+    "pagina": 285,
+    "titulo": "2.2.39 · Oculto del mundo — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 724,
+    "pagina": 286,
+    "titulo": "2.2.40 · Tesoro hundido — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 725,
+    "pagina": 287,
+    "titulo": "2.2.41 · Un error demasiado caro — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 726,
+    "pagina": 288,
+    "titulo": "2.2.42 · Una súplica ignorada — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 727,
+    "pagina": 289,
+    "titulo": "2.2.43 · El tesoro de la reina Zuleyka — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 728,
+    "pagina": 290,
+    "titulo": "2.2.44 · Con los dioses no se juega — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 729,
+    "pagina": 291,
+    "titulo": "2.2.45 · Los muertos no pueden defenderse — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 730,
+    "pagina": 292,
+    "titulo": "2.2.46 · Cofre hundido — Búsqueda del tesoro — Velen"
+  },
+  {
+    "origen": 227,
+    "pagina": 293,
+    "titulo": "2.3 · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 228,
+    "pagina": 294,
+    "titulo": "2.3.1 · Sobre espadas y albóndigas · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 229,
+    "pagina": 295,
+    "titulo": "2.3.1 · Sobre espadas y albóndigas · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 230,
+    "pagina": 296,
+    "titulo": "2.3.2 · Clases de esgrima · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 231,
+    "pagina": 298,
+    "titulo": "2.3.3 · Un viejo amigo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 232,
+    "pagina": 299,
+    "titulo": "2.3.4 · El almacén de las tribulaciones · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 233,
+    "pagina": 300,
+    "titulo": "2.3.5 · Mensajes ocultos de corte nilfgaardiano · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 234,
+    "pagina": 301,
+    "titulo": "2.3.6 · Un libro en la tumba · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 235,
+    "pagina": 303,
+    "titulo": "2.3.7 · El gallinero vacío · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 236,
+    "pagina": 304,
+    "titulo": "2.3.8 · La hospitalidad de Novigrado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 237,
+    "pagina": 306,
+    "titulo": "2.3.9 · Un paseo por los muelles · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 238,
+    "pagina": 308,
+    "titulo": "2.3.10 · El cabaré · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 239,
+    "pagina": 309,
+    "titulo": "2.3.10 · El cabaré · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 240,
+    "pagina": 311,
+    "titulo": "2.3.11 · Pecados carnales · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 241,
+    "pagina": 312,
+    "titulo": "2.3.11 · Pecados carnales · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 242,
+    "pagina": 313,
+    "titulo": "2.3.11 · Pecados carnales · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 243,
+    "pagina": 315,
+    "titulo": "2.3.12 · Un juego peligroso · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 244,
+    "pagina": 316,
+    "titulo": "2.3.12 · Un juego peligroso · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 245,
+    "pagina": 318,
+    "titulo": "2.3.13 · Cuestión de vida o muerte · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 246,
+    "pagina": 319,
+    "titulo": "2.3.13 · Cuestión de vida o muerte · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 247,
+    "pagina": 321,
+    "titulo": "2.3.14 · Ahora o nunca · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 248,
+    "pagina": 323,
+    "titulo": "2.3.14 · Ahora o nunca · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 249,
+    "pagina": 324,
+    "titulo": "2.3.14 · Ahora o nunca · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 250,
+    "pagina": 326,
+    "titulo": "2.3.15 · Una conspiración mortal · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 251,
+    "pagina": 327,
+    "titulo": "2.3.16 · La más buscada de Redania · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 252,
+    "pagina": 328,
+    "titulo": "2.3.16 · La más buscada de Redania · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 253,
+    "pagina": 330,
+    "titulo": "2.3.17 · Ojo por ojo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 254,
+    "pagina": 332,
+    "titulo": "2.3.18 · La estatuilla del noble · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 255,
+    "pagina": 333,
+    "titulo": "2.3.19 · La estatuilla del soldado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 256,
+    "pagina": 334,
+    "titulo": "2.3.20 · El dilema del documento enano · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 257,
+    "pagina": 335,
+    "titulo": "2.3.21 · ¡A la calle! · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 258,
+    "pagina": 336,
+    "titulo": "2.3.22 · Eh, ¿quieres echarle un vistazo a la mercancía? · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 259,
+    "pagina": 338,
+    "titulo": "2.3.23 · Un granero de problemas · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 260,
+    "pagina": 339,
+    "titulo": "2.3.24 · Caperucita · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 261,
+    "pagina": 341,
+    "titulo": "2.3.25 · Una yegua asustada · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 262,
+    "pagina": 343,
+    "titulo": "2.3.26 · Un barrio duro · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 263,
+    "pagina": 344,
+    "titulo": "2.3.27 · De los derivados lácteos y la oscuridad · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 264,
+    "pagina": 345,
+    "titulo": "2.3.28 · Novigrado, ciudad cerrada · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 265,
+    "pagina": 346,
+    "titulo": "2.3.29 · Novigrado, ciudad cerrada · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 266,
+    "pagina": 348,
+    "titulo": "2.3.30 · Las bandas de Novigrado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 267,
+    "pagina": 349,
+    "titulo": "2.3.31 · Honor entre ladrones · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 268,
+    "pagina": 350,
+    "titulo": "2.3.32 · Gwynt: Jugadores de la gran ciudad · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 269,
+    "pagina": 351,
+    "titulo": "2.3.33 · Gwynt: Viejos amigos · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 270,
+    "pagina": 352,
+    "titulo": "2.3.34 · Gwynt: Jugar con Thaler · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 271,
+    "pagina": 353,
+    "titulo": "2.3.35 · Puños de furia: Novigrado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 272,
+    "pagina": 355,
+    "titulo": "2.3.36 · Carrera: El derby en memoria del gran Erasmus Vegelbud · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 273,
+    "pagina": 356,
+    "titulo": "2.3.37 · Apuestas altas · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 274,
+    "pagina": 357,
+    "titulo": "2.3.37 · Apuestas altas · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 275,
+    "pagina": 358,
+    "titulo": "2.3.38 · Tirando del hilo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 276,
+    "pagina": 359,
+    "titulo": "2.3.38 · Tirando del hilo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 277,
+    "pagina": 361,
+    "titulo": "2.3.38 · Tirando del hilo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 278,
+    "pagina": 363,
+    "titulo": "2.3.39 · Una perla negra · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 279,
+    "pagina": 364,
+    "titulo": "2.3.40 · Razón de estado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 280,
+    "pagina": 365,
+    "titulo": "2.3.40 · Razón de estado · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 281,
+    "pagina": 367,
+    "titulo": "2.3.41 · Casa encantada · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 732,
+    "pagina": 368,
+    "titulo": "2.3.42 · Costa de naufragios — Búsqueda del tesoro — Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 733,
+    "pagina": 369,
+    "titulo": "2.3.43 · Botín del campo de batalla — Búsqueda del tesoro — Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 282,
+    "pagina": 370,
+    "titulo": "2.4 · Skellige"
+  },
+  {
+    "origen": 283,
+    "pagina": 371,
+    "titulo": "2.4.1 · Posesión · Skellige"
+  },
+  {
+    "origen": 284,
+    "pagina": 372,
+    "titulo": "2.4.1 · Posesión · Skellige"
+  },
+  {
+    "origen": 285,
+    "pagina": 374,
+    "titulo": "2.4.1 · Posesión · Skellige"
+  },
+  {
+    "origen": 286,
+    "pagina": 375,
+    "titulo": "2.4.2 · El señor de Undvik · Skellige"
+  },
+  {
+    "origen": 287,
+    "pagina": 376,
+    "titulo": "2.4.2 · El señor de Undvik · Skellige"
+  },
+  {
+    "origen": 288,
+    "pagina": 378,
+    "titulo": "2.4.2 · El señor de Undvik · Skellige"
+  },
+  {
+    "origen": 289,
+    "pagina": 380,
+    "titulo": "2.4.3 · La maniobra del rey · Skellige"
+  },
+  {
+    "origen": 290,
+    "pagina": 382,
+    "titulo": "2.4.3 · La maniobra del rey · Skellige"
+  },
+  {
+    "origen": 291,
+    "pagina": 384,
+    "titulo": "2.4.3 · La maniobra del rey · Skellige"
+  },
+  {
+    "origen": 292,
+    "pagina": 386,
+    "titulo": "2.4.4 · La coronación · Skellige"
+  },
+  {
+    "origen": 293,
+    "pagina": 387,
+    "titulo": "2.4.5 · El último deseo · Skellige"
+  },
+  {
+    "origen": 294,
+    "pagina": 388,
+    "titulo": "2.4.5 · El último deseo · Skellige"
+  },
+  {
+    "origen": 295,
+    "pagina": 390,
+    "titulo": "2.4.6 · Piel de lobo · Skellige"
+  },
+  {
+    "origen": 296,
+    "pagina": 391,
+    "titulo": "2.4.6 · Piel de lobo · Skellige"
+  },
+  {
+    "origen": 297,
+    "pagina": 393,
+    "titulo": "2.4.7 · La espada de la familia · Skellige"
+  },
+  {
+    "origen": 298,
+    "pagina": 394,
+    "titulo": "2.4.8 · La dama de hierro · Skellige"
+  },
+  {
+    "origen": 299,
+    "pagina": 396,
+    "titulo": "2.4.9 · El amo de la arena · Skellige"
+  },
+  {
+    "origen": 300,
+    "pagina": 397,
+    "titulo": "2.4.10 · Un espíritu libre · Skellige"
+  },
+  {
+    "origen": 301,
+    "pagina": 398,
+    "titulo": "2.4.11 · El nithing · Skellige"
+  },
+  {
+    "origen": 302,
+    "pagina": 400,
+    "titulo": "2.4.12 · Terapia de choque · Skellige"
+  },
+  {
+    "origen": 303,
+    "pagina": 401,
+    "titulo": "2.4.13 · Digno de confianza · Skellige"
+  },
+  {
+    "origen": 304,
+    "pagina": 402,
+    "titulo": "2.4.14 · La senda de los guerreros · Skellige"
+  },
+  {
+    "origen": 305,
+    "pagina": 403,
+    "titulo": "2.4.15 · Crimen y castigo · Skellige"
+  },
+  {
+    "origen": 306,
+    "pagina": 405,
+    "titulo": "2.4.16 · El precio del honor · Skellige"
+  },
+  {
+    "origen": 307,
+    "pagina": 407,
+    "titulo": "2.4.17 · Un aserradero abandonado · Skellige"
+  },
+  {
+    "origen": 308,
+    "pagina": 408,
+    "titulo": "2.4.18 · Tiempos difíciles · Skellige"
+  },
+  {
+    "origen": 309,
+    "pagina": 409,
+    "titulo": "2.4.19 · ¿El que lo encuentra se lo queda? · Skellige"
+  },
+  {
+    "origen": 310,
+    "pagina": 410,
+    "titulo": "2.4.20 · Un cuerno valioso · Skellige"
+  },
+  {
+    "origen": 311,
+    "pagina": 411,
+    "titulo": "2.4.21 · La triste historia de los hermanos Grossbart · Skellige"
+  },
+  {
+    "origen": 312,
+    "pagina": 413,
+    "titulo": "2.4.22 · La moza secuestrada · Skellige"
+  },
+  {
+    "origen": 313,
+    "pagina": 414,
+    "titulo": "2.4.23 · Prácticas en alquimia avanzada · Skellige"
+  },
+  {
+    "origen": 314,
+    "pagina": 416,
+    "titulo": "2.4.24 · Forastero en tierra extraña · Skellige"
+  },
+  {
+    "origen": 315,
+    "pagina": 418,
+    "titulo": "2.4.25 · La Cueva de los Sueños · Skellige"
+  },
+  {
+    "origen": 316,
+    "pagina": 420,
+    "titulo": "2.4.26 · La torre surgida de la nada · Skellige"
+  },
+  {
+    "origen": 317,
+    "pagina": 422,
+    "titulo": "2.4.27 · Carne en venta · Skellige"
+  },
+  {
+    "origen": 318,
+    "pagina": 424,
+    "titulo": "2.4.28 · La amada del bardo · Skellige"
+  },
+  {
+    "origen": 319,
+    "pagina": 425,
+    "titulo": "2.4.29 · Paz interrumpida · Skellige"
+  },
+  {
+    "origen": 320,
+    "pagina": 426,
+    "titulo": "2.4.30 · Una deuda sin saldar · Skellige"
+  },
+  {
+    "origen": 321,
+    "pagina": 428,
+    "titulo": "2.4.31 · Puños de furia: Skellige · Skellige"
+  },
+  {
+    "origen": 322,
+    "pagina": 429,
+    "titulo": "2.4.32 · Puños de furia: Campeón de campeones · Skellige"
+  },
+  {
+    "origen": 323,
+    "pagina": 430,
+    "titulo": "2.4.33 · Las Cacerías de los Héroes: Fayrlund · Skellige"
+  },
+  {
+    "origen": 324,
+    "pagina": 431,
+    "titulo": "2.4.34 · Gwynt: estilo de Skellige · Skellige"
+  },
+  {
+    "origen": 325,
+    "pagina": 432,
+    "titulo": "2.4.35 · Las Cacerías de los Héroes: Fyresdal · Skellige"
+  },
+  {
+    "origen": 326,
+    "pagina": 433,
+    "titulo": "2.4.36 · Las Cacerías de los Héroes: Kaer Trolde · Skellige"
+  },
+  {
+    "origen": 327,
+    "pagina": 434,
+    "titulo": "2.4.37 · Las Cacerías de los Héroes: ¡Por la gloria de la diosa! · Skellige"
+  },
+  {
+    "origen": 328,
+    "pagina": 435,
+    "titulo": "2.4.38 · De una tierra muy, muy lejana · Skellige"
+  },
+  {
+    "origen": 329,
+    "pagina": 437,
+    "titulo": "2.4.39 · Los temerarios mueren jóvenes · Skellige"
+  },
+  {
+    "origen": 330,
+    "pagina": 438,
+    "titulo": "2.4.40 · En el corazón del bosque · Skellige"
+  },
+  {
+    "origen": 331,
+    "pagina": 440,
+    "titulo": "2.4.41 · Por fama y gloria · Skellige"
+  },
+  {
+    "origen": 332,
+    "pagina": 441,
+    "titulo": "2.4.42 · Robo a mano armada · Skellige"
+  },
+  {
+    "origen": 333,
+    "pagina": 442,
+    "titulo": "2.4.43 · Lobos y troles · Skellige"
+  },
+  {
+    "origen": 334,
+    "pagina": 443,
+    "titulo": "2.4.44 · Emboscadas en los caminos · Skellige"
+  },
+  {
+    "origen": 335,
+    "pagina": 444,
+    "titulo": "2.4.45 · Sirenas y saqueadores · Skellige"
+  },
+  {
+    "origen": 336,
+    "pagina": 446,
+    "titulo": "2.4.46 · El peregrino de Faroe · Skellige"
+  },
+  {
+    "origen": 735,
+    "pagina": 447,
+    "titulo": "2.4.47 · Herencia — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 736,
+    "pagina": 448,
+    "titulo": "2.4.48 · ¡Alabada sea Freya! — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 737,
+    "pagina": 449,
+    "titulo": "2.4.49 · La X señala el lugar — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 738,
+    "pagina": 450,
+    "titulo": "2.4.50 · Fortuna familiar — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 739,
+    "pagina": 451,
+    "titulo": "2.4.51 · Perlas costeras — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 740,
+    "pagina": 452,
+    "titulo": "2.4.52 · Tesoro nilfgaardiano — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 741,
+    "pagina": 453,
+    "titulo": "2.4.53 · Cargamento de gran valor — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 742,
+    "pagina": 454,
+    "titulo": "2.4.54 · Ruinas, tesoro escondido, ya sabes… — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 743,
+    "pagina": 455,
+    "titulo": "2.4.55 · Atajo — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 744,
+    "pagina": 456,
+    "titulo": "2.4.56 · El desafío de las águilas — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 745,
+    "pagina": 457,
+    "titulo": "2.4.57 · El tesoro de un desgraciado — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 746,
+    "pagina": 458,
+    "titulo": "2.4.58 · Oculto en las profundidades — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 747,
+    "pagina": 459,
+    "titulo": "2.4.59 · El tesoro de Flancoférreo — Búsqueda del tesoro — Skellige"
+  },
+  {
+    "origen": 337,
+    "pagina": 460,
+    "titulo": "2.5 · Kaer Morhen"
+  },
+  {
+    "origen": 338,
+    "pagina": 461,
+    "titulo": "2.5.1 · Bastión · Kaer Morhen"
+  },
+  {
+    "origen": 339,
+    "pagina": 462,
+    "titulo": "2.5.2 · La espada de Berengar · Kaer Morhen"
+  },
+  {
+    "origen": 340,
+    "pagina": 463,
+    "titulo": "2.5.3 · Efecto invernadero · Kaer Morhen"
+  },
+  {
+    "origen": 341,
+    "pagina": 464,
+    "titulo": "2.5.4 · La forja de los brujos · Kaer Morhen"
+  },
+  {
+    "origen": 342,
+    "pagina": 465,
+    "titulo": "2.5.5 · Matamonstruos · Kaer Morhen"
+  },
+  {
+    "origen": 343,
+    "pagina": 466,
+    "titulo": "2.5.6 · Encuentro en la cueva de las pruebas · Kaer Morhen"
+  },
+  {
+    "origen": 344,
+    "pagina": 467,
+    "titulo": "2.6 · Velen — DLC gratuitos"
+  },
+  {
+    "origen": 345,
+    "pagina": 468,
+    "titulo": "2.6.1 · No es oro todo lo que reluce · Velen — DLC gratuitos"
+  },
+  {
+    "origen": 346,
+    "pagina": 470,
+    "titulo": "2.6.2 · Donde juegan el gato y el lobo · Velen — DLC gratuitos"
+  },
+  {
+    "origen": 347,
+    "pagina": 472,
+    "titulo": "2.6.3 · Coge lo que quieras · Velen — DLC gratuitos"
+  },
+  {
+    "origen": 348,
+    "pagina": 473,
+    "titulo": "2.7 · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 349,
+    "pagina": 474,
+    "titulo": "2.7.1 · Hechizar: Costes iniciales · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 350,
+    "pagina": 475,
+    "titulo": "2.7.2 · Hechizar: La calidad se paga · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 351,
+    "pagina": 476,
+    "titulo": "2.7.3 · Coleccionista ávido · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 352,
+    "pagina": 477,
+    "titulo": "2.7.4 · Sin rastro · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 353,
+    "pagina": 479,
+    "titulo": "2.7.5 · Una medianoche despejada · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 354,
+    "pagina": 481,
+    "titulo": "2.7.6 · Carreras: Veloces como el viento del oeste · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 355,
+    "pagina": 482,
+    "titulo": "2.7.7 · Rosa sobre campo de gules · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 356,
+    "pagina": 483,
+    "titulo": "2.7.8 · Llega el recaudador de impuestos · Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 749,
+    "pagina": 485,
+    "titulo": "2.7.9 · La capilla maldita — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 750,
+    "pagina": 486,
+    "titulo": "2.7.10 · Un oscuro legado — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 751,
+    "pagina": 487,
+    "titulo": "2.7.11 · Cadena perpetua en Drakenborg — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 752,
+    "pagina": 488,
+    "titulo": "2.7.12 · De las lejanas costas de Ofir — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 753,
+    "pagina": 489,
+    "titulo": "2.7.13 · La Fuerza Aérea Real — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 754,
+    "pagina": 490,
+    "titulo": "2.7.14 · La vida secreta del conde Romilly — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 755,
+    "pagina": 491,
+    "titulo": "2.7.15 · Una herencia inesperada — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 756,
+    "pagina": 492,
+    "titulo": "2.7.16 · Espada, hambre y perfidia — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 757,
+    "pagina": 493,
+    "titulo": "2.7.17 · El topo — Búsqueda del tesoro — Novigrado y Oxenfurt — Hearts of Stone"
+  },
+  {
+    "origen": 357,
+    "pagina": 494,
+    "titulo": "2.8 · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 358,
+    "pagina": 495,
+    "titulo": "2.8.1 · Hogar, dulce hogar · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 359,
+    "pagina": 496,
+    "titulo": "2.8.2 · El juego del hambre · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 360,
+    "pagina": 498,
+    "titulo": "2.8.3 · Dichosa burocracia · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 361,
+    "pagina": 500,
+    "titulo": "2.8.4 · Afronta lo desconocido · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 362,
+    "pagina": 501,
+    "titulo": "2.8.4 · Afronta lo desconocido — Continuación · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 363,
+    "pagina": 502,
+    "titulo": "2.8.5 · Haced caso a papá · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 364,
+    "pagina": 504,
+    "titulo": "2.8.6 · La castración del héroe · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 365,
+    "pagina": 507,
+    "titulo": "2.8.7 · Recreación histórica · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 366,
+    "pagina": 508,
+    "titulo": "2.8.8 · Hasta que el brujo nos separe · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 367,
+    "pagina": 510,
+    "titulo": "2.8.8 · Hasta que el brujo nos separe · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 368,
+    "pagina": 511,
+    "titulo": "2.8.9 · Solo puede quedar uno · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 369,
+    "pagina": 512,
+    "titulo": "2.8.10 · Retrato del brujo senescente · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 370,
+    "pagina": 513,
+    "titulo": "2.8.11 · Caballero a sueldo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 371,
+    "pagina": 514,
+    "titulo": "2.8.11 · Caballero a sueldo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 372,
+    "pagina": 515,
+    "titulo": "2.8.12 · Un relato caballeresco · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 373,
+    "pagina": 517,
+    "titulo": "2.8.12 · Un relato caballeresco · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 374,
+    "pagina": 519,
+    "titulo": "2.8.13 · Las Guerras del Vino: Belgaard · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 375,
+    "pagina": 521,
+    "titulo": "2.8.13 · Las Guerras del Vino: Belgaard · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 376,
+    "pagina": 522,
+    "titulo": "2.8.13 · Las Guerras del Vino: Belgaard · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 377,
+    "pagina": 523,
+    "titulo": "2.8.14 · Las Guerras del Vino: Coronata · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 378,
+    "pagina": 525,
+    "titulo": "2.8.15 · Las Guerras del Vino: Vermentino · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 379,
+    "pagina": 527,
+    "titulo": "2.8.16 · Obsesión de caballero · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 380,
+    "pagina": 529,
+    "titulo": "2.8.16 · Obsesión de caballero · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 381,
+    "pagina": 530,
+    "titulo": "2.8.16 · Obsesión de caballero · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 382,
+    "pagina": 532,
+    "titulo": "2.8.16 · Obsesión de caballero · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 383,
+    "pagina": 533,
+    "titulo": "2.8.17 · Las Guerras del Vino: Deus ex machina · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 384,
+    "pagina": 534,
+    "titulo": "2.8.18 · Las Guerras del Vino: Extraños compañeros de cama · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 385,
+    "pagina": 535,
+    "titulo": "2.8.19 · Tras las huellas de Lebioda · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 386,
+    "pagina": 536,
+    "titulo": "2.8.20 · Tras las huellas de Lebioda: el primer grupo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 387,
+    "pagina": 537,
+    "titulo": "2.8.21 · Tras las huellas de Lebioda: el segundo grupo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 388,
+    "pagina": 538,
+    "titulo": "2.8.22 · Tras las huellas de Lebioda: el tercer grupo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 389,
+    "pagina": 539,
+    "titulo": "2.8.23 · Tras las huellas de Lebioda: el cuarto grupo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 390,
+    "pagina": 540,
+    "titulo": "2.8.24 · Tras las huellas de Lebioda: el quinto grupo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 391,
+    "pagina": 541,
+    "titulo": "2.8.25 · Gwynt: Skellige entra en juego · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 392,
+    "pagina": 542,
+    "titulo": "2.8.26 · Gwynt: el Gran Torneo de Beauclair · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 393,
+    "pagina": 544,
+    "titulo": "2.8.26 · Gwynt: el Gran Torneo de Beauclair · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 394,
+    "pagina": 545,
+    "titulo": "2.8.27 · ¡Maestro, maestro, maestro y maestro! · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 395,
+    "pagina": 546,
+    "titulo": "2.8.28 · Lobo salvaje · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 396,
+    "pagina": 547,
+    "titulo": "2.8.29 · Puños de Furia: Toussaint · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 397,
+    "pagina": 548,
+    "titulo": "2.8.30 · Ventajas de ser un recluso · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 398,
+    "pagina": 549,
+    "titulo": "2.8.31 · Cantares de tijeras y brujos · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 399,
+    "pagina": 550,
+    "titulo": "2.8.31 · Cantares de tijeras y brujos · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 400,
+    "pagina": 552,
+    "titulo": "2.8.32 · Las palabras del profeta · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 401,
+    "pagina": 553,
+    "titulo": "2.8.33 · Sociedad protectora de bestias · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 402,
+    "pagina": 554,
+    "titulo": "2.8.33 · Sociedad protectora de bestias · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 403,
+    "pagina": 556,
+    "titulo": "2.8.34 · Contrato de viticultor: La cueva de Chuchote · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 404,
+    "pagina": 557,
+    "titulo": "2.8.35 · Contrato de viticultor: El almacén de Riberacalma · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 405,
+    "pagina": 558,
+    "titulo": "2.8.36 · Contrato de viticultor: Limpieza a fondo · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 406,
+    "pagina": 559,
+    "titulo": "2.8.37 · Contrato de viticultor: Cima del Duchaton · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 407,
+    "pagina": 560,
+    "titulo": "2.8.38 · Contrato de viticultor: Las laderas de Dun Tynne · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 408,
+    "pagina": 561,
+    "titulo": "2.8.39 · Gwynt en la prisión · Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 759,
+    "pagina": 562,
+    "titulo": "2.8.40 · Las últimas fechorías de la banda de Selina — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 760,
+    "pagina": 563,
+    "titulo": "2.8.41 · What Was This About Again? — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 761,
+    "pagina": 564,
+    "titulo": "2.8.42 · La maldición de Carnarvon — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 762,
+    "pagina": 565,
+    "titulo": "2.8.43 · La vuelta al mundo en… ocho días — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 763,
+    "pagina": 566,
+    "titulo": "2.8.44 · La viuda negra — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 764,
+    "pagina": 567,
+    "titulo": "2.8.45 · El experimento de la prisión de Toussaint — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 765,
+    "pagina": 568,
+    "titulo": "2.8.46 · Las cuitas del joven François — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 766,
+    "pagina": 569,
+    "titulo": "2.8.47 · Aparte de eso, ¿te ha gustado la obra? — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 767,
+    "pagina": 570,
+    "titulo": "2.8.48 · Un jardinero infiel — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 768,
+    "pagina": 571,
+    "titulo": "2.8.49 · Escapismo aplicado — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 769,
+    "pagina": 572,
+    "titulo": "2.8.50 · Filibert siempre paga sus deudas — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 770,
+    "pagina": 573,
+    "titulo": "2.8.51 · Esperando a Goe y Doh — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 771,
+    "pagina": 574,
+    "titulo": "2.8.52 · A vueltas con las cucharas — Búsqueda del tesoro — Toussaint — Blood and Wine"
+  },
+  {
+    "origen": 409,
+    "pagina": 575,
+    "titulo": "2.9 · País de las Mil Fábulas"
+  },
+  {
+    "origen": 410,
+    "pagina": 576,
+    "titulo": "2.9.1 · De oca a oca · País de las Mil Fábulas"
+  },
+  {
+    "origen": 411,
+    "pagina": 577,
+    "titulo": "3 · Contratos de brujo"
+  },
+  {
+    "origen": 412,
+    "pagina": 578,
+    "titulo": "3.1 · Huerto Blanco"
+  },
+  {
+    "origen": 413,
+    "pagina": 579,
+    "titulo": "3.1.1 · Contrato: El diablo del pozo · Huerto Blanco"
+  },
+  {
+    "origen": 414,
+    "pagina": 580,
+    "titulo": "3.1.1 · Contrato: El diablo del pozo · Huerto Blanco"
+  },
+  {
+    "origen": 415,
+    "pagina": 582,
+    "titulo": "3.2 · Velen"
+  },
+  {
+    "origen": 416,
+    "pagina": 583,
+    "titulo": "3.2.1 · Contrato: Monstruo chillón · Velen"
+  },
+  {
+    "origen": 417,
+    "pagina": 585,
+    "titulo": "3.2.2 · Contrato: Jenny de los bosques · Velen"
+  },
+  {
+    "origen": 418,
+    "pagina": 586,
+    "titulo": "3.2.3 · Contrato: La viuda alegre · Velen"
+  },
+  {
+    "origen": 419,
+    "pagina": 587,
+    "titulo": "3.2.4 · Contrato: Huellas misteriosas · Velen"
+  },
+  {
+    "origen": 420,
+    "pagina": 588,
+    "titulo": "3.2.5 · Contrato: La cosa del pantano · Velen"
+  },
+  {
+    "origen": 421,
+    "pagina": 589,
+    "titulo": "3.2.6 · Contrato: La bestia del bosque · Velen"
+  },
+  {
+    "origen": 422,
+    "pagina": 591,
+    "titulo": "3.2.7 · Contrato: La patrulla desaparecida · Velen"
+  },
+  {
+    "origen": 423,
+    "pagina": 592,
+    "titulo": "3.2.8 · Contrato: El misterio de los asesinatos de Senderos · Velen"
+  },
+  {
+    "origen": 424,
+    "pagina": 593,
+    "titulo": "3.2.9 · Contrato: Hermano desaparecido · Velen"
+  },
+  {
+    "origen": 425,
+    "pagina": 595,
+    "titulo": "3.2.10 · Contrato: El fantasma de la ruta comercial · Velen"
+  },
+  {
+    "origen": 426,
+    "pagina": 596,
+    "titulo": "3.2.11 · Contrato: El grifo de las tierras altas · Velen"
+  },
+  {
+    "origen": 427,
+    "pagina": 597,
+    "titulo": "3.3 · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 428,
+    "pagina": 598,
+    "titulo": "3.3.1 · Contrato: El borracho de Oxenfurt · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 429,
+    "pagina": 599,
+    "titulo": "3.3.2 · Contrato: La criatura del bosque de Oxenfurt · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 430,
+    "pagina": 601,
+    "titulo": "3.3.3 · Contrato: El fantasma apicultor · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 431,
+    "pagina": 602,
+    "titulo": "3.3.4 · Contrato: Placeres mortales · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 432,
+    "pagina": 604,
+    "titulo": "3.3.5 · Contrato: Puertas cerrándose a portazos · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 433,
+    "pagina": 605,
+    "titulo": "3.3.6 · Contrato: Un ladrón esquivo · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 434,
+    "pagina": 607,
+    "titulo": "3.3.7 · Contrato: El señor del bosque · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 435,
+    "pagina": 608,
+    "titulo": "3.3.8 · Contrato: La Dama blanca · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 436,
+    "pagina": 609,
+    "titulo": "3.4 · Skellige"
+  },
+  {
+    "origen": 437,
+    "pagina": 610,
+    "titulo": "3.4.1 · Contrato: Muire d'yaeblen · Skellige"
+  },
+  {
+    "origen": 438,
+    "pagina": 611,
+    "titulo": "3.4.2 · Contrato: El fantasma de Eldberg · Skellige"
+  },
+  {
+    "origen": 439,
+    "pagina": 613,
+    "titulo": "3.4.3 · Contrato: Dragón · Skellige"
+  },
+  {
+    "origen": 440,
+    "pagina": 615,
+    "titulo": "3.4.4 · Contrato: Aquí llega el novio · Skellige"
+  },
+  {
+    "origen": 441,
+    "pagina": 617,
+    "titulo": "3.4.5 · Contrato: Hijo desaparecido · Skellige"
+  },
+  {
+    "origen": 442,
+    "pagina": 618,
+    "titulo": "3.4.6 · Contrato: Una extraña bestia · Skellige"
+  },
+  {
+    "origen": 443,
+    "pagina": 619,
+    "titulo": "3.5 · Velen"
+  },
+  {
+    "origen": 444,
+    "pagina": 620,
+    "titulo": "3.5.1 · Contrato: La bestia de Villabona · Velen"
+  },
+  {
+    "origen": 445,
+    "pagina": 621,
+    "titulo": "3.6 · Skellige"
+  },
+  {
+    "origen": 446,
+    "pagina": 622,
+    "titulo": "3.6.1 · Contrato: Mineros desaparecidos · Skellige"
+  },
+  {
+    "origen": 447,
+    "pagina": 624,
+    "titulo": "3.6.2 · Contrato: El más buscado de Skellige · Skellige"
+  },
+  {
+    "origen": 448,
+    "pagina": 626,
+    "titulo": "3.6.2 · Contrato: El más buscado de Skellige · Skellige"
+  },
+  {
+    "origen": 449,
+    "pagina": 628,
+    "titulo": "3.7 · Toussaint"
+  },
+  {
+    "origen": 450,
+    "pagina": 629,
+    "titulo": "3.7.1 · Caza mayor · Toussaint"
+  },
+  {
+    "origen": 451,
+    "pagina": 630,
+    "titulo": "3.7.1 · Caza mayor · Toussaint"
+  },
+  {
+    "origen": 452,
+    "pagina": 631,
+    "titulo": "3.7.2 · Contrato: El monstruo de Tufo · Toussaint"
+  },
+  {
+    "origen": 453,
+    "pagina": 632,
+    "titulo": "3.7.2 · Contrato: El monstruo de Tufo · Toussaint"
+  },
+  {
+    "origen": 454,
+    "pagina": 634,
+    "titulo": "3.7.3 · Contrato: Ganado aerotransportado · Toussaint"
+  },
+  {
+    "origen": 455,
+    "pagina": 635,
+    "titulo": "3.7.4 · Fantasmas equinos · Toussaint"
+  },
+  {
+    "origen": 456,
+    "pagina": 637,
+    "titulo": "3.7.4 · Fantasmas equinos · Toussaint"
+  },
+  {
+    "origen": 457,
+    "pagina": 639,
+    "titulo": "3.7.5 · Nobleza no obliga · Toussaint"
+  },
+  {
+    "origen": 470,
+    "pagina": 641,
+    "titulo": "4 · Glosario"
+  },
+  {
+    "origen": 471,
+    "pagina": 642,
+    "titulo": "4.1 · Bestias"
+  },
+  {
+    "origen": 472,
+    "pagina": 643,
+    "titulo": "4.1.1 · Lobos y perros"
+  },
+  {
+    "origen": 473,
+    "pagina": 644,
+    "titulo": "4.1.2 · Osos"
+  },
+  {
+    "origen": 474,
+    "pagina": 645,
+    "titulo": "4.1.3 · Jabalíes salvajes"
+  },
+  {
+    "origen": 475,
+    "pagina": 646,
+    "titulo": "4.1.4 · Panteras"
+  },
+  {
+    "origen": 476,
+    "pagina": 647,
+    "titulo": "4.2 · Constructos"
+  },
+  {
+    "origen": 477,
+    "pagina": 649,
+    "titulo": "4.2.1 · Gólems y elementales de tierra"
+  },
+  {
+    "origen": 478,
+    "pagina": 650,
+    "titulo": "4.2.2 · Fuego y hielo"
+  },
+  {
+    "origen": 479,
+    "pagina": 651,
+    "titulo": "4.2.3 · Gárgolas"
+  },
+  {
+    "origen": 480,
+    "pagina": 652,
+    "titulo": "4.2.4 · Sabuesos de la Cacería Salvaje"
+  },
+  {
+    "origen": 481,
+    "pagina": 653,
+    "titulo": "4.2.5 · Djinns"
+  },
+  {
+    "origen": 482,
+    "pagina": 654,
+    "titulo": "4.2.6 · Duendes"
+  },
+  {
+    "origen": 483,
+    "pagina": 655,
+    "titulo": "4.3 · Dracónidos"
+  },
+  {
+    "origen": 484,
+    "pagina": 656,
+    "titulo": "4.3.1 · Basiliscos y gallotrices"
+  },
+  {
+    "origen": 485,
+    "pagina": 657,
+    "titulo": "4.3.2 · Colihendidos y wyvernos"
+  },
+  {
+    "origen": 486,
+    "pagina": 658,
+    "titulo": "4.3.3 · Eslizones"
+  },
+  {
+    "origen": 487,
+    "pagina": 659,
+    "titulo": "4.4 · Espectros"
+  },
+  {
+    "origen": 488,
+    "pagina": 660,
+    "titulo": "4.4.1 · Apariciones del día y la noche"
+  },
+  {
+    "origen": 489,
+    "pagina": 661,
+    "titulo": "4.4.2 · Hyms y doncellas de la peste"
+  },
+  {
+    "origen": 490,
+    "pagina": 662,
+    "titulo": "4.4.3 · Espectros de las expansiones"
+  },
+  {
+    "origen": 491,
+    "pagina": 663,
+    "titulo": "4.5 · Híbridos"
+  },
+  {
+    "origen": 492,
+    "pagina": 664,
+    "titulo": "4.5.1 · Grifos y archigrifos"
+  },
+  {
+    "origen": 493,
+    "pagina": 665,
+    "titulo": "4.5.2 · Arpías, erynias y sirenas"
+  },
+  {
+    "origen": 494,
+    "pagina": 666,
+    "titulo": "4.5.3 · Súcubos"
+  },
+  {
+    "origen": 495,
+    "pagina": 667,
+    "titulo": "4.6 · Insectoides"
+  },
+  {
+    "origen": 496,
+    "pagina": 668,
+    "titulo": "4.6.1 · Arachas y aracnomorfos"
+  },
+  {
+    "origen": 497,
+    "pagina": 669,
+    "titulo": "4.6.2 · Endriagos y kikimoras"
+  },
+  {
+    "origen": 498,
+    "pagina": 670,
+    "titulo": "4.6.3 · Ciempiés y viudas pálidas"
+  },
+  {
+    "origen": 499,
+    "pagina": 671,
+    "titulo": "4.7 · Malditos"
+  },
+  {
+    "origen": 500,
+    "pagina": 672,
+    "titulo": "4.7.1 · Licántropos y berserkers"
+  },
+  {
+    "origen": 501,
+    "pagina": 673,
+    "titulo": "4.7.2 · El malogrado"
+  },
+  {
+    "origen": 502,
+    "pagina": 674,
+    "titulo": "4.7.3 · Maldiciones de las expansiones"
+  },
+  {
+    "origen": 503,
+    "pagina": 675,
+    "titulo": "4.8 · Necrófagos"
+  },
+  {
+    "origen": 504,
+    "pagina": 676,
+    "titulo": "4.8.1 · Ghules, alghuls y sumergidos"
+  },
+  {
+    "origen": 505,
+    "pagina": 677,
+    "titulo": "4.8.2 · Boiras, brujas y demonios podridos"
+  },
+  {
+    "origen": 506,
+    "pagina": 678,
+    "titulo": "4.8.3 · Las criaturas de Toussaint"
+  },
+  {
+    "origen": 507,
+    "pagina": 679,
+    "titulo": "4.9 · Ogroides"
+  },
+  {
+    "origen": 508,
+    "pagina": 680,
+    "titulo": "4.9.1 · Cíclopes y gigantes"
+  },
+  {
+    "origen": 509,
+    "pagina": 681,
+    "titulo": "4.9.2 · Nekkers"
+  },
+  {
+    "origen": 510,
+    "pagina": 682,
+    "titulo": "4.9.3 · Trols"
+  },
+  {
+    "origen": 511,
+    "pagina": 683,
+    "titulo": "4.10 · Relictos"
+  },
+  {
+    "origen": 512,
+    "pagina": 684,
+    "titulo": "4.10.1 · Leshens, demonios y chorts"
+  },
+  {
+    "origen": 513,
+    "pagina": 685,
+    "titulo": "4.10.2 · Los que pueden hablar"
+  },
+  {
+    "origen": 514,
+    "pagina": 686,
+    "titulo": "4.10.3 · Relictos de las expansiones"
+  },
+  {
+    "origen": 515,
+    "pagina": 687,
+    "titulo": "4.11 · Vampiros"
+  },
+  {
+    "origen": 516,
+    "pagina": 688,
+    "titulo": "4.11.1 · Ekimmaras y katakanes"
+  },
+  {
+    "origen": 517,
+    "pagina": 689,
+    "titulo": "4.11.2 · Los vampiros de Toussaint"
+  },
+  {
+    "origen": 518,
+    "pagina": 690,
+    "titulo": "4.11.3 · Regis y Dettlaff"
+  },
+  {
+    "origen": 519,
+    "pagina": 691,
+    "titulo": "5 · Gwynt"
+  },
+  {
+    "origen": 520,
+    "pagina": 692,
+    "titulo": "5.1 · Reinos del Norte"
+  },
+  {
+    "origen": 521,
+    "pagina": 693,
+    "titulo": "5.1.1 · Foltest: Rey de Temeria"
+  },
+  {
+    "origen": 522,
+    "pagina": 694,
+    "titulo": "5.1.2 · Foltest: Lord comandante del Norte"
+  },
+  {
+    "origen": 523,
+    "pagina": 695,
+    "titulo": "5.1.3 · Foltest: El Maestro de los Asedios"
+  },
+  {
+    "origen": 524,
+    "pagina": 696,
+    "titulo": "5.1.4 · Foltest: El Forjado en Acero"
+  },
+  {
+    "origen": 525,
+    "pagina": 697,
+    "titulo": "5.1.5 · Foltest: Hijo de Medell"
+  },
+  {
+    "origen": 526,
+    "pagina": 698,
+    "titulo": "5.1.6 · Vernon Roche"
+  },
+  {
+    "origen": 527,
+    "pagina": 699,
+    "titulo": "5.1.7 · John Natalis"
+  },
+  {
+    "origen": 528,
+    "pagina": 700,
+    "titulo": "5.1.8 · Esterad Thyssen"
+  },
+  {
+    "origen": 529,
+    "pagina": 701,
+    "titulo": "5.1.9 · Philippa Eilhart"
+  },
+  {
+    "origen": 530,
+    "pagina": 702,
+    "titulo": "5.1.10 · Catapulta"
+  },
+  {
+    "origen": 531,
+    "pagina": 703,
+    "titulo": "5.1.11 · Dethmold"
+  },
+  {
+    "origen": 532,
+    "pagina": 704,
+    "titulo": "5.1.12 · Trabuquete"
+  },
+  {
+    "origen": 533,
+    "pagina": 705,
+    "titulo": "5.1.13 · Balista"
+  },
+  {
+    "origen": 534,
+    "pagina": 706,
+    "titulo": "5.1.14 · Torre de asedio"
+  },
+  {
+    "origen": 535,
+    "pagina": 707,
+    "titulo": "5.1.15 · Ves"
+  },
+  {
+    "origen": 536,
+    "pagina": 708,
+    "titulo": "5.1.16 · Siegfried de Denesle"
+  },
+  {
+    "origen": 537,
+    "pagina": 709,
+    "titulo": "5.1.17 · Keira Metz"
+  },
+  {
+    "origen": 538,
+    "pagina": 710,
+    "titulo": "5.1.18 · Sheala de Tancarville"
+  },
+  {
+    "origen": 539,
+    "pagina": 711,
+    "titulo": "5.1.19 · Príncipe Stennis"
+  },
+  {
+    "origen": 540,
+    "pagina": 712,
+    "titulo": "5.1.20 · Cazadragones saqueadores de Crinfrid"
+  },
+  {
+    "origen": 541,
+    "pagina": 713,
+    "titulo": "5.1.21 · Médico Estandarte de Dun"
+  },
+  {
+    "origen": 542,
+    "pagina": 714,
+    "titulo": "5.1.22 · Sigismund Dijkstra"
+  },
+  {
+    "origen": 543,
+    "pagina": 715,
+    "titulo": "5.1.23 · Sabrina Glevissig"
+  },
+  {
+    "origen": 544,
+    "pagina": 716,
+    "titulo": "5.1.24 · Sheldon Skaggs"
+  },
+  {
+    "origen": 545,
+    "pagina": 717,
+    "titulo": "5.1.25 · Comando Franjas Azules"
+  },
+  {
+    "origen": 546,
+    "pagina": 718,
+    "titulo": "5.1.26 · Yarpen Zigrin"
+  },
+  {
+    "origen": 547,
+    "pagina": 719,
+    "titulo": "5.1.27 · Thaler"
+  },
+  {
+    "origen": 548,
+    "pagina": 720,
+    "titulo": "5.1.28 · Tu puta madre la infantería"
+  },
+  {
+    "origen": 549,
+    "pagina": 721,
+    "titulo": "5.1.29 · Infante redaniano"
+  },
+  {
+    "origen": 550,
+    "pagina": 722,
+    "titulo": "5.1.30 · Experto en asedios kaedweni"
+  },
+  {
+    "origen": 551,
+    "pagina": 723,
+    "titulo": "5.2 · Imperio nilfgaardiano"
+  },
+  {
+    "origen": 552,
+    "pagina": 724,
+    "titulo": "5.2.1 · Emhyr var Emreis: Su Majestad Imperial"
+  },
+  {
+    "origen": 553,
+    "pagina": 725,
+    "titulo": "5.2.2 · Emhyr var Emreis: Emperador de Nilfgaard"
+  },
+  {
+    "origen": 554,
+    "pagina": 726,
+    "titulo": "5.2.3 · Emhyr var Emreis: La Llama Blanca"
+  },
+  {
+    "origen": 555,
+    "pagina": 727,
+    "titulo": "5.2.4 · Emhyr var Emreis: El Implacable"
+  },
+  {
+    "origen": 556,
+    "pagina": 728,
+    "titulo": "5.2.5 · Emhyr var Emreis: Invasor del Norte"
+  },
+  {
+    "origen": 557,
+    "pagina": 729,
+    "titulo": "5.2.6 · Letho de Guleta"
+  },
+  {
+    "origen": 558,
+    "pagina": 730,
+    "titulo": "5.2.7 · Menno Coehoorn"
+  },
+  {
+    "origen": 559,
+    "pagina": 731,
+    "titulo": "5.2.8 · Morvran Voorhis"
+  },
+  {
+    "origen": 560,
+    "pagina": 732,
+    "titulo": "5.2.9 · Tibor Eggebracht"
+  },
+  {
+    "origen": 561,
+    "pagina": 733,
+    "titulo": "5.2.10 · Arquero de la Infantería Negra"
+  },
+  {
+    "origen": 562,
+    "pagina": 734,
+    "titulo": "5.2.11 · Escorpión de Fuego Pesado de Zerrikania"
+  },
+  {
+    "origen": 563,
+    "pagina": 735,
+    "titulo": "5.2.12 · Stefan Skellen"
+  },
+  {
+    "origen": 564,
+    "pagina": 736,
+    "titulo": "5.2.13 · Shilard Fitz-Oesterlen"
+  },
+  {
+    "origen": 565,
+    "pagina": 737,
+    "titulo": "5.2.14 · Assire var Anahid"
+  },
+  {
+    "origen": 566,
+    "pagina": 738,
+    "titulo": "5.2.15 · Fringilla Vigo"
+  },
+  {
+    "origen": 567,
+    "pagina": 739,
+    "titulo": "5.2.16 · Cahir Mawr Dyffryn aep Ceallach"
+  },
+  {
+    "origen": 568,
+    "pagina": 740,
+    "titulo": "5.2.17 · Ingeniero de asedio"
+  },
+  {
+    "origen": 569,
+    "pagina": 741,
+    "titulo": "5.2.18 · Renuald aep Matsen"
+  },
+  {
+    "origen": 570,
+    "pagina": 742,
+    "titulo": "5.2.19 · Escorpión de Fuego de Zerrikania"
+  },
+  {
+    "origen": 571,
+    "pagina": 743,
+    "titulo": "5.2.20 · Emisario joven"
+  },
+  {
+    "origen": 572,
+    "pagina": 744,
+    "titulo": "5.2.21 · Cynthia"
+  },
+  {
+    "origen": 573,
+    "pagina": 745,
+    "titulo": "5.2.22 · Rainfarn"
+  },
+  {
+    "origen": 574,
+    "pagina": 746,
+    "titulo": "5.2.23 · Vanhemar"
+  },
+  {
+    "origen": 575,
+    "pagina": 747,
+    "titulo": "5.2.24 · Vattier de Rideaux"
+  },
+  {
+    "origen": 576,
+    "pagina": 748,
+    "titulo": "5.2.25 · Morteisen"
+  },
+  {
+    "origen": 577,
+    "pagina": 749,
+    "titulo": "5.2.26 · Mangana podrida"
+  },
+  {
+    "origen": 578,
+    "pagina": 750,
+    "titulo": "5.2.27 · Puttkammer"
+  },
+  {
+    "origen": 579,
+    "pagina": 751,
+    "titulo": "5.2.28 · Brigada Impera"
+  },
+  {
+    "origen": 580,
+    "pagina": 752,
+    "titulo": "5.2.29 · Albrich"
+  },
+  {
+    "origen": 581,
+    "pagina": 753,
+    "titulo": "5.2.30 · Sweers"
+  },
+  {
+    "origen": 582,
+    "pagina": 754,
+    "titulo": "5.2.31 · Vreemde"
+  },
+  {
+    "origen": 583,
+    "pagina": 755,
+    "titulo": "5.2.32 · Brigada de caballería de Nausicaa"
+  },
+  {
+    "origen": 584,
+    "pagina": 756,
+    "titulo": "5.2.33 · Arqueros auxiliares etolianos"
+  },
+  {
+    "origen": 585,
+    "pagina": 757,
+    "titulo": "5.2.34 · Apoyo de asedio"
+  },
+  {
+    "origen": 586,
+    "pagina": 758,
+    "titulo": "5.3 · Scoia’tael"
+  },
+  {
+    "origen": 587,
+    "pagina": 759,
+    "titulo": "5.3.1 · Francesca: Elfa de sangre pura"
+  },
+  {
+    "origen": 588,
+    "pagina": 760,
+    "titulo": "5.3.2 · Francesca: Margarita del Valle"
+  },
+  {
+    "origen": 589,
+    "pagina": 761,
+    "titulo": "5.3.3 · Francesca: La Hermosa"
+  },
+  {
+    "origen": 590,
+    "pagina": 762,
+    "titulo": "5.3.4 · Francesca: Reina de Dol Blathanna"
+  },
+  {
+    "origen": 591,
+    "pagina": 763,
+    "titulo": "5.3.5 · Francesca: Esperanza de los Aen Seidhe"
+  },
+  {
+    "origen": 592,
+    "pagina": 764,
+    "titulo": "5.3.6 · Eithné"
+  },
+  {
+    "origen": 593,
+    "pagina": 765,
+    "titulo": "5.3.7 · Saesenthessis"
+  },
+  {
+    "origen": 594,
+    "pagina": 766,
+    "titulo": "5.3.8 · Isengrim Faoiltiarna"
+  },
+  {
+    "origen": 595,
+    "pagina": 767,
+    "titulo": "5.3.9 · Iorveth"
+  },
+  {
+    "origen": 596,
+    "pagina": 768,
+    "titulo": "5.3.10 · Milva"
+  },
+  {
+    "origen": 597,
+    "pagina": 769,
+    "titulo": "5.3.11 · Schirrú"
+  },
+  {
+    "origen": 598,
+    "pagina": 770,
+    "titulo": "5.3.12 · Dennis Cranmer"
+  },
+  {
+    "origen": 599,
+    "pagina": 771,
+    "titulo": "5.3.13 · Ida Emean aep Sivney"
+  },
+  {
+    "origen": 600,
+    "pagina": 772,
+    "titulo": "5.3.14 · Filavandrel aen Fidhail"
+  },
+  {
+    "origen": 601,
+    "pagina": 773,
+    "titulo": "5.3.15 · Yaevinn"
+  },
+  {
+    "origen": 602,
+    "pagina": 774,
+    "titulo": "5.3.16 · Explorador de Dol Blathanna"
+  },
+  {
+    "origen": 603,
+    "pagina": 775,
+    "titulo": "5.3.17 · Barclay Els"
+  },
+  {
+    "origen": 604,
+    "pagina": 776,
+    "titulo": "5.3.18 · Contrabandista havekar"
+  },
+  {
+    "origen": 605,
+    "pagina": 777,
+    "titulo": "5.3.19 · Brigada de Vrihedd"
+  },
+  {
+    "origen": 606,
+    "pagina": 778,
+    "titulo": "5.3.20 · Defensores de Mahakam"
+  },
+  {
+    "origen": 607,
+    "pagina": 779,
+    "titulo": "5.3.21 · Cadete de Vrihedd"
+  },
+  {
+    "origen": 608,
+    "pagina": 780,
+    "titulo": "5.3.22 · Arquero de Dol Blathanna"
+  },
+  {
+    "origen": 609,
+    "pagina": 781,
+    "titulo": "5.3.23 · Ciaran aep Easnillien"
+  },
+  {
+    "origen": 610,
+    "pagina": 782,
+    "titulo": "5.3.24 · Hostigador enano"
+  },
+  {
+    "origen": 611,
+    "pagina": 783,
+    "titulo": "5.3.25 · Toruviel"
+  },
+  {
+    "origen": 612,
+    "pagina": 784,
+    "titulo": "5.3.26 · Hostigador élfico"
+  },
+  {
+    "origen": 613,
+    "pagina": 785,
+    "titulo": "5.3.27 · Riordain"
+  },
+  {
+    "origen": 614,
+    "pagina": 786,
+    "titulo": "5.3.28 · Sanador havekar"
+  },
+  {
+    "origen": 615,
+    "pagina": 787,
+    "titulo": "5.4 · Monstruos"
+  },
+  {
+    "origen": 616,
+    "pagina": 788,
+    "titulo": "5.4.1 · Eredin: Rey de la Cacería Salvaje"
+  },
+  {
+    "origen": 617,
+    "pagina": 789,
+    "titulo": "5.4.2 · Eredin: Comandante de los Jinetes Rojos"
+  },
+  {
+    "origen": 618,
+    "pagina": 790,
+    "titulo": "5.4.3 · Eredin, destructor de mundos"
+  },
+  {
+    "origen": 619,
+    "pagina": 791,
+    "titulo": "5.4.4 · Eredin, portador de muerte"
+  },
+  {
+    "origen": 620,
+    "pagina": 792,
+    "titulo": "5.4.5 · Eredin Bréacc Glas: El Traicionero"
+  },
+  {
+    "origen": 621,
+    "pagina": 793,
+    "titulo": "5.4.6 · Draug"
+  },
+  {
+    "origen": 622,
+    "pagina": 794,
+    "titulo": "5.4.7 · Imlerith"
+  },
+  {
+    "origen": 623,
+    "pagina": 795,
+    "titulo": "5.4.8 · Leshen"
+  },
+  {
+    "origen": 624,
+    "pagina": 796,
+    "titulo": "5.4.9 · Kayran"
+  },
+  {
+    "origen": 625,
+    "pagina": 797,
+    "titulo": "5.4.10 · Sapo"
+  },
+  {
+    "origen": 626,
+    "pagina": 798,
+    "titulo": "5.4.11 · Elemental de tierra"
+  },
+  {
+    "origen": 627,
+    "pagina": 799,
+    "titulo": "5.4.12 · Demonibestia"
+  },
+  {
+    "origen": 628,
+    "pagina": 800,
+    "titulo": "5.4.13 · Elemental de fuego"
+  },
+  {
+    "origen": 629,
+    "pagina": 801,
+    "titulo": "5.4.14 · Arachas descomunal"
+  },
+  {
+    "origen": 630,
+    "pagina": 802,
+    "titulo": "5.4.15 · Moira: Guisadora"
+  },
+  {
+    "origen": 631,
+    "pagina": 803,
+    "titulo": "5.4.16 · Moira: Tejedora"
+  },
+  {
+    "origen": 632,
+    "pagina": 804,
+    "titulo": "5.4.17 · Moira: Susurradora"
+  },
+  {
+    "origen": 633,
+    "pagina": 805,
+    "titulo": "5.4.18 · Colihendido"
+  },
+  {
+    "origen": 634,
+    "pagina": 806,
+    "titulo": "5.4.19 · Doncella de la peste"
+  },
+  {
+    "origen": 635,
+    "pagina": 807,
+    "titulo": "5.4.20 · Grifo"
+  },
+  {
+    "origen": 636,
+    "pagina": 808,
+    "titulo": "5.4.21 · Hombre lobo"
+  },
+  {
+    "origen": 637,
+    "pagina": 809,
+    "titulo": "5.4.22 · Espanto"
+  },
+  {
+    "origen": 638,
+    "pagina": 810,
+    "titulo": "5.4.23 · Gigante de hielo"
+  },
+  {
+    "origen": 639,
+    "pagina": 811,
+    "titulo": "5.4.24 · Bruja sepulcral"
+  },
+  {
+    "origen": 640,
+    "pagina": 812,
+    "titulo": "5.4.25 · Vampiro: katakan"
+  },
+  {
+    "origen": 641,
+    "pagina": 813,
+    "titulo": "5.4.26 · Malogrado"
+  },
+  {
+    "origen": 642,
+    "pagina": 814,
+    "titulo": "5.4.27 · Arachas"
+  },
+  {
+    "origen": 643,
+    "pagina": 815,
+    "titulo": "5.4.28 · Vampiro: ekimmara"
+  },
+  {
+    "origen": 644,
+    "pagina": 816,
+    "titulo": "5.4.29 · Vampiro: fledder"
+  },
+  {
+    "origen": 645,
+    "pagina": 817,
+    "titulo": "5.4.30 · Vampiro: garkain"
+  },
+  {
+    "origen": 646,
+    "pagina": 818,
+    "titulo": "5.4.31 · Vampiro: lamia"
+  },
+  {
+    "origen": 647,
+    "pagina": 819,
+    "titulo": "5.4.32 · Endriago"
+  },
+  {
+    "origen": 648,
+    "pagina": 820,
+    "titulo": "5.4.33 · Arpía"
+  },
+  {
+    "origen": 649,
+    "pagina": 821,
+    "titulo": "5.4.34 · Gallotriz"
+  },
+  {
+    "origen": 650,
+    "pagina": 822,
+    "titulo": "5.4.35 · Gárgola"
+  },
+  {
+    "origen": 651,
+    "pagina": 823,
+    "titulo": "5.4.36 · Arpía celaeno"
+  },
+  {
+    "origen": 652,
+    "pagina": 824,
+    "titulo": "5.4.37 · Boira"
+  },
+  {
+    "origen": 653,
+    "pagina": 825,
+    "titulo": "5.4.38 · Wyverno"
+  },
+  {
+    "origen": 654,
+    "pagina": 826,
+    "titulo": "5.4.39 · Nekker"
+  },
+  {
+    "origen": 655,
+    "pagina": 827,
+    "titulo": "5.4.40 · Ghul"
+  },
+  {
+    "origen": 656,
+    "pagina": 828,
+    "titulo": "5.5 · Skellige"
+  },
+  {
+    "origen": 657,
+    "pagina": 829,
+    "titulo": "5.5.1 · Crach an Craite"
+  },
+  {
+    "origen": 658,
+    "pagina": 830,
+    "titulo": "5.5.2 · Rey Bran"
+  },
+  {
+    "origen": 659,
+    "pagina": 831,
+    "titulo": "5.5.3 · Cerys"
+  },
+  {
+    "origen": 660,
+    "pagina": 832,
+    "titulo": "5.5.4 · Hjalmar"
+  },
+  {
+    "origen": 661,
+    "pagina": 833,
+    "titulo": "5.5.5 · Armiño"
+  },
+  {
+    "origen": 662,
+    "pagina": 834,
+    "titulo": "5.5.6 · Olaf"
+  },
+  {
+    "origen": 663,
+    "pagina": 835,
+    "titulo": "5.5.7 · Lugos el Loco"
+  },
+  {
+    "origen": 664,
+    "pagina": 836,
+    "titulo": "5.5.8 · Lugos el Azul"
+  },
+  {
+    "origen": 665,
+    "pagina": 837,
+    "titulo": "5.5.9 · Guerrero del clan an Craite"
+  },
+  {
+    "origen": 666,
+    "pagina": 838,
+    "titulo": "5.5.10 · Barcoluengo de guerra"
+  },
+  {
+    "origen": 667,
+    "pagina": 839,
+    "titulo": "5.5.11 · Arquero del clan Brokvar"
+  },
+  {
+    "origen": 668,
+    "pagina": 840,
+    "titulo": "5.5.12 · Pirata del clan Dimun"
+  },
+  {
+    "origen": 669,
+    "pagina": 841,
+    "titulo": "5.5.13 · Holger Mano Negra"
+  },
+  {
+    "origen": 670,
+    "pagina": 842,
+    "titulo": "5.5.14 · Donar an Hindar"
+  },
+  {
+    "origen": 671,
+    "pagina": 843,
+    "titulo": "5.5.15 · Udalryk"
+  },
+  {
+    "origen": 672,
+    "pagina": 844,
+    "titulo": "5.5.16 · Svanrige"
+  },
+  {
+    "origen": 673,
+    "pagina": 845,
+    "titulo": "5.5.17 · Berserker"
+  },
+  {
+    "origen": 674,
+    "pagina": 846,
+    "titulo": "5.5.18 · Armero del clan Tordarroch"
+  },
+  {
+    "origen": 675,
+    "pagina": 847,
+    "titulo": "5.5.19 · Escaldo del clan Heymaey"
+  },
+  {
+    "origen": 676,
+    "pagina": 848,
+    "titulo": "5.5.20 · Barcoluengo ligero"
+  },
+  {
+    "origen": 677,
+    "pagina": 849,
+    "titulo": "5.5.21 · Dama del escudo del clan Drummond"
+  },
+  {
+    "origen": 678,
+    "pagina": 850,
+    "titulo": "5.5.22 · Draig Bon-Dhu"
+  },
+  {
+    "origen": 679,
+    "pagina": 851,
+    "titulo": "5.5.23 · Birna Bran"
+  },
+  {
+    "origen": 680,
+    "pagina": 852,
+    "titulo": "5.5.24 · Berserker joven"
+  },
+  {
+    "origen": 681,
+    "pagina": 853,
+    "titulo": "5.5.25 · Kambi"
+  },
+  {
+    "origen": 682,
+    "pagina": 854,
+    "titulo": "5.5.26 · Mardroeme"
+  },
+  {
+    "origen": 683,
+    "pagina": 855,
+    "titulo": "5.5.27 · Vildkaarl transformado"
+  },
+  {
+    "origen": 684,
+    "pagina": 856,
+    "titulo": "5.5.28 · Vildkaarl joven transformado"
+  },
+  {
+    "origen": 685,
+    "pagina": 857,
+    "titulo": "5.5.29 · Hemdall"
+  },
+  {
+    "origen": 686,
+    "pagina": 858,
+    "titulo": "5.6 · Cartas neutrales"
+  },
+  {
+    "origen": 687,
+    "pagina": 859,
+    "titulo": "5.6.1 · Geralt de Rivia"
+  },
+  {
+    "origen": 688,
+    "pagina": 860,
+    "titulo": "5.6.2 · Cirilla Fiona Elen Riannon"
+  },
+  {
+    "origen": 689,
+    "pagina": 861,
+    "titulo": "5.6.3 · Yennefer de Vengerberg"
+  },
+  {
+    "origen": 690,
+    "pagina": 862,
+    "titulo": "5.6.4 · Triss Merigold"
+  },
+  {
+    "origen": 691,
+    "pagina": 863,
+    "titulo": "5.6.5 · Elfo misterioso"
+  },
+  {
+    "origen": 692,
+    "pagina": 864,
+    "titulo": "5.6.6 · Villentretenmerth"
+  },
+  {
+    "origen": 693,
+    "pagina": 865,
+    "titulo": "5.6.7 · Vesemir"
+  },
+  {
+    "origen": 694,
+    "pagina": 866,
+    "titulo": "5.6.8 · Zoltan Chivay"
+  },
+  {
+    "origen": 695,
+    "pagina": 867,
+    "titulo": "5.6.9 · Emiel Regis Rohellec Terzieff"
+  },
+  {
+    "origen": 696,
+    "pagina": 868,
+    "titulo": "5.6.10 · Jaskier"
+  },
+  {
+    "origen": 697,
+    "pagina": 869,
+    "titulo": "5.6.11 · Olgierd von Everec"
+  },
+  {
+    "origen": 698,
+    "pagina": 870,
+    "titulo": "5.6.12 · Gaunter O’Dimm"
+  },
+  {
+    "origen": 699,
+    "pagina": 871,
+    "titulo": "5.6.13 · Gaunter O’Dimm: Oscuridad"
+  },
+  {
+    "origen": 700,
+    "pagina": 872,
+    "titulo": "5.6.14 · Vaca"
+  },
+  {
+    "origen": 701,
+    "pagina": 873,
+    "titulo": "5.6.15 · Fuerza de defensa bovina"
+  },
+  {
+    "origen": 702,
+    "pagina": 874,
+    "titulo": "5.6.16 · Señuelo"
+  },
+  {
+    "origen": 703,
+    "pagina": 875,
+    "titulo": "5.6.17 · Cuerno de comandante"
+  },
+  {
+    "origen": 704,
+    "pagina": 876,
+    "titulo": "5.6.18 · Tierra arrasada"
+  },
+  {
+    "origen": 705,
+    "pagina": 877,
+    "titulo": "5.6.19 · Escarcha heladora"
+  },
+  {
+    "origen": 706,
+    "pagina": 878,
+    "titulo": "5.6.20 · Niebla impenetrable"
+  },
+  {
+    "origen": 707,
+    "pagina": 879,
+    "titulo": "5.6.21 · Lluvia torrencial"
+  },
+  {
+    "origen": 708,
+    "pagina": 880,
+    "titulo": "5.6.22 · Tiempo despejado"
+  },
+  {
+    "origen": 709,
+    "pagina": 881,
+    "titulo": "5.6.23 · Tormenta de Skellige"
+  },
+  {
+    "origen": 772,
+    "pagina": 882,
+    "titulo": "6 · Equipo de brujo"
+  },
+  {
+    "origen": 773,
+    "pagina": 883,
+    "titulo": "6.1 · Escuela de la Víbora"
+  },
+  {
+    "origen": 774,
+    "pagina": 884,
+    "titulo": "6.1.1 · Las espadas de Huerto Blanco"
+  },
+  {
+    "origen": 775,
+    "pagina": 885,
+    "titulo": "6.1.2 · Armadura y acero venenoso"
+  },
+  {
+    "origen": 776,
+    "pagina": 886,
+    "titulo": "6.1.3 · Plata venenosa"
+  },
+  {
+    "origen": 777,
+    "pagina": 887,
+    "titulo": "6.2 · Escuela del Grifo"
+  },
+  {
+    "origen": 778,
+    "pagina": 888,
+    "titulo": "6.2.1 · Equipo básico"
+  },
+  {
+    "origen": 779,
+    "pagina": 889,
+    "titulo": "6.2.2 · Equipo mejorado: primera ruta"
+  },
+  {
+    "origen": 780,
+    "pagina": 890,
+    "titulo": "6.2.3 · Equipo mejorado: segunda ruta"
+  },
+  {
+    "origen": 781,
+    "pagina": 891,
+    "titulo": "6.2.4 · Equipo superior"
+  },
+  {
+    "origen": 782,
+    "pagina": 892,
+    "titulo": "6.2.5 · Equipo magistral"
+  },
+  {
+    "origen": 783,
+    "pagina": 893,
+    "titulo": "6.2.6 · Gran maestro: Ussar y Monte Grulla"
+  },
+  {
+    "origen": 784,
+    "pagina": 894,
+    "titulo": "6.2.7 · Gran maestro: la prisión de Jerome"
+  },
+  {
+    "origen": 785,
+    "pagina": 895,
+    "titulo": "6.3 · Escuela del Gato"
+  },
+  {
+    "origen": 786,
+    "pagina": 896,
+    "titulo": "6.3.1 · La armadura de Kiyan"
+  },
+  {
+    "origen": 787,
+    "pagina": 897,
+    "titulo": "6.3.2 · Acero, plata y ballesta"
+  },
+  {
+    "origen": 788,
+    "pagina": 898,
+    "titulo": "6.3.3 · Equipo mejorado: primera ruta"
+  },
+  {
+    "origen": 789,
+    "pagina": 899,
+    "titulo": "6.3.4 · Equipo mejorado: segunda ruta"
+  },
+  {
+    "origen": 790,
+    "pagina": 900,
+    "titulo": "6.3.5 · Equipo superior"
+  },
+  {
+    "origen": 791,
+    "pagina": 901,
+    "titulo": "6.3.6 · Equipo magistral"
+  },
+  {
+    "origen": 792,
+    "pagina": 902,
+    "titulo": "6.3.7 · Equipo de gran maestro"
+  },
+  {
+    "origen": 793,
+    "pagina": 903,
+    "titulo": "6.4 · Escuela del Oso"
+  },
+  {
+    "origen": 794,
+    "pagina": 904,
+    "titulo": "6.4.1 · El castillo de Tuirseach"
+  },
+  {
+    "origen": 795,
+    "pagina": 905,
+    "titulo": "6.4.2 · Las armas de Gerd"
+  },
+  {
+    "origen": 796,
+    "pagina": 906,
+    "titulo": "6.4.3 · Equipo mejorado: primera ruta"
+  },
+  {
+    "origen": 797,
+    "pagina": 907,
+    "titulo": "6.4.4 · Equipo mejorado: segunda ruta"
+  },
+  {
+    "origen": 798,
+    "pagina": 908,
+    "titulo": "6.4.5 · Equipo superior"
+  },
+  {
+    "origen": 799,
+    "pagina": 909,
+    "titulo": "6.4.6 · Equipo magistral"
+  },
+  {
+    "origen": 800,
+    "pagina": 910,
+    "titulo": "6.4.7 · Equipo de gran maestro"
+  },
+  {
+    "origen": 801,
+    "pagina": 911,
+    "titulo": "6.5 · Escuela del Lobo"
+  },
+  {
+    "origen": 802,
+    "pagina": 912,
+    "titulo": "6.5.1 · Equipo básico"
+  },
+  {
+    "origen": 803,
+    "pagina": 913,
+    "titulo": "6.5.2 · Equipo mejorado: Velen"
+  },
+  {
+    "origen": 804,
+    "pagina": 914,
+    "titulo": "6.5.3 · Equipo mejorado: Kaer Morhen"
+  },
+  {
+    "origen": 805,
+    "pagina": 915,
+    "titulo": "6.5.4 · Equipo superior: Skellige"
+  },
+  {
+    "origen": 806,
+    "pagina": 916,
+    "titulo": "6.5.5 · Equipo superior: Kaer Morhen"
+  },
+  {
+    "origen": 807,
+    "pagina": 917,
+    "titulo": "6.5.6 · Equipo magistral: Velen"
+  },
+  {
+    "origen": 808,
+    "pagina": 918,
+    "titulo": "6.5.7 · Equipo magistral: Skellige"
+  },
+  {
+    "origen": 809,
+    "pagina": 919,
+    "titulo": "6.5.8 · Equipo de gran maestro"
+  },
+  {
+    "origen": 810,
+    "pagina": 920,
+    "titulo": "6.6 · Escuela de la Mantícora"
+  },
+  {
+    "origen": 811,
+    "pagina": 921,
+    "titulo": "6.6.1 · Acero y armadura"
+  },
+  {
+    "origen": 812,
+    "pagina": 922,
+    "titulo": "6.6.2 · Botas y pantalones"
+  },
+  {
+    "origen": 813,
+    "pagina": 923,
+    "titulo": "6.6.3 · Plata y guanteletes"
+  },
+  {
+    "origen": 814,
+    "pagina": 924,
+    "titulo": "7 · Atlas"
+  },
+  {
+    "origen": 815,
+    "pagina": 926,
+    "titulo": "7.1 · Orientación y señales"
+  },
+  {
+    "origen": 816,
+    "pagina": 927,
+    "titulo": "7.2 · Huerto Blanco"
+  },
+  {
+    "origen": 817,
+    "pagina": 928,
+    "titulo": "7.3 · Wyzima"
+  },
+  {
+    "origen": 818,
+    "pagina": 929,
+    "titulo": "7.4 · Velen"
+  },
+  {
+    "origen": 819,
+    "pagina": 930,
+    "titulo": "7.5 · Novigrado y Oxenfurt"
+  },
+  {
+    "origen": 820,
+    "pagina": 931,
+    "titulo": "7.6 · Skellige"
+  },
+  {
+    "origen": 821,
+    "pagina": 932,
+    "titulo": "7.7 · Kaer Morhen"
+  },
+  {
+    "origen": 822,
+    "pagina": 933,
+    "titulo": "7.8 · Los caminos de Ofir y los Everec"
+  },
+  {
+    "origen": 823,
+    "pagina": 934,
+    "titulo": "7.9 · Toussaint"
+  },
+  {
+    "origen": 824,
+    "pagina": 935,
+    "titulo": "7.10 · Otros mundos"
+  }
+]

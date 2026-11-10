@@ -1,0 +1,18 @@
+{
+  "imagen": "edicion-blanca/color/portada-mesa-alta-libro-vela-reducidos.png",
+  "preview": "edicion-blanca/portada-mesa-alta-final.png",
+  "cambios": [
+    "Retirado El diario de Geralt de Rivia y su nube",
+    "Mesa algo más alta",
+    "Guantes eliminados",
+    "Libro reducido",
+    "Vela y candelero reducidos"
+  ],
+  "conservados": [
+    "Logo oficial del videojuego",
+    "El Carnicero de Blaviken",
+    "Espadas emblemáticas de Geralt"
+  ],
+  "metodo": "Ilustración editada con la herramienta de imágenes integrada; títulos y logo compuestos en PDF",
+  "instruccion": "Subir moderadamente la mesa, eliminar guantes, reducir libro a 75% y vela con candelero a 65%, preservando escena y espadas."
+}

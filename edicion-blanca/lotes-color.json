@@ -1,0 +1,5292 @@
+[
+  {
+    "id": "001",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-001.png",
+    "pages": [
+      {
+        "pagina": 1,
+        "titulo": "The Witcher 3 Remastered",
+        "archivo": "portada-kaer-morhen-clara.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 5,
+        "titulo": "Antes de tomar el camino",
+        "archivo": "pagina-04-antes-de-tomar-el-camino-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 6,
+        "titulo": "Moverte y observar",
+        "archivo": "pagina-05-moverte-y-observar-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 7,
+        "titulo": "Acero, plata y combate",
+        "archivo": "pagina-06-acero-plata-y-combate-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 8,
+        "titulo": "Las señales de brujo",
+        "archivo": "pagina-07-las-senales-de-brujo-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 9,
+        "titulo": "Alquimia y preparación",
+        "archivo": "pagina-08-alquimia-y-preparacion-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 10,
+        "titulo": "Equipo, artesanía y mejoras",
+        "archivo": "pagina-09-equipo-artesania-y-mejoras-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 11,
+        "titulo": "Habilidades y mutaciones",
+        "archivo": "pagina-10-habilidades-y-mutaciones-numeracion-final.png",
+        "categoria": "Preliminares"
+      },
+      {
+        "pagina": 12,
+        "titulo": "Encargos y rastreo",
+        "archivo": "resto-guia/viii-oficio.png",
+        "categoria": "Formación"
+      },
+      {
+        "pagina": 13,
+        "titulo": "Viajar con Sardinilla",
+        "archivo": "resto-guia/ix-sardinilla.png",
+        "categoria": "Formación"
+      },
+      {
+        "pagina": 14,
+        "titulo": "Comercio y reparaciones",
+        "archivo": "resto-guia/x-economia.png",
+        "categoria": "Formación"
+      },
+      {
+        "pagina": 15,
+        "titulo": "Las runas de Ofir",
+        "archivo": "resto-guia/xi-ofir.png",
+        "categoria": "Formación"
+      },
+      {
+        "pagina": 16,
+        "titulo": "Antes de cruzar el umbral",
+        "archivo": "resto-guia/xii-umbral.png",
+        "categoria": "Formación"
+      },
+      {
+        "pagina": 17,
+        "titulo": "Misiones principales",
+        "archivo": "apertura-xiii-misiones-principales-v3.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 18,
+        "titulo": "Kaer Morhen",
+        "archivo": "apertura-xiii-prologo-kaer-morhen.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 19,
+        "titulo": "Kaer Morhen",
+        "archivo": "mision-xiii-prologo-i-kaer-morhen.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "002",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-002.png",
+    "pages": [
+      {
+        "pagina": 20,
+        "titulo": "Huerto Blanco",
+        "archivo": "apertura-huerto-blanco-aprobada.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 21,
+        "titulo": "Lila y grosellas",
+        "archivo": "mision-xiii-i-i-lila-y-grosellas-aprobada.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 22,
+        "titulo": "La bestia de Huerto Blanco",
+        "archivo": "mision-xiii-i-ii-la-bestia-de-huerto-blanco-aprobada.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 23,
+        "titulo": "El incidente de Huerto Blanco",
+        "archivo": "mision-xiii-i-iii-el-incidente-de-huerto-blanco-aprobada.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 24,
+        "titulo": "Wyzima",
+        "archivo": "apertura-xiii-ii-wyzima-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 25,
+        "titulo": "Una audiencia con el emperador",
+        "archivo": "mision-xiii-ii-i-una-audiencia-con-el-emperador.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 26,
+        "titulo": "Tras los pasos de Ciri",
+        "archivo": "mision-xiii-ii-ii-tras-los-pasos-de-ciri.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 27,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-iii-velen-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 28,
+        "titulo": "La conexión nilfgaardiana",
+        "archivo": "mision-xiii-iii-i-la-conexion-nilfgaardiana.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 29,
+        "titulo": "El Barón Sanguinario",
+        "archivo": "mision-xiii-iii-ii-el-baron-sanguinario.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 30,
+        "titulo": "La historia de Ciri: El Rey de los Lobos",
+        "archivo": "mision-xiii-iii-iii-la-historia-de-ciri-el-rey-de-los-lobos.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 31,
+        "titulo": "Asuntos familiares — La investigación",
+        "archivo": "mision-xiii-iii-iv-asuntos-familiares-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 32,
+        "titulo": "Una princesa en apuros",
+        "archivo": "mision-xiii-iii-v-una-princesa-en-apuros.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 33,
+        "titulo": "Asuntos familiares — La maldición y la doméstica",
+        "archivo": "mision-xiii-iii-iv-asuntos-familiares-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 34,
+        "titulo": "Asuntos familiares — El ritual y los testigos",
+        "archivo": "mision-xiii-iii-iv-asuntos-familiares-03.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 35,
+        "titulo": "La historia de Ciri: La carrera",
+        "archivo": "mision-xiii-iii-vi-la-historia-de-ciri-la-carrera.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "003",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-003.png",
+    "pages": [
+      {
+        "pagina": 36,
+        "titulo": "La persecución de la bruja",
+        "archivo": "mision-xiii-iii-vii-la-persecucion-de-la-bruja.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 37,
+        "titulo": "Deambulando en la oscuridad — Los símbolos del mago",
+        "archivo": "mision-xiii-iii-viii-deambulando-en-la-oscuridad-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 38,
+        "titulo": "Deambulando en la oscuridad — La Cacería y la salida",
+        "archivo": "mision-xiii-iii-viii-deambulando-en-la-oscuridad-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 39,
+        "titulo": "Las Damas del Bosque — El rastro de dulces",
+        "archivo": "mision-xiii-iii-ix-las-damas-del-bosque-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 40,
+        "titulo": "Las Damas del Bosque — El encargo de las Damas",
+        "archivo": "mision-xiii-iii-ix-las-damas-del-bosque-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 41,
+        "titulo": "La Loma de los Susurros",
+        "archivo": "mision-xiii-iii-x-la-loma-de-los-susurros.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 42,
+        "titulo": "La historia de Ciri: La huida de la ciénaga",
+        "archivo": "mision-xiii-iii-xi-la-historia-de-ciri-la-huida-de-la-cienaga-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 43,
+        "titulo": "La historia de Ciri: Desde las sombras",
+        "archivo": "mision-xiii-iii-xii-la-historia-de-ciri-desde-las-sombras-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 44,
+        "titulo": "Novigrado",
+        "archivo": "apertura-xiii-iv-novigrado.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 45,
+        "titulo": "Las piras de Novigrado",
+        "archivo": "mision-xiii-iv-i-las-piras-de-novigrado.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 46,
+        "titulo": "Soñando en Novigrado",
+        "archivo": "mision-xiii-iv-ii-sonando-en-novigrado.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 47,
+        "titulo": "Flores rotas",
+        "archivo": "mision-xiii-iv-iii-flores-rotas.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 48,
+        "titulo": "En busca de Bastardo Hijo — Las pistas de la ciudad",
+        "archivo": "mision-xiii-iv-iv-en-busca-de-bastardo-hijo-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 49,
+        "titulo": "En busca de Bastardo Hijo — Roche y Oxenfurt",
+        "archivo": "mision-xiii-iv-iv-en-busca-de-bastardo-hijo-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 50,
+        "titulo": "La historia de Ciri: La visita a Bastardo Hijo",
+        "archivo": "mision-xiii-iv-v-la-historia-de-ciri-la-visita-a-bastardo-hijo.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 51,
+        "titulo": "Un favor para Radovid",
+        "archivo": "mision-xiii-iv-vi-un-favor-para-radovid.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "004",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-004.png",
+    "pages": [
+      {
+        "pagina": 52,
+        "titulo": "El tesoro del conde Reuven — El robo y sus huellas",
+        "archivo": "mision-xiii-iv-vii-el-tesoro-del-conde-reuven-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 53,
+        "titulo": "El tesoro del conde Reuven — Menge y las decisiones",
+        "archivo": "mision-xiii-iv-vii-el-tesoro-del-conde-reuven-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 54,
+        "titulo": "Una solución teatral",
+        "archivo": "mision-xiii-iv-viii-una-solucion-teatral.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 55,
+        "titulo": "Poeta bajo presión",
+        "archivo": "mision-xiii-iv-ix-poeta-bajo-presion.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 56,
+        "titulo": "La historia de Ciri: A velocidad de vértigo",
+        "archivo": "mision-xiii-iv-x-ciri-a-velocidad-de-vertigo-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 57,
+        "titulo": "Skellige",
+        "archivo": "apertura-xiii-v-skellige.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 58,
+        "titulo": "Destino: Skellige",
+        "archivo": "mision-xiii-v-i-destino-skellige.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 59,
+        "titulo": "El rey ha muerto: ¡larga vida al rey!",
+        "archivo": "mision-xiii-v-ii-el-rey-ha-muerto-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 60,
+        "titulo": "Ecos del pasado",
+        "archivo": "mision-xiii-v-iii-ecos-del-pasado-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 61,
+        "titulo": "Desaparecidos",
+        "archivo": "mision-xiii-v-iv-desaparecidos-v2.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 62,
+        "titulo": "El que no tiene nombre",
+        "archivo": "mision-xiii-v-v-el-que-no-tiene-nombre.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 63,
+        "titulo": "La calma antes de la tormenta",
+        "archivo": "mision-xiii-v-vi-la-calma-antes-de-la-tormenta.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 64,
+        "titulo": "Un pasajero misterioso",
+        "archivo": "mision-xiii-v-vii-un-pasajero-misterioso.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 65,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-vi-velen-regreso.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 66,
+        "titulo": "Patito feo",
+        "archivo": "mision-xiii-vi-i-patito-feo.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 67,
+        "titulo": "Kaer Morhen",
+        "archivo": "apertura-xiii-vii-kaer-morhen.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "005",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-005.png",
+    "pages": [
+      {
+        "pagina": 68,
+        "titulo": "Alteraciones",
+        "archivo": "mision-xiii-vii-i-alteraciones.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 69,
+        "titulo": "La prueba final",
+        "archivo": "mision-xiii-vii-ii-la-prueba-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 70,
+        "titulo": "Cebo para un colihendido",
+        "archivo": "mision-xiii-vii-iii-cebo-para-un-colihendido.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 71,
+        "titulo": "No hay sitio como el hogar",
+        "archivo": "mision-xiii-vii-iv-no-hay-sitio-como-el-hogar.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 72,
+        "titulo": "Va fail, Elaine",
+        "archivo": "mision-xiii-vii-v-va-fail-elaine.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 73,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-viii-velen-aliados.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 74,
+        "titulo": "Camaradas de armas: Velen",
+        "archivo": "mision-xiii-viii-i-camaradas-de-armas-velen-01.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 75,
+        "titulo": "Camaradas de armas: Velen",
+        "archivo": "mision-xiii-viii-i-camaradas-de-armas-velen-02.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 76,
+        "titulo": "Novigrado",
+        "archivo": "apertura-xiii-ix-novigrado-aliados.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 77,
+        "titulo": "Camaradas de armas: Novigrado",
+        "archivo": "mision-xiii-ix-i-camaradas-de-armas-novigrado.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 78,
+        "titulo": "Skellige",
+        "archivo": "apertura-xiii-x-skellige-aliados.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 79,
+        "titulo": "Camaradas de armas: Skellige",
+        "archivo": "mision-xiii-x-i-camaradas-de-armas-skellige.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 80,
+        "titulo": "Wyzima",
+        "archivo": "apertura-xiii-xi-wyzima-aliados.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 81,
+        "titulo": "Camaradas de armas: Nilfgaard",
+        "archivo": "mision-xiii-xi-i-camaradas-de-armas-nilfgaard.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 82,
+        "titulo": "Isla de las Brumas",
+        "archivo": "apertura-xiii-viii-isla-de-las-brumas-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 83,
+        "titulo": "La Isla de las Brumas",
+        "archivo": "mision-xiii-viii-i-la-isla-de-las-brumas-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "006",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-006.png",
+    "pages": [
+      {
+        "pagina": 84,
+        "titulo": "Kaer Morhen",
+        "archivo": "apertura-xiii-ix-kaer-morhen-defensa-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 85,
+        "titulo": "La batalla de Kaer Morhen",
+        "archivo": "mision-xiii-ix-i-batalla-de-kaer-morhen-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 86,
+        "titulo": "La batalla de Kaer Morhen",
+        "archivo": "mision-xiii-ix-i-batalla-de-kaer-morhen-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 87,
+        "titulo": "Sangre en el campo de batalla",
+        "archivo": "mision-xiii-ix-ii-sangre-en-el-campo-de-batalla-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 88,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-x-velen-montana-calva-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 89,
+        "titulo": "Montaña Calva",
+        "archivo": "mision-xiii-x-i-montana-calva-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 90,
+        "titulo": "Montaña Calva",
+        "archivo": "mision-xiii-x-i-montana-calva-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 91,
+        "titulo": "Novigrado",
+        "archivo": "apertura-xiii-xi-novigrado-acto-iii-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 92,
+        "titulo": "Preparativos finales",
+        "archivo": "mision-xiii-xi-i-preparativos-finales-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 93,
+        "titulo": "La gran fuga",
+        "archivo": "mision-xiii-xi-ii-la-gran-fuga-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 94,
+        "titulo": "Agradecimiento",
+        "archivo": "mision-xiii-xi-iii-agradecimiento-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 95,
+        "titulo": "Obviedad aplastante",
+        "archivo": "mision-xiii-xi-iv-obviedad-aplastante-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 96,
+        "titulo": "Un último favor",
+        "archivo": "mision-xiii-xv-v-un-ultimo-favor.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 97,
+        "titulo": "Tres no son multitud",
+        "archivo": "mision-xiii-xv-vi-tres-no-son-multitud.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 98,
+        "titulo": "Otros mundos",
+        "archivo": "apertura-xiii-xii-otros-mundos-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 99,
+        "titulo": "A través del tiempo y el espacio",
+        "archivo": "mision-xiii-xii-i-a-traves-del-tiempo-y-el-espacio-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "007",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-007.png",
+    "pages": [
+      {
+        "pagina": 100,
+        "titulo": "Skellige",
+        "archivo": "apertura-xiii-xiii-skellige-acto-iii-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 101,
+        "titulo": "Preparativos de batalla",
+        "archivo": "mision-xiii-xiii-i-preparativos-de-batalla-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 102,
+        "titulo": "Veni Vidi Vigo",
+        "archivo": "mision-xiii-xiii-ii-veni-vidi-vigo-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 103,
+        "titulo": "La piedra solar",
+        "archivo": "mision-xiii-xiii-iii-la-piedra-solar-01-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 104,
+        "titulo": "La piedra solar",
+        "archivo": "mision-xiii-xiii-iii-la-piedra-solar-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 105,
+        "titulo": "Una hija de la vieja sangre",
+        "archivo": "mision-xiii-xiii-iv-una-hija-de-la-vieja-sangre-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 106,
+        "titulo": "La tumba de Skjall",
+        "archivo": "mision-xiii-xiii-v-la-tumba-de-skjall-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 107,
+        "titulo": "Hielo quebradizo",
+        "archivo": "mision-xiii-xiii-vi-hielo-quebradizo-01-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 108,
+        "titulo": "Hielo quebradizo",
+        "archivo": "mision-xiii-xiii-vi-hielo-quebradizo-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 109,
+        "titulo": "Tedd Deireadh, la Era Final",
+        "archivo": "mision-xiii-xiii-vii-tedd-deireadh-la-era-final-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 110,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-xiv-velen-epilogo-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 111,
+        "titulo": "Algo termina, algo comienza",
+        "archivo": "mision-xiii-xiv-i-algo-termina-algo-comienza-velen-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 112,
+        "titulo": "Wyzima",
+        "archivo": "apertura-xiii-xv-wyzima-epilogo-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 113,
+        "titulo": "Algo termina, algo comienza",
+        "archivo": "mision-xiii-xv-i-algo-termina-algo-comienza-wyzima-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 114,
+        "titulo": "Huerto Blanco",
+        "archivo": "apertura-xiii-xvi-huerto-blanco-epilogos-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 115,
+        "titulo": "Algo termina, algo comienza",
+        "archivo": "mision-xiii-xvi-i-algo-termina-algo-comienza-ciri-bruja-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "008",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-008.png",
+    "pages": [
+      {
+        "pagina": 116,
+        "titulo": "Algo termina, algo comienza",
+        "archivo": "mision-xiii-xvi-ii-algo-termina-algo-comienza-ciri-emperatriz-v3-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 117,
+        "titulo": "Hearts of Stone",
+        "archivo": "apertura-xiii-xvii-hearts-of-stone-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 118,
+        "titulo": "Novigrado y Oxenfurt",
+        "archivo": "apertura-xiii-xviii-novigrado-oxenfurt-hos-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 119,
+        "titulo": "Las primeras víctimas del mal",
+        "archivo": "mision-xiii-xviii-i-las-primeras-victimas-del-mal-01-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 120,
+        "titulo": "Las primeras víctimas del mal",
+        "archivo": "mision-xiii-xviii-i-las-primeras-victimas-del-mal-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 121,
+        "titulo": "Las primeras víctimas del mal",
+        "archivo": "mision-xiii-xviii-i-las-primeras-victimas-del-mal-03-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 122,
+        "titulo": "Las primeras víctimas del mal",
+        "archivo": "mision-xiii-xviii-i-las-primeras-victimas-del-mal-04-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 123,
+        "titulo": "La fiesta del hombre muerto",
+        "archivo": "mision-xiii-xviii-ii-la-fiesta-del-hombre-muerto-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 124,
+        "titulo": "La fiesta del hombre muerto",
+        "archivo": "mision-xiii-xviii-ii-la-fiesta-del-hombre-muerto-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 125,
+        "titulo": "La fiesta del hombre muerto",
+        "archivo": "mision-xiii-xviii-ii-la-fiesta-del-hombre-muerto-03-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 126,
+        "titulo": "¡Ábrete, sésamo!",
+        "archivo": "mision-xiii-xviii-iii-abrete-sesamo-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 127,
+        "titulo": "¡Ábrete, sésamo!",
+        "archivo": "mision-xiii-xviii-iii-abrete-sesamo-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 128,
+        "titulo": "Ábrete, sésamo: Allanamiento de morada",
+        "archivo": "mision-xiii-xviii-iv-allanamiento-de-morada-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 129,
+        "titulo": "Ábrete, sésamo: El ladrón de cajas fuertes",
+        "archivo": "mision-xiii-xviii-v-el-ladron-de-cajas-fuertes-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 130,
+        "titulo": "Ábrete, sésamo: Condimentos de brujo",
+        "archivo": "mision-xiii-xviii-vi-condimentos-de-brujo-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 131,
+        "titulo": "¡Ábrete, sésamo!",
+        "archivo": "mision-xiii-xviii-iii-abrete-sesamo-03-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "009",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-009.png",
+    "pages": [
+      {
+        "pagina": 132,
+        "titulo": "¡Ábrete, sésamo!",
+        "archivo": "mision-xiii-xviii-iii-abrete-sesamo-04-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 133,
+        "titulo": "Escenas de matrimonio",
+        "archivo": "mision-xiii-xviii-vii-escenas-de-matrimonio-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 134,
+        "titulo": "Escenas de matrimonio",
+        "archivo": "mision-xiii-xviii-vii-escenas-de-matrimonio-02-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 135,
+        "titulo": "Escenas de matrimonio",
+        "archivo": "mision-xiii-xviii-vii-escenas-de-matrimonio-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 136,
+        "titulo": "Escenas de matrimonio",
+        "archivo": "mision-xiii-xviii-vii-escenas-de-matrimonio-04-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 137,
+        "titulo": "Quien siembra vientos...",
+        "archivo": "mision-xiii-xviii-viii-quien-siembra-vientos-01-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 138,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-xix-velen-hearts-of-stone-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 139,
+        "titulo": "Quien siembra vientos...",
+        "archivo": "mision-xiii-xix-i-quien-siembra-vientos-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 140,
+        "titulo": "Quien siembra vientos...",
+        "archivo": "mision-xiii-xix-i-quien-siembra-vientos-recompensas-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 141,
+        "titulo": "Quien siembra vientos...",
+        "archivo": "mision-xiii-xix-i-quien-siembra-vientos-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 142,
+        "titulo": "Blood and Wine",
+        "archivo": "apertura-xiii-xx-blood-and-wine-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 143,
+        "titulo": "Velen",
+        "archivo": "apertura-xiii-xxi-velen-blood-and-wine-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 144,
+        "titulo": "Embajadores de la tierra del vino",
+        "archivo": "mision-xiii-xxi-i-embajadores-de-la-tierra-del-vino-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 145,
+        "titulo": "Toussaint",
+        "archivo": "apertura-xiii-xxii-toussaint-blood-and-wine-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 146,
+        "titulo": "La bestia de Toussaint",
+        "archivo": "mision-xiii-xxii-i-la-bestia-de-toussaint-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 147,
+        "titulo": "La bestia de Toussaint",
+        "archivo": "mision-xiii-xxii-i-la-bestia-de-toussaint-02-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "010",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-010.png",
+    "pages": [
+      {
+        "pagina": 148,
+        "titulo": "La bestia de Toussaint",
+        "archivo": "mision-xiii-xxii-i-la-bestia-de-toussaint-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 149,
+        "titulo": "La bestia de Toussaint",
+        "archivo": "mision-xiii-xxii-i-la-bestia-de-toussaint-04-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 150,
+        "titulo": "La bestia de Toussaint",
+        "archivo": "mision-xiii-xxii-i-la-bestia-de-toussaint-05-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 151,
+        "titulo": "Regueros de sangre",
+        "archivo": "mision-xiii-xxii-ii-regueros-de-sangre-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 152,
+        "titulo": "Pasar el trance",
+        "archivo": "mision-xiii-xxii-iii-pasar-el-trance-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 153,
+        "titulo": "Pasar el trance",
+        "archivo": "mision-xiii-xxii-iii-pasar-el-trance-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 154,
+        "titulo": "Pasar el trance",
+        "archivo": "mision-xiii-xxii-iii-pasar-el-trance-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 155,
+        "titulo": "Dime quién te limpia las botas y te diré quién eres",
+        "archivo": "mision-xiii-xxii-iv-dime-quien-te-limpia-las-botas-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 156,
+        "titulo": "El vino es sagrado",
+        "archivo": "mision-xiii-xxii-v-el-vino-es-sagrado-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 157,
+        "titulo": "El vino es sagrado",
+        "archivo": "mision-xiii-xxii-v-el-vino-es-sagrado-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 158,
+        "titulo": "El hombre de Cintra",
+        "archivo": "mision-xiii-xxii-vi-el-hombre-de-cintra-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 159,
+        "titulo": "El hombre de Cintra",
+        "archivo": "mision-xiii-xxii-vi-el-hombre-de-cintra-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 160,
+        "titulo": "La toma del castillo",
+        "archivo": "mision-xiii-xxii-vii-la-toma-del-castillo-01-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 161,
+        "titulo": "La toma del castillo",
+        "archivo": "mision-xiii-xxii-vii-la-toma-del-castillo-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 162,
+        "titulo": "La noche de los colmillos largos",
+        "archivo": "mision-xiii-xxii-viii-la-noche-de-los-colmillos-largos-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 163,
+        "titulo": "La noche de los colmillos largos",
+        "archivo": "mision-xiii-xxii-viii-la-noche-de-los-colmillos-largos-02-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "011",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-011.png",
+    "pages": [
+      {
+        "pagina": 164,
+        "titulo": "La noche de los colmillos largos",
+        "archivo": "mision-xiii-xxii-viii-la-noche-de-los-colmillos-largos-03-v3-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 165,
+        "titulo": "País de las Mil Fábulas",
+        "archivo": "apertura-xiii-xxiii-pais-de-las-mil-fabulas-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 166,
+        "titulo": "Por colinas y valles...",
+        "archivo": "mision-xiii-xxiii-i-por-colinas-y-valles-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 167,
+        "titulo": "Por colinas y valles...",
+        "archivo": "mision-xiii-xxiii-i-por-colinas-y-valles-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 168,
+        "titulo": "Por colinas y valles...",
+        "archivo": "mision-xiii-xxiii-i-por-colinas-y-valles-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 169,
+        "titulo": "Toussaint",
+        "archivo": "apertura-xiii-xxiv-toussaint-desenlaces-v2-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 170,
+        "titulo": "Sangre fácil",
+        "archivo": "mision-xiii-xxiv-i-sangre-facil-01-v3-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 171,
+        "titulo": "Sangre fácil",
+        "archivo": "mision-xiii-xxiv-i-sangre-facil-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 172,
+        "titulo": "De lo antiguo y lo oculto",
+        "archivo": "mision-xiii-xxiv-ii-de-lo-antiguo-y-lo-oculto-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 173,
+        "titulo": "De lo antiguo y lo oculto",
+        "archivo": "mision-xiii-xxiv-ii-de-lo-antiguo-y-lo-oculto-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 174,
+        "titulo": "Tesham Mutna",
+        "archivo": "mision-xiii-xxiv-iii-tesham-mutna-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 175,
+        "titulo": "Tesham Mutna",
+        "archivo": "mision-xiii-xxiv-iii-tesham-mutna-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 176,
+        "titulo": "Pompa y extraña circunstancia",
+        "archivo": "mision-xiii-xxiv-iv-pompa-y-extrana-circunstancia-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 177,
+        "titulo": "Pompa y extraña circunstancia",
+        "archivo": "mision-xiii-xxiv-iv-pompa-y-extrana-circunstancia-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 178,
+        "titulo": "Pompa y extraña circunstancia",
+        "archivo": "mision-xiii-xxiv-iv-pompa-y-extrana-circunstancia-03-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 179,
+        "titulo": "Pompa y extraña circunstancia",
+        "archivo": "mision-xiii-xxiv-iv-pompa-y-extrana-circunstancia-04-numeracion-final.png",
+        "categoria": "Principales"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "012",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-012.png",
+    "pages": [
+      {
+        "pagina": 180,
+        "titulo": "Las arpilleras son las nuevas rayas",
+        "archivo": "mision-xiii-xxiv-v-las-arpilleras-son-las-nuevas-rayas-01-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 181,
+        "titulo": "Las arpilleras son las nuevas rayas",
+        "archivo": "mision-xiii-xxiv-v-las-arpilleras-son-las-nuevas-rayas-02-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 182,
+        "titulo": "Por muy humilde que sea...",
+        "archivo": "mision-xiii-xxiv-vi-por-muy-humilde-que-sea-numeracion-final.png",
+        "categoria": "Principales"
+      },
+      {
+        "pagina": 183,
+        "titulo": "Misiones secundarias",
+        "archivo": "apertura-xiv-misiones-secundarias.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 184,
+        "titulo": "Huerto Blanco",
+        "archivo": "apertura-xiv-i-huerto-blanco-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 185,
+        "titulo": "Una sartén inmaculada",
+        "archivo": "mision-xiv-i-i-una-sarten-inmaculada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 186,
+        "titulo": "Desaparecido en combate",
+        "archivo": "mision-xiv-i-ii-desaparecido-en-combate.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 187,
+        "titulo": "En el lecho de muerte",
+        "archivo": "mision-xiv-i-iii-en-el-lecho-de-muerte.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 188,
+        "titulo": "Un cargamento precioso",
+        "archivo": "mision-xiv-i-iv-un-cargamento-precioso.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 189,
+        "titulo": "Un incendiario retorcido",
+        "archivo": "mision-xiv-i-v-un-incendiario-retorcido.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 190,
+        "titulo": "Un amigo fiel",
+        "archivo": "mision-xiv-i-vi-un-amigo-fiel.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 191,
+        "titulo": "Velen",
+        "archivo": "apertura-xiv-ii-velen.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 192,
+        "titulo": "La habitación de Ciri",
+        "archivo": "mision-xiv-ii-i-la-habitacion-de-ciri.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 193,
+        "titulo": "La lámpara mágica",
+        "archivo": "mision-xiv-ii-ii-la-lampara-magica.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 194,
+        "titulo": "La invitación de Keira Metz",
+        "archivo": "mision-xiv-ii-iii-la-invitacion-de-keira-metz.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 195,
+        "titulo": "Una torre llena de ratones",
+        "archivo": "mision-xiv-ii-iv-una-torre-llena-de-ratones-01-v2.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "013",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-013.png",
+    "pages": [
+      {
+        "pagina": 196,
+        "titulo": "Una torre llena de ratones",
+        "archivo": "mision-xiv-ii-iv-una-torre-llena-de-ratones-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 197,
+        "titulo": "Un favor para un amigo",
+        "archivo": "mision-xiv-ii-v-un-favor-para-un-amigo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 198,
+        "titulo": "Para el avance del saber",
+        "archivo": "mision-xiv-ii-vi-para-el-avance-del-saber.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 199,
+        "titulo": "La Víspera de los Antepasados",
+        "archivo": "mision-xiv-ii-vii-la-vispera-de-los-antepasados.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 200,
+        "titulo": "Corazón salvaje",
+        "archivo": "mision-xiv-ii-viii-corazon-salvaje.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 201,
+        "titulo": "Un dios codicioso",
+        "archivo": "mision-xiv-ii-ix-un-dios-codicioso.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 202,
+        "titulo": "La verdad está en las estrellas",
+        "archivo": "mision-xiv-ii-x-la-verdad-esta-en-las-estrellas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 203,
+        "titulo": "La caída de la casa de Reardon",
+        "archivo": "mision-xiv-ii-xi-la-caida-de-la-casa-de-reardon.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 204,
+        "titulo": "Fantasmas del pasado",
+        "archivo": "mision-xiv-ii-xii-fantasmas-del-pasado-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 205,
+        "titulo": "Fantasmas del pasado",
+        "archivo": "mision-xiv-ii-xii-fantasmas-del-pasado-02-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 206,
+        "titulo": "Vuelve al Cenagal del Jorobado",
+        "archivo": "mision-xiv-ii-xiii-vuelve-al-cenagal-del-jorobado-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 207,
+        "titulo": "Vuelve al Cenagal del Jorobado",
+        "archivo": "mision-xiv-ii-xiii-vuelve-al-cenagal-del-jorobado-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 208,
+        "titulo": "No pasarás",
+        "archivo": "mision-xiv-ii-xiv-no-pasaras.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 209,
+        "titulo": "Documentos falsos",
+        "archivo": "mision-xiv-ii-xv-documentos-falsos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 210,
+        "titulo": "Cosecha amarga",
+        "archivo": "mision-xiv-ii-xvi-cosecha-amarga.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 211,
+        "titulo": "Piras fúnebres",
+        "archivo": "mision-xiv-ii-xvii-piras-funebres.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "014",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-014.png",
+    "pages": [
+      {
+        "pagina": 212,
+        "titulo": "Defensor de la fe",
+        "archivo": "mision-xiv-ii-xviii-defensor-de-la-fe.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 213,
+        "titulo": "Ritual de despedida",
+        "archivo": "mision-xiv-ii-xix-ritual-de-despedida.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 214,
+        "titulo": "Morir en la hoguera",
+        "archivo": "mision-xiv-ii-xx-morir-en-la-hoguera.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 215,
+        "titulo": "Mercancías peligrosas",
+        "archivo": "mision-xiv-ii-xxi-mercancias-peligrosas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 216,
+        "titulo": "Lazos de sangre",
+        "archivo": "mision-xiv-ii-xxii-lazos-de-sangre.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 217,
+        "titulo": "Un brujo de pacotilla",
+        "archivo": "mision-xiv-ii-xxiii-un-brujo-de-pacotilla.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 218,
+        "titulo": "Maestros armeros",
+        "archivo": "mision-xiv-ii-xxiv-maestros-armeros-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 219,
+        "titulo": "Maestros armeros",
+        "archivo": "mision-xiv-ii-xxiv-maestros-armeros-02-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 220,
+        "titulo": "Voluntario",
+        "archivo": "mision-xiv-ii-xxv-voluntario.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 221,
+        "titulo": "Las crueles trampas del amor",
+        "archivo": "mision-xiv-ii-xxvi-las-crueles-trampas-del-amor.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 222,
+        "titulo": "Carreras: Percha del Cuervo",
+        "archivo": "mision-xiv-ii-xxvii-carreras-percha-del-cuervo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 223,
+        "titulo": "Puños de furia: Velen",
+        "archivo": "mision-xiv-ii-xxviii-punos-de-furia-velen.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 224,
+        "titulo": "Gwynt: jugadores de Velen",
+        "archivo": "mision-xiv-ii-xxix-gwynt-jugadores-de-velen.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 225,
+        "titulo": "Gwynt: jugar contra posaderos",
+        "archivo": "mision-xiv-ii-xxx-gwynt-jugar-contra-posaderos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 226,
+        "titulo": "Colecciónalas todas",
+        "archivo": "mision-xiv-ii-xxxi-coleccionalas-todas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 227,
+        "titulo": "Novigrado",
+        "archivo": "apertura-xiv-iii-novigrado.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "015",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-015.png",
+    "pages": [
+      {
+        "pagina": 228,
+        "titulo": "Sobre espadas y albóndigas",
+        "archivo": "mision-xiv-iii-i-sobre-espadas-y-albondigas-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 229,
+        "titulo": "Sobre espadas y albóndigas",
+        "archivo": "mision-xiv-iii-i-sobre-espadas-y-albondigas-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 230,
+        "titulo": "Clases de esgrima",
+        "archivo": "mision-xiv-iii-ii-clases-de-esgrima.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 231,
+        "titulo": "Un viejo amigo",
+        "archivo": "mision-xiv-iii-iii-un-viejo-amigo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 232,
+        "titulo": "El almacén de las tribulaciones",
+        "archivo": "mision-xiv-iii-iv-el-almacen-de-las-tribulaciones.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 233,
+        "titulo": "Mensajes ocultos de corte nilfgaardiano",
+        "archivo": "mision-xiv-iii-v-mensajes-ocultos-de-corte-nilfgaardiano.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 234,
+        "titulo": "Un libro en la tumba",
+        "archivo": "mision-xiv-iii-vi-un-libro-en-la-tumba.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 235,
+        "titulo": "El gallinero vacío",
+        "archivo": "mision-xiv-iii-vii-el-gallinero-vacio.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 236,
+        "titulo": "La hospitalidad de Novigrado",
+        "archivo": "mision-xiv-iii-viii-la-hospitalidad-de-novigrado.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 237,
+        "titulo": "Un paseo por los muelles",
+        "archivo": "mision-xiv-iii-ix-un-paseo-por-los-muelles.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 238,
+        "titulo": "El cabaré",
+        "archivo": "mision-xiv-iii-x-el-cabare-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 239,
+        "titulo": "El cabaré",
+        "archivo": "mision-xiv-iii-x-el-cabare-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 240,
+        "titulo": "Pecados carnales",
+        "archivo": "mision-xiv-iii-xi-pecados-carnales-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 241,
+        "titulo": "Pecados carnales",
+        "archivo": "mision-xiv-iii-xi-pecados-carnales-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 242,
+        "titulo": "Pecados carnales",
+        "archivo": "mision-xiv-iii-xi-pecados-carnales-03.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 243,
+        "titulo": "Un juego peligroso",
+        "archivo": "mision-xiv-iii-xii-un-juego-peligroso-01.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "016",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-016.png",
+    "pages": [
+      {
+        "pagina": 244,
+        "titulo": "Un juego peligroso",
+        "archivo": "mision-xiv-iii-xii-un-juego-peligroso-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 245,
+        "titulo": "Cuestión de vida o muerte",
+        "archivo": "mision-xiv-iii-xiii-cuestion-de-vida-o-muerte-01-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 246,
+        "titulo": "Cuestión de vida o muerte",
+        "archivo": "mision-xiv-iii-xiii-cuestion-de-vida-o-muerte-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 247,
+        "titulo": "Ahora o nunca",
+        "archivo": "mision-xiv-iii-xiv-ahora-o-nunca-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 248,
+        "titulo": "Ahora o nunca",
+        "archivo": "mision-xiv-iii-xiv-ahora-o-nunca-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 249,
+        "titulo": "Ahora o nunca",
+        "archivo": "mision-xiv-iii-xiv-ahora-o-nunca-03.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 250,
+        "titulo": "Una conspiración mortal",
+        "archivo": "mision-xiv-iii-xv-una-conspiracion-mortal.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 251,
+        "titulo": "La más buscada de Redania",
+        "archivo": "mision-xiv-iii-xvi-la-mas-buscada-de-redania-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 252,
+        "titulo": "La más buscada de Redania",
+        "archivo": "mision-xiv-iii-xvi-la-mas-buscada-de-redania-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 253,
+        "titulo": "Ojo por ojo",
+        "archivo": "mision-xiv-iii-xvii-ojo-por-ojo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 254,
+        "titulo": "La estatuilla del noble",
+        "archivo": "mision-xiv-iii-xviii-la-estatuilla-del-noble.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 255,
+        "titulo": "La estatuilla del soldado",
+        "archivo": "mision-xiv-iii-xix-la-estatuilla-del-soldado.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 256,
+        "titulo": "El dilema del documento enano",
+        "archivo": "mision-xiv-iii-xx-el-dilema-del-documento-enano.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 257,
+        "titulo": "¡A la calle!",
+        "archivo": "mision-xiv-iii-xxi-a-la-calle.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 258,
+        "titulo": "Eh, ¿quieres echarle un vistazo a la mercancía?",
+        "archivo": "mision-xiv-iii-xxii-eh-quieres-echarle-un-vistazo-a-la-mercancia.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 259,
+        "titulo": "Un granero de problemas",
+        "archivo": "mision-xiv-iii-xxiii-un-granero-de-problemas.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "017",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-017.png",
+    "pages": [
+      {
+        "pagina": 260,
+        "titulo": "Caperucita",
+        "archivo": "mision-xiv-iii-xxiv-caperucita-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 261,
+        "titulo": "Una yegua asustada",
+        "archivo": "mision-xiv-iii-xxv-una-yegua-asustada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 262,
+        "titulo": "Un barrio duro",
+        "archivo": "mision-xiv-iii-xxvi-un-barrio-duro.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 263,
+        "titulo": "De los derivados lácteos y la oscuridad",
+        "archivo": "mision-xiv-iii-xxvii-de-los-derivados-lacteos-y-la-oscuridad.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 264,
+        "titulo": "Novigrado, ciudad cerrada",
+        "archivo": "mision-xiv-iii-xxviii-novigrado-ciudad-cerrada-llaves.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 265,
+        "titulo": "Novigrado, ciudad cerrada",
+        "archivo": "mision-xiv-iii-xxix-novigrado-ciudad-cerrada-herido-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 266,
+        "titulo": "Las bandas de Novigrado",
+        "archivo": "mision-xiv-iii-xxx-las-bandas-de-novigrado.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 267,
+        "titulo": "Honor entre ladrones",
+        "archivo": "mision-xiv-iii-xxxi-honor-entre-ladrones.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 268,
+        "titulo": "Gwynt: Jugadores de la gran ciudad",
+        "archivo": "mision-xiv-iii-xxxii-gwynt-jugadores-de-la-gran-ciudad.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 269,
+        "titulo": "Gwynt: Viejos amigos",
+        "archivo": "mision-xiv-iii-xxxiii-gwynt-viejos-amigos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 270,
+        "titulo": "Gwynt: Jugar con Thaler",
+        "archivo": "mision-xiv-iii-xxxiv-gwynt-jugar-con-thaler.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 271,
+        "titulo": "Puños de furia: Novigrado",
+        "archivo": "mision-xiv-iii-xxxv-punos-de-furia-novigrado.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 272,
+        "titulo": "Carrera: El derby en memoria del gran Erasmus Vegelbud",
+        "archivo": "mision-xiv-iii-xxxvi-derby-erasmus-vegelbud.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 273,
+        "titulo": "Apuestas altas",
+        "archivo": "mision-xiv-iii-xxxvii-apuestas-altas-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 274,
+        "titulo": "Apuestas altas",
+        "archivo": "mision-xiv-iii-xxxvii-apuestas-altas-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 275,
+        "titulo": "Tirando del hilo",
+        "archivo": "mision-xiv-iii-xxxviii-tirando-del-hilo-01.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "018",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-018.png",
+    "pages": [
+      {
+        "pagina": 276,
+        "titulo": "Tirando del hilo",
+        "archivo": "mision-xiv-iii-xxxviii-tirando-del-hilo-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 277,
+        "titulo": "Tirando del hilo",
+        "archivo": "mision-xiv-iii-xxxviii-tirando-del-hilo-03.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 278,
+        "titulo": "Una perla negra",
+        "archivo": "mision-xiv-iii-xxxix-una-perla-negra.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 279,
+        "titulo": "Razón de estado",
+        "archivo": "mision-xiv-iii-xl-razon-de-estado-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 280,
+        "titulo": "Razón de estado",
+        "archivo": "mision-xiv-iii-xl-razon-de-estado-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 281,
+        "titulo": "Casa encantada",
+        "archivo": "mision-xiv-iii-xli-casa-encantada-final.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 282,
+        "titulo": "Skellige",
+        "archivo": "apertura-xiv-iv-skellige.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 283,
+        "titulo": "Posesión",
+        "archivo": "mision-xiv-iv-i-posesion-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 284,
+        "titulo": "Posesión",
+        "archivo": "mision-xiv-iv-i-posesion-02-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 285,
+        "titulo": "Posesión",
+        "archivo": "mision-xiv-iv-i-posesion-03-v2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 286,
+        "titulo": "El señor de Undvik",
+        "archivo": "mision-xiv-iv-ii-el-senor-de-undvik-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 287,
+        "titulo": "El señor de Undvik",
+        "archivo": "mision-xiv-iv-ii-el-senor-de-undvik-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 288,
+        "titulo": "El señor de Undvik",
+        "archivo": "mision-xiv-iv-ii-el-senor-de-undvik-03.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 289,
+        "titulo": "La maniobra del rey",
+        "archivo": "mision-xiv-iv-iii-la-maniobra-del-rey-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 290,
+        "titulo": "La maniobra del rey",
+        "archivo": "mision-xiv-iv-iii-la-maniobra-del-rey-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 291,
+        "titulo": "La maniobra del rey",
+        "archivo": "mision-xiv-iv-iii-la-maniobra-del-rey-03.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "019",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-019.png",
+    "pages": [
+      {
+        "pagina": 292,
+        "titulo": "La coronación",
+        "archivo": "mision-xiv-iv-iv-la-coronacion.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 293,
+        "titulo": "El último deseo",
+        "archivo": "mision-xiv-iv-v-el-ultimo-deseo-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 294,
+        "titulo": "El último deseo",
+        "archivo": "mision-xiv-iv-v-el-ultimo-deseo-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 295,
+        "titulo": "Piel de lobo",
+        "archivo": "mision-xiv-iv-vi-piel-de-lobo-01.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 296,
+        "titulo": "Piel de lobo",
+        "archivo": "mision-xiv-iv-vi-piel-de-lobo-02.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 297,
+        "titulo": "La espada de la familia",
+        "archivo": "mision-xiv-iv-vii-la-espada-de-la-familia.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 298,
+        "titulo": "La dama de hierro",
+        "archivo": "mision-xiv-iv-viii-la-dama-de-hierro.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 299,
+        "titulo": "El amo de la arena",
+        "archivo": "mision-xiv-iv-ix-el-amo-de-la-arena.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 300,
+        "titulo": "Un espíritu libre",
+        "archivo": "mision-xiv-iv-x-un-espiritu-libre.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 301,
+        "titulo": "El nithing",
+        "archivo": "mision-xiv-iv-xi-el-nithing.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 302,
+        "titulo": "Terapia de choque",
+        "archivo": "mision-xiv-iv-xii-terapia-de-choque.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 303,
+        "titulo": "Digno de confianza",
+        "archivo": "mision-xiv-iv-xiii-digno-de-confianza.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 304,
+        "titulo": "La senda de los guerreros",
+        "archivo": "mision-xiv-iv-xiv-la-senda-de-los-guerreros.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 305,
+        "titulo": "Crimen y castigo",
+        "archivo": "mision-xiv-iv-xv-crimen-y-castigo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 306,
+        "titulo": "El precio del honor",
+        "archivo": "mision-xiv-iv-xvi-el-precio-del-honor.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 307,
+        "titulo": "Un aserradero abandonado",
+        "archivo": "mision-xiv-iv-xvii-un-aserradero-abandonado.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "020",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-020.png",
+    "pages": [
+      {
+        "pagina": 308,
+        "titulo": "Tiempos difíciles",
+        "archivo": "mision-xiv-iv-xviii-tiempos-dificiles.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 309,
+        "titulo": "¿El que lo encuentra se lo queda?",
+        "archivo": "mision-xiv-iv-xix-el-que-lo-encuentra-se-lo-queda.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 310,
+        "titulo": "Un cuerno valioso",
+        "archivo": "mision-xiv-iv-xx-un-cuerno-valioso.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 311,
+        "titulo": "La triste historia de los hermanos Grossbart",
+        "archivo": "mision-xiv-iv-xxi-la-triste-historia-de-los-hermanos-grossbart.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 312,
+        "titulo": "La moza secuestrada",
+        "archivo": "mision-xiv-iv-xxii-la-moza-secuestrada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 313,
+        "titulo": "Prácticas en alquimia avanzada",
+        "archivo": "mision-xiv-iv-xxiii-practicas-en-alquimia-avanzada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 314,
+        "titulo": "Forastero en tierra extraña",
+        "archivo": "mision-xiv-iv-xxiv-forastero-en-tierra-extrana.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 315,
+        "titulo": "La Cueva de los Sueños",
+        "archivo": "mision-xiv-iv-xxv-la-cueva-de-los-suenos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 316,
+        "titulo": "La torre surgida de la nada",
+        "archivo": "mision-xiv-iv-xxvi-la-torre-surgida-de-la-nada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 317,
+        "titulo": "Carne en venta",
+        "archivo": "mision-xiv-iv-xxvii-carne-en-venta.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 318,
+        "titulo": "La amada del bardo",
+        "archivo": "mision-xiv-iv-xxviii-la-amada-del-bardo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 319,
+        "titulo": "Paz interrumpida",
+        "archivo": "mision-xiv-iv-xxix-paz-interrumpida.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 320,
+        "titulo": "Una deuda sin saldar",
+        "archivo": "mision-xiv-iv-xxx-una-deuda-sin-saldar.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 321,
+        "titulo": "Puños de furia: Skellige",
+        "archivo": "mision-xiv-iv-xxxi-punos-de-furia-skellige.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 322,
+        "titulo": "Puños de furia: Campeón de campeones",
+        "archivo": "mision-xiv-iv-xxxii-punos-de-furia-campeon-de-campeones.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 323,
+        "titulo": "Las Cacerías de los Héroes: Fayrlund",
+        "archivo": "mision-xiv-iv-xxxiii-cacerias-heroes-fayrlund.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "021",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-021.png",
+    "pages": [
+      {
+        "pagina": 324,
+        "titulo": "Gwynt: estilo de Skellige",
+        "archivo": "mision-xiv-iv-xxxiv-gwynt-estilo-de-skellige.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 325,
+        "titulo": "Las Cacerías de los Héroes: Fyresdal",
+        "archivo": "mision-xiv-iv-xxxv-cacerias-heroes-fyresdal.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 326,
+        "titulo": "Las Cacerías de los Héroes: Kaer Trolde",
+        "archivo": "mision-xiv-iv-xxxvi-cacerias-heroes-kaer-trolde.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 327,
+        "titulo": "Las Cacerías de los Héroes: ¡Por la gloria de la diosa!",
+        "archivo": "mision-xiv-iv-xxxvii-cacerias-heroes-gloria-diosa.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 328,
+        "titulo": "De una tierra muy, muy lejana",
+        "archivo": "mision-xiv-iv-xxxviii-de-una-tierra-muy-muy-lejana.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 329,
+        "titulo": "Los temerarios mueren jóvenes",
+        "archivo": "mision-xiv-iv-xxxix-los-temerarios-mueren-jovenes.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 330,
+        "titulo": "En el corazón del bosque",
+        "archivo": "mision-xiv-iv-corazon-bosque.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 331,
+        "titulo": "Por fama y gloria",
+        "archivo": "mision-xiv-iv-xli-por-fama-y-gloria.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 332,
+        "titulo": "Robo a mano armada",
+        "archivo": "mision-xiv-iv-xlii-robo-a-mano-armada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 333,
+        "titulo": "Lobos y troles",
+        "archivo": "encuentros-xiv-iv-xliii-lobos-troles.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 334,
+        "titulo": "Emboscadas en los caminos",
+        "archivo": "encuentros-xiv-iv-xliv-emboscadas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 335,
+        "titulo": "Sirenas y saqueadores",
+        "archivo": "encuentros-xiv-iv-xlv-sirenas-saqueadores.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 336,
+        "titulo": "El peregrino de Faroe",
+        "archivo": "encuentro-xiv-iv-xlvi-peregrino-faroe.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 337,
+        "titulo": "Kaer Morhen",
+        "archivo": "apertura-xiv-v-kaer-morhen.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 338,
+        "titulo": "Bastión",
+        "archivo": "mision-xiv-v-bastion.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 339,
+        "titulo": "La espada de Berengar",
+        "archivo": "mision-xiv-v-espada-berengar.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "022",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-022.png",
+    "pages": [
+      {
+        "pagina": 340,
+        "titulo": "Efecto invernadero",
+        "archivo": "mision-xiv-v-efecto-invernadero.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 341,
+        "titulo": "La forja de los brujos",
+        "archivo": "mision-xiv-v-forja-brujos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 342,
+        "titulo": "Matamonstruos",
+        "archivo": "mision-xiv-v-matamonstruos-corregida.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 343,
+        "titulo": "Encuentro en la cueva de las pruebas",
+        "archivo": "mision-xiv-v-cueva-pruebas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 344,
+        "titulo": "Velen — DLC gratuitos",
+        "archivo": "apertura-xiv-vi-velen-dlc-gratuitos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 345,
+        "titulo": "No es oro todo lo que reluce",
+        "archivo": "mision-xiv-vi-oro-reluce.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 346,
+        "titulo": "Donde juegan el gato y el lobo",
+        "archivo": "mision-xiv-vi-gato-lobo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 347,
+        "titulo": "Coge lo que quieras",
+        "archivo": "mision-xiv-vi-coge-quieras.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 348,
+        "titulo": "Novigrado y Oxenfurt — Hearts of Stone",
+        "archivo": "apertura-xiv-vii-novigrado-oxenfurt-hos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 349,
+        "titulo": "Hechizar: Costes iniciales",
+        "archivo": "mision-xiv-vii-hechizar-costes.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 350,
+        "titulo": "Hechizar: La calidad se paga",
+        "archivo": "mision-xiv-vii-hechizar-calidad.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 351,
+        "titulo": "Coleccionista ávido",
+        "archivo": "mision-xiv-vii-coleccionista.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 352,
+        "titulo": "Sin rastro",
+        "archivo": "mision-xiv-vii-sin-rastro.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 353,
+        "titulo": "Una medianoche despejada",
+        "archivo": "mision-xiv-vii-medianoche-despejada.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 354,
+        "titulo": "Carreras: Veloces como el viento del oeste",
+        "archivo": "mision-xiv-vii-carreras-viento-oeste.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 355,
+        "titulo": "Rosa sobre campo de gules",
+        "archivo": "mision-xiv-vii-rosa-gules.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "023",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-023.png",
+    "pages": [
+      {
+        "pagina": 356,
+        "titulo": "Llega el recaudador de impuestos",
+        "archivo": "mision-xiv-vii-recaudador-impuestos.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 357,
+        "titulo": "Toussaint — Blood and Wine",
+        "archivo": "apertura-xiv-viii-toussaint-baw.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 358,
+        "titulo": "Hogar, dulce hogar",
+        "archivo": "mision-xiv-viii-hogar-dulce-hogar.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 359,
+        "titulo": "El juego del hambre",
+        "archivo": "mision-xiv-viii-juego-hambre.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 360,
+        "titulo": "Dichosa burocracia",
+        "archivo": "mision-xiv-viii-dichosa-burocracia.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 361,
+        "titulo": "Afronta lo desconocido",
+        "archivo": "mision-xiv-viii-afronta-desconocido-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 362,
+        "titulo": "Afronta lo desconocido — Continuación",
+        "archivo": "mision-xiv-viii-afronta-desconocido-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 363,
+        "titulo": "Haced caso a papá",
+        "archivo": "mision-xiv-viii-haced-caso-papa.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 364,
+        "titulo": "La castración del héroe",
+        "archivo": "mision-xiv-viii-castracion-heroe-r2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 365,
+        "titulo": "Recreación histórica",
+        "archivo": "mision-xiv-viii-recreacion-historica.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 366,
+        "titulo": "Hasta que el brujo nos separe",
+        "archivo": "mision-xiv-viii-hasta-brujo-separe-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 367,
+        "titulo": "Hasta que el brujo nos separe",
+        "archivo": "mision-xiv-viii-hasta-brujo-separe-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 368,
+        "titulo": "Solo puede quedar uno",
+        "archivo": "mision-xiv-viii-solo-puede-quedar-uno.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 369,
+        "titulo": "Retrato del brujo senescente",
+        "archivo": "mision-xiv-viii-retrato-brujo-senescente.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 370,
+        "titulo": "Caballero a sueldo",
+        "archivo": "mision-xiv-viii-caballero-sueldo-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 371,
+        "titulo": "Caballero a sueldo",
+        "archivo": "mision-xiv-viii-caballero-sueldo-2.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "024",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-024.png",
+    "pages": [
+      {
+        "pagina": 372,
+        "titulo": "Un relato caballeresco",
+        "archivo": "mision-xiv-viii-relato-caballeresco-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 373,
+        "titulo": "Un relato caballeresco",
+        "archivo": "mision-xiv-viii-relato-caballeresco-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 374,
+        "titulo": "Las Guerras del Vino: Belgaard",
+        "archivo": "mision-xiv-viii-guerras-vino-belgaard-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 375,
+        "titulo": "Las Guerras del Vino: Belgaard",
+        "archivo": "mision-xiv-viii-guerras-vino-belgaard-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 376,
+        "titulo": "Las Guerras del Vino: Belgaard",
+        "archivo": "mision-xiv-viii-guerras-vino-belgaard-3.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 377,
+        "titulo": "Las Guerras del Vino: Coronata",
+        "archivo": "mision-xiv-viii-guerras-vino-coronata.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 378,
+        "titulo": "Las Guerras del Vino: Vermentino",
+        "archivo": "mision-xiv-viii-guerras-vino-vermentino.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 379,
+        "titulo": "Obsesión de caballero",
+        "archivo": "mision-xiv-viii-obsesion-caballero-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 380,
+        "titulo": "Obsesión de caballero",
+        "archivo": "mision-xiv-viii-obsesion-caballero-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 381,
+        "titulo": "Obsesión de caballero",
+        "archivo": "mision-xiv-viii-obsesion-caballero-3-r2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 382,
+        "titulo": "Obsesión de caballero",
+        "archivo": "mision-xiv-viii-obsesion-caballero-4.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 383,
+        "titulo": "Las Guerras del Vino: Deus ex machina",
+        "archivo": "mision-xiv-viii-guerras-vino-deus.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 384,
+        "titulo": "Las Guerras del Vino: Extraños compañeros de cama",
+        "archivo": "mision-xiv-viii-guerras-vino-extranos-companeros.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 385,
+        "titulo": "Tras las huellas de Lebioda",
+        "archivo": "mision-xiv-viii-lebioda.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 386,
+        "titulo": "Tras las huellas de Lebioda: el primer grupo",
+        "archivo": "mision-xiv-viii-lebioda-grupo-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 387,
+        "titulo": "Tras las huellas de Lebioda: el segundo grupo",
+        "archivo": "mision-xiv-viii-lebioda-grupo-2.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "025",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-025.png",
+    "pages": [
+      {
+        "pagina": 388,
+        "titulo": "Tras las huellas de Lebioda: el tercer grupo",
+        "archivo": "mision-xiv-viii-lebioda-grupo-3.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 389,
+        "titulo": "Tras las huellas de Lebioda: el cuarto grupo",
+        "archivo": "mision-xiv-viii-lebioda-grupo-4.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 390,
+        "titulo": "Tras las huellas de Lebioda: el quinto grupo",
+        "archivo": "mision-xiv-viii-lebioda-grupo-5.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 391,
+        "titulo": "Gwynt: Skellige entra en juego",
+        "archivo": "mision-xiv-viii-gwynt-skellige-entra-juego.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 392,
+        "titulo": "Gwynt: el Gran Torneo de Beauclair",
+        "archivo": "mision-xiv-viii-gwynt-torneo-beauclair-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 393,
+        "titulo": "Gwynt: el Gran Torneo de Beauclair",
+        "archivo": "mision-xiv-viii-gwynt-torneo-beauclair-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 394,
+        "titulo": "¡Maestro, maestro, maestro y maestro!",
+        "archivo": "mision-xiv-viii-maestro-cuatro.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 395,
+        "titulo": "Lobo salvaje",
+        "archivo": "mision-xiv-viii-lobo-salvaje.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 396,
+        "titulo": "Puños de Furia: Toussaint",
+        "archivo": "mision-xiv-viii-punos-furia-toussaint.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 397,
+        "titulo": "Ventajas de ser un recluso",
+        "archivo": "mision-xiv-viii-ventajas-recluso.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 398,
+        "titulo": "Cantares de tijeras y brujos",
+        "archivo": "mision-xiv-viii-cantares-tijeras-brujos-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 399,
+        "titulo": "Cantares de tijeras y brujos",
+        "archivo": "mision-xiv-viii-cantares-tijeras-brujos-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 400,
+        "titulo": "Las palabras del profeta",
+        "archivo": "mision-xiv-viii-las-palabras-del-profeta.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 401,
+        "titulo": "Sociedad protectora de bestias",
+        "archivo": "mision-xiv-viii-sociedad-protectora-bestias-1.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 402,
+        "titulo": "Sociedad protectora de bestias",
+        "archivo": "mision-xiv-viii-sociedad-protectora-bestias-2.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 403,
+        "titulo": "Contrato de viticultor: La cueva de Chuchote",
+        "archivo": "mision-xiv-viii-viticultor-chuchote.png",
+        "categoria": "Secundarias"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "026",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-026.png",
+    "pages": [
+      {
+        "pagina": 404,
+        "titulo": "Contrato de viticultor: El almacén de Riberacalma",
+        "archivo": "mision-xiv-viii-viticultor-riberacalma.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 405,
+        "titulo": "Contrato de viticultor: Limpieza a fondo",
+        "archivo": "mision-xiv-viii-viticultor-limpieza-fondo.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 406,
+        "titulo": "Contrato de viticultor: Cima del Duchaton",
+        "archivo": "mision-xiv-viii-viticultor-duchaton.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 407,
+        "titulo": "Contrato de viticultor: Las laderas de Dun Tynne",
+        "archivo": "mision-xiv-viii-viticultor-dun-tynne.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 408,
+        "titulo": "Gwynt en la prisión",
+        "archivo": "encuentro-xiv-viii-xxxix-gwynt-prision.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 409,
+        "titulo": "País de las Mil Fábulas",
+        "archivo": "apertura-xiv-ix-pais-mil-fabulas.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 410,
+        "titulo": "De oca a oca",
+        "archivo": "mision-xiv-ix-i-de-oca-a-oca.png",
+        "categoria": "Secundarias"
+      },
+      {
+        "pagina": 411,
+        "titulo": "Contratos de brujo",
+        "archivo": "apertura-xv-contratos-brujo.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 412,
+        "titulo": "Huerto Blanco",
+        "archivo": "apertura-xv-i-huerto-blanco.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 413,
+        "titulo": "Contrato: El diablo del pozo",
+        "archivo": "mision-xv-i-i-diablo-pozo-01.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 414,
+        "titulo": "Contrato: El diablo del pozo",
+        "archivo": "mision-xv-i-i-diablo-pozo-02.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 415,
+        "titulo": "Velen",
+        "archivo": "apertura-xv-ii-velen.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 416,
+        "titulo": "Contrato: Monstruo chillón",
+        "archivo": "mision-xv-ii-i-monstruo-chillon.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 417,
+        "titulo": "Contrato: Jenny de los bosques",
+        "archivo": "mision-xv-ii-ii-jenny-bosques.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 418,
+        "titulo": "Contrato: La viuda alegre",
+        "archivo": "mision-xv-ii-iii-viuda-alegre.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 419,
+        "titulo": "Contrato: Huellas misteriosas",
+        "archivo": "mision-xv-ii-iv-huellas-misteriosas.png",
+        "categoria": "Contratos"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "027",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-027.png",
+    "pages": [
+      {
+        "pagina": 420,
+        "titulo": "Contrato: La cosa del pantano",
+        "archivo": "mision-xv-ii-v-cosa-pantano.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 421,
+        "titulo": "Contrato: La bestia del bosque",
+        "archivo": "mision-xv-ii-vi-bestia-bosque.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 422,
+        "titulo": "Contrato: La patrulla desaparecida",
+        "archivo": "mision-xv-ii-vii-patrulla-desaparecida.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 423,
+        "titulo": "Contrato: El misterio de los asesinatos de Senderos",
+        "archivo": "mision-xv-ii-viii-asesinatos-senderos.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 424,
+        "titulo": "Contrato: Hermano desaparecido",
+        "archivo": "mision-xv-ii-ix-hermano-desaparecido.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 425,
+        "titulo": "Contrato: El fantasma de la ruta comercial",
+        "archivo": "mision-xv-ii-x-fantasma-ruta-comercial.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 426,
+        "titulo": "Contrato: El grifo de las tierras altas",
+        "archivo": "mision-xv-ii-xi-grifo-tierras-altas.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 427,
+        "titulo": "Novigrado y Oxenfurt",
+        "archivo": "apertura-xv-iii-novigrado-oxenfurt.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 428,
+        "titulo": "Contrato: El borracho de Oxenfurt",
+        "archivo": "mision-xv-iii-i-borracho-oxenfurt.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 429,
+        "titulo": "Contrato: La criatura del bosque de Oxenfurt",
+        "archivo": "mision-xv-iii-ii-criatura-bosque-oxenfurt.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 430,
+        "titulo": "Contrato: El fantasma apicultor",
+        "archivo": "mision-xv-iii-iii-fantasma-apicultor.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 431,
+        "titulo": "Contrato: Placeres mortales",
+        "archivo": "mision-xv-iii-iv-placeres-mortales.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 432,
+        "titulo": "Contrato: Puertas cerrándose a portazos",
+        "archivo": "mision-xv-iii-v-puertas-portazos.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 433,
+        "titulo": "Contrato: Un ladrón esquivo",
+        "archivo": "mision-xv-iii-vi-ladron-esquivo.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 434,
+        "titulo": "Contrato: El señor del bosque",
+        "archivo": "mision-xv-iii-vii-senor-bosque.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 435,
+        "titulo": "Contrato: La Dama blanca",
+        "archivo": "mision-xv-iii-viii-dama-blanca.png",
+        "categoria": "Contratos"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "028",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-028.png",
+    "pages": [
+      {
+        "pagina": 436,
+        "titulo": "Skellige",
+        "archivo": "apertura-xv-iv-skellige.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 437,
+        "titulo": "Contrato: Muire d'yaeblen",
+        "archivo": "mision-xv-iv-i-muire-dyaeblen.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 438,
+        "titulo": "Contrato: El fantasma de Eldberg",
+        "archivo": "mision-xv-iv-ii-fantasma-eldberg.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 439,
+        "titulo": "Contrato: Dragón",
+        "archivo": "mision-xv-iv-iii-dragon.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 440,
+        "titulo": "Contrato: Aquí llega el novio",
+        "archivo": "mision-xv-iv-iv-aqui-llega-novio.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 441,
+        "titulo": "Contrato: Hijo desaparecido",
+        "archivo": "mision-xv-iv-v-hijo-desaparecido.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 442,
+        "titulo": "Contrato: Una extraña bestia",
+        "archivo": "mision-xv-iv-vi-extrana-bestia.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 443,
+        "titulo": "Velen",
+        "archivo": "apertura-xv-v-velen-dlc.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 444,
+        "titulo": "Contrato: La bestia de Villabona",
+        "archivo": "mision-xv-v-i-bestia-villabona.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 445,
+        "titulo": "Skellige",
+        "archivo": "apertura-xv-vi-skellige-dlc.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 446,
+        "titulo": "Contrato: Mineros desaparecidos",
+        "archivo": "mision-xv-vi-i-mineros-desaparecidos.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 447,
+        "titulo": "Contrato: El más buscado de Skellige",
+        "archivo": "mision-xv-vi-ii-mas-buscado-01.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 448,
+        "titulo": "Contrato: El más buscado de Skellige",
+        "archivo": "mision-xv-vi-ii-mas-buscado-02.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 449,
+        "titulo": "Toussaint",
+        "archivo": "apertura-xv-vii-toussaint.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 450,
+        "titulo": "Caza mayor",
+        "archivo": "mision-xv-vii-i-caza-mayor-01.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 451,
+        "titulo": "Caza mayor",
+        "archivo": "mision-xv-vii-i-caza-mayor-02.png",
+        "categoria": "Contratos"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "029",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-029.png",
+    "pages": [
+      {
+        "pagina": 452,
+        "titulo": "Contrato: El monstruo de Tufo",
+        "archivo": "mision-xv-vii-ii-monstruo-tufo-01.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 453,
+        "titulo": "Contrato: El monstruo de Tufo",
+        "archivo": "mision-xv-vii-ii-monstruo-tufo-02.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 454,
+        "titulo": "Contrato: Ganado aerotransportado",
+        "archivo": "mision-xv-vii-iii-ganado-aerotransportado.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 455,
+        "titulo": "Fantasmas equinos",
+        "archivo": "mision-xv-vii-iv-fantasmas-equinos-01.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 456,
+        "titulo": "Fantasmas equinos",
+        "archivo": "mision-xv-vii-iv-fantasmas-equinos-02.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 457,
+        "titulo": "Nobleza no obliga",
+        "archivo": "mision-xv-vii-v-nobleza-no-obliga.png",
+        "categoria": "Contratos"
+      },
+      {
+        "pagina": 458,
+        "titulo": "Decisiones y desenlaces",
+        "archivo": "resto-guia/apertura-xvi-decisiones-desenlaces.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 459,
+        "titulo": "La confianza de Ciri",
+        "archivo": "resto-guia/xvi-i-confianza-ciri.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 460,
+        "titulo": "Los destinos de Ciri",
+        "archivo": "resto-guia/xvi-ii-destinos-ciri.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 461,
+        "titulo": "La guerra del Norte",
+        "archivo": "resto-guia/xvi-iii-guerra-norte.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 462,
+        "titulo": "El trono de Skellige",
+        "archivo": "resto-guia/xvi-iv-trono-skellige.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 463,
+        "titulo": "Las vidas que se cruzaron",
+        "archivo": "resto-guia/xvi-v-vidas-cruzadas.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 464,
+        "titulo": "El Barón y Anna",
+        "archivo": "resto-guia/xvi-vi-baron-anna.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 465,
+        "titulo": "Mis compromisos",
+        "archivo": "resto-guia/xvi-vii-compromisos-geralt.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 466,
+        "titulo": "El precio de un pacto",
+        "archivo": "resto-guia/xvi-viii-pacto-odimm.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 467,
+        "titulo": "La cinta y la Bestia",
+        "archivo": "resto-guia/xvi-ix-cinta-bestia.png",
+        "categoria": "Decisiones y desenlaces"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "030",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-030.png",
+    "pages": [
+      {
+        "pagina": 468,
+        "titulo": "Las hermanas de Toussaint",
+        "archivo": "resto-guia/xvi-x-hermanas-toussaint.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 469,
+        "titulo": "El regreso a Corvo Bianco",
+        "archivo": "resto-guia/xvi-xi-regreso-corvo-bianco.png",
+        "categoria": "Decisiones y desenlaces"
+      },
+      {
+        "pagina": 470,
+        "titulo": "Bestiario",
+        "archivo": "resto-guia/apertura-xvii-bestiario.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 471,
+        "titulo": "Bestias",
+        "archivo": "resto-guia/apertura-xvii-i-bestias.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 472,
+        "titulo": "Lobos y perros",
+        "archivo": "resto-guia/xvii-i-i-lobos-perros.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 473,
+        "titulo": "Osos",
+        "archivo": "resto-guia/xvii-i-ii-osos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 474,
+        "titulo": "Jabalíes salvajes",
+        "archivo": "resto-guia/xvii-i-iii-jabalies.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 475,
+        "titulo": "Panteras",
+        "archivo": "resto-guia/xvii-i-iv-panteras.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 476,
+        "titulo": "Constructos",
+        "archivo": "resto-guia/apertura-xvii-ii-constructos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 477,
+        "titulo": "Gólems y elementales de tierra",
+        "archivo": "resto-guia/xvii-ii-i-golems-tierra.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 478,
+        "titulo": "Fuego y hielo",
+        "archivo": "resto-guia/xvii-ii-ii-fuego-hielo.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 479,
+        "titulo": "Gárgolas",
+        "archivo": "resto-guia/xvii-ii-iii-gargolas.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 480,
+        "titulo": "Sabuesos de la Cacería Salvaje",
+        "archivo": "resto-guia/xvii-ii-iv-sabuesos-caceria.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 481,
+        "titulo": "Djinns",
+        "archivo": "resto-guia/xvii-ii-v-djinns.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 482,
+        "titulo": "Duendes",
+        "archivo": "resto-guia/xvii-ii-vi-duendes.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 483,
+        "titulo": "Dracónidos",
+        "archivo": "resto-guia/apertura-xvii-iii-draconidos.png",
+        "categoria": "Bestiario"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "031",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-031.png",
+    "pages": [
+      {
+        "pagina": 484,
+        "titulo": "Basiliscos y gallotrices",
+        "archivo": "resto-guia/xvii-iii-i-basiliscos-gallotrices.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 485,
+        "titulo": "Colihendidos y wyvernos",
+        "archivo": "resto-guia/xvii-iii-ii-colihendidos-wyvernos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 486,
+        "titulo": "Eslizones",
+        "archivo": "resto-guia/xvii-iii-iii-eslizones.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 487,
+        "titulo": "Espectros",
+        "archivo": "resto-guia/apertura-xvii-iv-espectros.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 488,
+        "titulo": "Apariciones del día y la noche",
+        "archivo": "resto-guia/xvii-iv-i-apariciones.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 489,
+        "titulo": "Hyms y doncellas de la peste",
+        "archivo": "resto-guia/xvii-iv-ii-hyms-peste.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 490,
+        "titulo": "Espectros de las expansiones",
+        "archivo": "resto-guia/xvii-iv-iii-espectros-expansiones.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 491,
+        "titulo": "Híbridos",
+        "archivo": "resto-guia/apertura-xvii-v-hibridos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 492,
+        "titulo": "Grifos y archigrifos",
+        "archivo": "resto-guia/xvii-v-i-grifos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 493,
+        "titulo": "Arpías, erynias y sirenas",
+        "archivo": "resto-guia/xvii-v-ii-arpias-sirenas.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 494,
+        "titulo": "Súcubos",
+        "archivo": "resto-guia/xvii-v-iii-sucubos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 495,
+        "titulo": "Insectoides",
+        "archivo": "resto-guia/apertura-xvii-vi-insectoides.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 496,
+        "titulo": "Arachas y aracnomorfos",
+        "archivo": "resto-guia/xvii-vi-i-arachas-aracnomorfos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 497,
+        "titulo": "Endriagos y kikimoras",
+        "archivo": "resto-guia/xvii-vi-ii-endriagos-kikimoras.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 498,
+        "titulo": "Ciempiés y viudas pálidas",
+        "archivo": "resto-guia/xvii-vi-iii-ciempies.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 499,
+        "titulo": "Malditos",
+        "archivo": "resto-guia/apertura-xvii-vii-malditos.png",
+        "categoria": "Bestiario"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "032",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-032.png",
+    "pages": [
+      {
+        "pagina": 500,
+        "titulo": "Licántropos y berserkers",
+        "archivo": "resto-guia/xvii-vii-i-licantropos-berserkers.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 501,
+        "titulo": "El malogrado",
+        "archivo": "resto-guia/xvii-vii-ii-malogrado.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 502,
+        "titulo": "Maldiciones de las expansiones",
+        "archivo": "resto-guia/xvii-vii-iii-maldiciones-expansiones.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 503,
+        "titulo": "Necrófagos",
+        "archivo": "resto-guia/apertura-xvii-viii-necrofagos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 504,
+        "titulo": "Ghules, alghuls y sumergidos",
+        "archivo": "resto-guia/xvii-viii-i-ghules-alghuls-sumergidos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 505,
+        "titulo": "Boiras, brujas y demonios podridos",
+        "archivo": "resto-guia/xvii-viii-ii-boiras-brujas-demonios.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 506,
+        "titulo": "Las criaturas de Toussaint",
+        "archivo": "resto-guia/xvii-viii-iii-criaturas-toussaint.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 507,
+        "titulo": "Ogroides",
+        "archivo": "resto-guia/apertura-xvii-ix-ogroides.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 508,
+        "titulo": "Cíclopes y gigantes",
+        "archivo": "resto-guia/xvii-ix-i-ciclopes-gigantes.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 509,
+        "titulo": "Nekkers",
+        "archivo": "resto-guia/xvii-ix-ii-nekkers.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 510,
+        "titulo": "Trols",
+        "archivo": "resto-guia/xvii-ix-iii-trols.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 511,
+        "titulo": "Relictos",
+        "archivo": "resto-guia/apertura-xvii-x-relictos.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 512,
+        "titulo": "Leshens, demonios y chorts",
+        "archivo": "resto-guia/xvii-x-i-leshens-demonios-chorts.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 513,
+        "titulo": "Los que pueden hablar",
+        "archivo": "resto-guia/xvii-x-ii-los-que-pueden-hablar.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 514,
+        "titulo": "Relictos de las expansiones",
+        "archivo": "resto-guia/xvii-x-iii-relictos-expansiones.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 515,
+        "titulo": "Vampiros",
+        "archivo": "resto-guia/apertura-xvii-xi-vampiros.png",
+        "categoria": "Bestiario"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "033",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-033.png",
+    "pages": [
+      {
+        "pagina": 516,
+        "titulo": "Ekimmaras y katakanes",
+        "archivo": "resto-guia/xvii-xi-i-ekimmaras-katakanes.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 517,
+        "titulo": "Los vampiros de Toussaint",
+        "archivo": "resto-guia/xvii-xi-ii-vampiros-toussaint.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 518,
+        "titulo": "Regis y Dettlaff",
+        "archivo": "resto-guia/xvii-xi-iii-regis-dettlaff.png",
+        "categoria": "Bestiario"
+      },
+      {
+        "pagina": 519,
+        "titulo": "Gwynt",
+        "archivo": "resto-guia/apertura-xviii-gwynt-catalogo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 520,
+        "titulo": "Reinos del Norte",
+        "archivo": "resto-guia/apertura-xviii-i-reinos-norte.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 521,
+        "titulo": "Foltest: Rey de Temeria",
+        "archivo": "resto-guia/xviii-i-i-foltest-rey-temeria.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 522,
+        "titulo": "Foltest: Lord comandante del Norte",
+        "archivo": "resto-guia/xviii-i-ii-foltest-lord-comandante.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 523,
+        "titulo": "Foltest: El Maestro de los Asedios",
+        "archivo": "resto-guia/xviii-i-iii-foltest-maestro-asedios.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 524,
+        "titulo": "Foltest: El Forjado en Acero",
+        "archivo": "resto-guia/xviii-i-iv-foltest-forjado-acero.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 525,
+        "titulo": "Foltest: Hijo de Medell",
+        "archivo": "resto-guia/xviii-i-v-foltest-hijo-medell.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 526,
+        "titulo": "Vernon Roche",
+        "archivo": "resto-guia/xviii-i-vi-vernon-roche.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 527,
+        "titulo": "John Natalis",
+        "archivo": "resto-guia/xviii-i-vii-john-natalis.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 528,
+        "titulo": "Esterad Thyssen",
+        "archivo": "resto-guia/xviii-i-viii-esterad-thyssen.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 529,
+        "titulo": "Philippa Eilhart",
+        "archivo": "resto-guia/xviii-i-ix-philippa-eilhart.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 530,
+        "titulo": "Catapulta",
+        "archivo": "resto-guia/xviii-i-x-catapulta.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 531,
+        "titulo": "Dethmold",
+        "archivo": "resto-guia/xviii-i-xi-dethmold.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "034",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-034.png",
+    "pages": [
+      {
+        "pagina": 532,
+        "titulo": "Trabuquete",
+        "archivo": "resto-guia/xviii-i-xii-trabuquete.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 533,
+        "titulo": "Balista",
+        "archivo": "resto-guia/xviii-i-xiii-balista.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 534,
+        "titulo": "Torre de asedio",
+        "archivo": "resto-guia/xviii-i-xiv-torre-asedio.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 535,
+        "titulo": "Ves",
+        "archivo": "resto-guia/xviii-i-xv-ves.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 536,
+        "titulo": "Siegfried de Denesle",
+        "archivo": "resto-guia/xviii-i-xvi-siegfried-denesle.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 537,
+        "titulo": "Keira Metz",
+        "archivo": "resto-guia/xviii-i-xvii-keira-metz.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 538,
+        "titulo": "Sheala de Tancarville",
+        "archivo": "resto-guia/xviii-i-xviii-sheala-tancarville.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 539,
+        "titulo": "Príncipe Stennis",
+        "archivo": "resto-guia/xviii-i-xix-principe-stennis.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 540,
+        "titulo": "Cazadragones saqueadores de Crinfrid",
+        "archivo": "resto-guia/xviii-i-xx-cazadragones-crinfrid.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 541,
+        "titulo": "Médico Estandarte de Dun",
+        "archivo": "resto-guia/xviii-i-xxi-medico-estandarte-dun.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 542,
+        "titulo": "Sigismund Dijkstra",
+        "archivo": "resto-guia/xviii-i-xxii-sigismund-dijkstra.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 543,
+        "titulo": "Sabrina Glevissig",
+        "archivo": "resto-guia/xviii-i-xxiii-sabrina-glevissig.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 544,
+        "titulo": "Sheldon Skaggs",
+        "archivo": "resto-guia/xviii-i-xxiv-sheldon-skaggs.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 545,
+        "titulo": "Comando Franjas Azules",
+        "archivo": "resto-guia/xviii-i-xxv-comando-franjas-azules.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 546,
+        "titulo": "Yarpen Zigrin",
+        "archivo": "resto-guia/xviii-i-xxvi-yarpen-zigrin.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 547,
+        "titulo": "Thaler",
+        "archivo": "resto-guia/xviii-i-xxvii-thaler.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "035",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-035.png",
+    "pages": [
+      {
+        "pagina": 548,
+        "titulo": "Tu puta madre la infantería",
+        "archivo": "resto-guia/xviii-i-xxviii-infanteria.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 549,
+        "titulo": "Infante redaniano",
+        "archivo": "resto-guia/xviii-i-xxix-infante-redaniano.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 550,
+        "titulo": "Experto en asedios kaedweni",
+        "archivo": "resto-guia/xviii-i-xxx-experto-asedios-kaedweni.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 551,
+        "titulo": "Imperio nilfgaardiano",
+        "archivo": "resto-guia/apertura-xviii-ii-nilfgaard.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 552,
+        "titulo": "Emhyr var Emreis: Su Majestad Imperial",
+        "archivo": "resto-guia/xviii-ii-i-emhyr-majestad.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 553,
+        "titulo": "Emhyr var Emreis: Emperador de Nilfgaard",
+        "archivo": "resto-guia/xviii-ii-ii-emhyr-emperador.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 554,
+        "titulo": "Emhyr var Emreis: La Llama Blanca",
+        "archivo": "resto-guia/xviii-ii-iii-emhyr-llama-blanca.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 555,
+        "titulo": "Emhyr var Emreis: El Implacable",
+        "archivo": "resto-guia/xviii-ii-iv-emhyr-implacable.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 556,
+        "titulo": "Emhyr var Emreis: Invasor del Norte",
+        "archivo": "resto-guia/xviii-ii-v-emhyr-invasor-norte.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 557,
+        "titulo": "Letho de Guleta",
+        "archivo": "resto-guia/xviii-ii-vi-letho-guleta.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 558,
+        "titulo": "Menno Coehoorn",
+        "archivo": "resto-guia/xviii-ii-vii-menno-coehoorn.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 559,
+        "titulo": "Morvran Voorhis",
+        "archivo": "resto-guia/xviii-ii-viii-morvran-voorhis.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 560,
+        "titulo": "Tibor Eggebracht",
+        "archivo": "resto-guia/xviii-ii-ix-tibor-eggebracht.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 561,
+        "titulo": "Arquero de la Infantería Negra",
+        "archivo": "resto-guia/xviii-ii-x-arquero-infanteria-negra.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 562,
+        "titulo": "Escorpión de Fuego Pesado de Zerrikania",
+        "archivo": "resto-guia/xviii-ii-xi-escorpion-pesado.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 563,
+        "titulo": "Stefan Skellen",
+        "archivo": "resto-guia/xviii-ii-xii-stefan-skellen.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "036",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-036.png",
+    "pages": [
+      {
+        "pagina": 564,
+        "titulo": "Shilard Fitz-Oesterlen",
+        "archivo": "resto-guia/xviii-ii-xiii-shilard-fitz-oesterlen.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 565,
+        "titulo": "Assire var Anahid",
+        "archivo": "resto-guia/xviii-ii-xiv-assire-anahid.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 566,
+        "titulo": "Fringilla Vigo",
+        "archivo": "resto-guia/xviii-ii-xv-fringilla-vigo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 567,
+        "titulo": "Cahir Mawr Dyffryn aep Ceallach",
+        "archivo": "resto-guia/xviii-ii-xvi-cahir.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 568,
+        "titulo": "Ingeniero de asedio",
+        "archivo": "resto-guia/xviii-ii-xvii-ingeniero-asedio.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 569,
+        "titulo": "Renuald aep Matsen",
+        "archivo": "resto-guia/xviii-ii-xviii-renuald-matsen.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 570,
+        "titulo": "Escorpión de Fuego de Zerrikania",
+        "archivo": "resto-guia/xviii-ii-xix-escorpion-fuego.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 571,
+        "titulo": "Emisario joven",
+        "archivo": "resto-guia/xviii-ii-xx-emisario-joven.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 572,
+        "titulo": "Cynthia",
+        "archivo": "resto-guia/xviii-ii-xxi-cynthia.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 573,
+        "titulo": "Rainfarn",
+        "archivo": "resto-guia/xviii-ii-xxii-rainfarn.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 574,
+        "titulo": "Vanhemar",
+        "archivo": "resto-guia/xviii-ii-xxiii-vanhemar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 575,
+        "titulo": "Vattier de Rideaux",
+        "archivo": "resto-guia/xviii-ii-xxiv-vattier-rideaux.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 576,
+        "titulo": "Morteisen",
+        "archivo": "resto-guia/xviii-ii-xxv-morteisen.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 577,
+        "titulo": "Mangana podrida",
+        "archivo": "resto-guia/xviii-ii-xxvi-mangana-podrida.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 578,
+        "titulo": "Puttkammer",
+        "archivo": "resto-guia/xviii-ii-xxvii-puttkammer.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 579,
+        "titulo": "Brigada Impera",
+        "archivo": "resto-guia/xviii-ii-xxviii-brigada-impera.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "037",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-037.png",
+    "pages": [
+      {
+        "pagina": 580,
+        "titulo": "Albrich",
+        "archivo": "resto-guia/xviii-ii-xxix-albrich.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 581,
+        "titulo": "Sweers",
+        "archivo": "resto-guia/xviii-ii-xxx-sweers.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 582,
+        "titulo": "Vreemde",
+        "archivo": "resto-guia/xviii-ii-xxxi-vreemde.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 583,
+        "titulo": "Brigada de caballería de Nausicaa",
+        "archivo": "resto-guia/xviii-ii-xxxii-caballeria-nausicaa.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 584,
+        "titulo": "Arqueros auxiliares etolianos",
+        "archivo": "resto-guia/xviii-ii-xxxiii-arqueros-etolianos.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 585,
+        "titulo": "Apoyo de asedio",
+        "archivo": "resto-guia/xviii-ii-xxxiv-apoyo-asedio.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 586,
+        "titulo": "Scoia’tael",
+        "archivo": "resto-guia/apertura-xviii-iii-scoiatael.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 587,
+        "titulo": "Francesca: Elfa de sangre pura",
+        "archivo": "resto-guia/xviii-iii-i-francesca-elfa-sangre-pura.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 588,
+        "titulo": "Francesca: Margarita del Valle",
+        "archivo": "resto-guia/xviii-iii-ii-francesca-margarita-valle.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 589,
+        "titulo": "Francesca: La Hermosa",
+        "archivo": "resto-guia/xviii-iii-iii-francesca-hermosa.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 590,
+        "titulo": "Francesca: Reina de Dol Blathanna",
+        "archivo": "resto-guia/xviii-iii-iv-francesca-reina-dol-blathanna.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 591,
+        "titulo": "Francesca: Esperanza de los Aen Seidhe",
+        "archivo": "resto-guia/xviii-iii-v-francesca-esperanza-aen-seidhe.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 592,
+        "titulo": "Eithné",
+        "archivo": "resto-guia/xviii-iii-vi-eithne.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 593,
+        "titulo": "Saesenthessis",
+        "archivo": "resto-guia/xviii-iii-vii-saesenthessis.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 594,
+        "titulo": "Isengrim Faoiltiarna",
+        "archivo": "resto-guia/xviii-iii-viii-isengrim.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 595,
+        "titulo": "Iorveth",
+        "archivo": "resto-guia/xviii-iii-ix-iorveth.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "038",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-038.png",
+    "pages": [
+      {
+        "pagina": 596,
+        "titulo": "Milva",
+        "archivo": "resto-guia/xviii-iii-x-milva.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 597,
+        "titulo": "Schirrú",
+        "archivo": "resto-guia/xviii-iii-xi-schirru.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 598,
+        "titulo": "Dennis Cranmer",
+        "archivo": "resto-guia/xviii-iii-xii-dennis-cranmer.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 599,
+        "titulo": "Ida Emean aep Sivney",
+        "archivo": "resto-guia/xviii-iii-xiii-ida-emean.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 600,
+        "titulo": "Filavandrel aen Fidhail",
+        "archivo": "resto-guia/xviii-iii-xiv-filavandrel.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 601,
+        "titulo": "Yaevinn",
+        "archivo": "resto-guia/xviii-iii-xv-yaevinn.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 602,
+        "titulo": "Explorador de Dol Blathanna",
+        "archivo": "resto-guia/xviii-iii-xvi-explorador-dol-blathanna.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 603,
+        "titulo": "Barclay Els",
+        "archivo": "resto-guia/xviii-iii-xvii-barclay-els.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 604,
+        "titulo": "Contrabandista havekar",
+        "archivo": "resto-guia/xviii-iii-xviii-contrabandista-havekar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 605,
+        "titulo": "Brigada de Vrihedd",
+        "archivo": "resto-guia/xviii-iii-xix-veterano-vrihedd.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 606,
+        "titulo": "Defensores de Mahakam",
+        "archivo": "resto-guia/xviii-iii-xx-defensor-mahakam.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 607,
+        "titulo": "Cadete de Vrihedd",
+        "archivo": "resto-guia/xviii-iii-xxi-recluta-vrihedd.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 608,
+        "titulo": "Arquero de Dol Blathanna",
+        "archivo": "resto-guia/xviii-iii-xxii-arquero-dol-blathanna.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 609,
+        "titulo": "Ciaran aep Easnillien",
+        "archivo": "resto-guia/xviii-iii-xxiii-ciaran.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 610,
+        "titulo": "Hostigador enano",
+        "archivo": "resto-guia/xviii-iii-xxiv-guerrillero-enano.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 611,
+        "titulo": "Toruviel",
+        "archivo": "resto-guia/xviii-iii-xxv-toruviel.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "039",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-039.png",
+    "pages": [
+      {
+        "pagina": 612,
+        "titulo": "Hostigador élfico",
+        "archivo": "resto-guia/xviii-iii-xxvi-guerrillero-elfo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 613,
+        "titulo": "Riordain",
+        "archivo": "resto-guia/xviii-iii-xxvii-riordain.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 614,
+        "titulo": "Sanador havekar",
+        "archivo": "resto-guia/xviii-iii-xxviii-curandera-havekar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 615,
+        "titulo": "Monstruos",
+        "archivo": "resto-guia/apertura-xviii-iv-monstruos.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 616,
+        "titulo": "Eredin: Rey de la Cacería Salvaje",
+        "archivo": "resto-guia/xviii-iv-i-eredin-rey-caceria.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 617,
+        "titulo": "Eredin: Comandante de los Jinetes Rojos",
+        "archivo": "resto-guia/xviii-iv-ii-eredin-jinetes-rojos.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 618,
+        "titulo": "Eredin, destructor de mundos",
+        "archivo": "resto-guia/xviii-iv-iii-eredin-destructor.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 619,
+        "titulo": "Eredin, portador de muerte",
+        "archivo": "resto-guia/xviii-iv-iv-eredin-portador-muerte.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 620,
+        "titulo": "Eredin Bréacc Glas: El Traicionero",
+        "archivo": "resto-guia/xviii-iv-v-eredin-traicionero.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 621,
+        "titulo": "Draug",
+        "archivo": "resto-guia/xviii-iv-vi-draug.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 622,
+        "titulo": "Imlerith",
+        "archivo": "resto-guia/xviii-iv-vii-imlerith.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 623,
+        "titulo": "Leshen",
+        "archivo": "resto-guia/xviii-iv-viii-leshen.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 624,
+        "titulo": "Kayran",
+        "archivo": "resto-guia/xviii-iv-ix-kayran.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 625,
+        "titulo": "Sapo",
+        "archivo": "resto-guia/xviii-iv-x-sapo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 626,
+        "titulo": "Elemental de tierra",
+        "archivo": "resto-guia/xviii-iv-xi-elemental-tierra.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 627,
+        "titulo": "Demonibestia",
+        "archivo": "resto-guia/xviii-iv-xii-demonibestia.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "040",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-040.png",
+    "pages": [
+      {
+        "pagina": 628,
+        "titulo": "Elemental de fuego",
+        "archivo": "resto-guia/xviii-iv-xiii-elemental-fuego.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 629,
+        "titulo": "Arachas descomunal",
+        "archivo": "resto-guia/xviii-iv-xiv-arachas-descomunal.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 630,
+        "titulo": "Moira: Guisadora",
+        "archivo": "resto-guia/xviii-iv-xv-moira-guisadora.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 631,
+        "titulo": "Moira: Tejedora",
+        "archivo": "resto-guia/xviii-iv-xvi-moira-tejedora.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 632,
+        "titulo": "Moira: Susurradora",
+        "archivo": "resto-guia/xviii-iv-xvii-moira-susurradora.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 633,
+        "titulo": "Colihendido",
+        "archivo": "resto-guia/xviii-iv-xviii-colihendido.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 634,
+        "titulo": "Doncella de la peste",
+        "archivo": "resto-guia/xviii-iv-xix-doncella-peste.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 635,
+        "titulo": "Grifo",
+        "archivo": "resto-guia/xviii-iv-xx-grifo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 636,
+        "titulo": "Hombre lobo",
+        "archivo": "resto-guia/xviii-iv-xxi-hombre-lobo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 637,
+        "titulo": "Espanto",
+        "archivo": "resto-guia/xviii-iv-xxii-espanto.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 638,
+        "titulo": "Gigante de hielo",
+        "archivo": "resto-guia/xviii-iv-xxiii-gigante-hielo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 639,
+        "titulo": "Bruja sepulcral",
+        "archivo": "resto-guia/xviii-iv-xxiv-bruja-sepulcral.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 640,
+        "titulo": "Vampiro: katakan",
+        "archivo": "resto-guia/xviii-iv-xxv-vampiro-katakan.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 641,
+        "titulo": "Malogrado",
+        "archivo": "resto-guia/xviii-iv-xxvi-malogrado.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 642,
+        "titulo": "Arachas",
+        "archivo": "resto-guia/xviii-iv-xxvii-arachas.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 643,
+        "titulo": "Vampiro: ekimmara",
+        "archivo": "resto-guia/xviii-iv-xxviii-vampiro-ekimmara.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "041",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-041.png",
+    "pages": [
+      {
+        "pagina": 644,
+        "titulo": "Vampiro: fledder",
+        "archivo": "resto-guia/xviii-iv-xxix-vampiro-fleder.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 645,
+        "titulo": "Vampiro: garkain",
+        "archivo": "resto-guia/xviii-iv-xxx-vampiro-garkain.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 646,
+        "titulo": "Vampiro: lamia",
+        "archivo": "resto-guia/xviii-iv-xxxi-vampiro-lamia.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 647,
+        "titulo": "Endriago",
+        "archivo": "resto-guia/xviii-iv-xxxii-endriago.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 648,
+        "titulo": "Arpía",
+        "archivo": "resto-guia/xviii-iv-xxxiii-arpia.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 649,
+        "titulo": "Gallotriz",
+        "archivo": "resto-guia/xviii-iv-xxxiv-gallotriz.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 650,
+        "titulo": "Gárgola",
+        "archivo": "resto-guia/xviii-iv-xxxv-gargola.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 651,
+        "titulo": "Arpía celaeno",
+        "archivo": "resto-guia/xviii-iv-xxxvi-arpia-celaeno.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 652,
+        "titulo": "Boira",
+        "archivo": "resto-guia/xviii-iv-xxxvii-boira.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 653,
+        "titulo": "Wyverno",
+        "archivo": "resto-guia/xviii-iv-xxxviii-wyverno.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 654,
+        "titulo": "Nekker",
+        "archivo": "resto-guia/xviii-iv-xxxix-nekker.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 655,
+        "titulo": "Ghul",
+        "archivo": "resto-guia/xviii-iv-xl-ghul.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 656,
+        "titulo": "Skellige",
+        "archivo": "resto-guia/apertura-xviii-v-skellige.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 657,
+        "titulo": "Crach an Craite",
+        "archivo": "resto-guia/xviii-v-i-crach-an-craite.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 658,
+        "titulo": "Rey Bran",
+        "archivo": "resto-guia/xviii-v-ii-rey-bran.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 659,
+        "titulo": "Cerys",
+        "archivo": "resto-guia/xviii-v-iii-cerys.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "042",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-042.png",
+    "pages": [
+      {
+        "pagina": 660,
+        "titulo": "Hjalmar",
+        "archivo": "resto-guia/xviii-v-iv-hjalmar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 661,
+        "titulo": "Armiño",
+        "archivo": "resto-guia/xviii-v-v-armino.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 662,
+        "titulo": "Olaf",
+        "archivo": "resto-guia/xviii-v-vi-olaf.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 663,
+        "titulo": "Lugos el Loco",
+        "archivo": "resto-guia/xviii-v-vii-lugos-loco.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 664,
+        "titulo": "Lugos el Azul",
+        "archivo": "resto-guia/xviii-v-viii-lugos-azul.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 665,
+        "titulo": "Guerrero del clan an Craite",
+        "archivo": "resto-guia/xviii-v-ix-guerrero-an-craite.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 666,
+        "titulo": "Barcoluengo de guerra",
+        "archivo": "resto-guia/xviii-v-x-barcoluengo-guerra.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 667,
+        "titulo": "Arquero del clan Brokvar",
+        "archivo": "resto-guia/xviii-v-xi-arquero-brokvar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 668,
+        "titulo": "Pirata del clan Dimun",
+        "archivo": "resto-guia/xviii-v-xii-pirata-dimun.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 669,
+        "titulo": "Holger Mano Negra",
+        "archivo": "resto-guia/xviii-v-xiii-holger-mano-negra.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 670,
+        "titulo": "Donar an Hindar",
+        "archivo": "resto-guia/xviii-v-xiv-donar-an-hindar.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 671,
+        "titulo": "Udalryk",
+        "archivo": "resto-guia/xviii-v-xv-udalryk.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 672,
+        "titulo": "Svanrige",
+        "archivo": "resto-guia/xviii-v-xvi-svanrige.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 673,
+        "titulo": "Berserker",
+        "archivo": "resto-guia/xviii-v-xvii-berserker.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 674,
+        "titulo": "Armero del clan Tordarroch",
+        "archivo": "resto-guia/xviii-v-xviii-armero-tordarroch.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 675,
+        "titulo": "Escaldo del clan Heymaey",
+        "archivo": "resto-guia/xviii-v-xix-escaldo-heymaey.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "043",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-043.png",
+    "pages": [
+      {
+        "pagina": 676,
+        "titulo": "Barcoluengo ligero",
+        "archivo": "resto-guia/xviii-v-xx-barcoluengo-ligero.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 677,
+        "titulo": "Dama del escudo del clan Drummond",
+        "archivo": "resto-guia/xviii-v-xxi-dama-escudo-drummond.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 678,
+        "titulo": "Draig Bon-Dhu",
+        "archivo": "resto-guia/xviii-v-xxii-draig-bon-dhu.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 679,
+        "titulo": "Birna Bran",
+        "archivo": "resto-guia/xviii-v-xxiii-birna-bran.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 680,
+        "titulo": "Berserker joven",
+        "archivo": "resto-guia/xviii-v-xxiv-berserker-joven.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 681,
+        "titulo": "Kambi",
+        "archivo": "resto-guia/xviii-v-xxv-kambi.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 682,
+        "titulo": "Mardroeme",
+        "archivo": "resto-guia/xviii-v-xxvi-mardroeme.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 683,
+        "titulo": "Vildkaarl transformado",
+        "archivo": "resto-guia/xviii-v-xxvii-vildkaarl-transformado.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 684,
+        "titulo": "Vildkaarl joven transformado",
+        "archivo": "resto-guia/xviii-v-xxviii-vildkaarl-joven-transformado.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 685,
+        "titulo": "Hemdall",
+        "archivo": "resto-guia/xviii-v-xxix-hemdall.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 686,
+        "titulo": "Cartas neutrales",
+        "archivo": "resto-guia/apertura-xviii-vi-neutrales.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 687,
+        "titulo": "Geralt de Rivia",
+        "archivo": "resto-guia/xviii-vi-i-geralt.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 688,
+        "titulo": "Cirilla Fiona Elen Riannon",
+        "archivo": "resto-guia/xviii-vi-ii-ciri.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 689,
+        "titulo": "Yennefer de Vengerberg",
+        "archivo": "resto-guia/xviii-vi-iii-yennefer.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 690,
+        "titulo": "Triss Merigold",
+        "archivo": "resto-guia/xviii-vi-iv-triss.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 691,
+        "titulo": "Elfo misterioso",
+        "archivo": "resto-guia/xviii-vi-v-elfo-misterioso.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "044",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-044.png",
+    "pages": [
+      {
+        "pagina": 692,
+        "titulo": "Villentretenmerth",
+        "archivo": "resto-guia/xviii-vi-vi-villentretenmerth.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 693,
+        "titulo": "Vesemir",
+        "archivo": "resto-guia/xviii-vi-vii-vesemir.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 694,
+        "titulo": "Zoltan Chivay",
+        "archivo": "resto-guia/xviii-vi-viii-zoltan.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 695,
+        "titulo": "Emiel Regis Rohellec Terzieff",
+        "archivo": "resto-guia/xviii-vi-ix-regis.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 696,
+        "titulo": "Jaskier",
+        "archivo": "resto-guia/xviii-vi-x-jaskier.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 697,
+        "titulo": "Olgierd von Everec",
+        "archivo": "resto-guia/xviii-vi-xi-olgierd.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 698,
+        "titulo": "Gaunter O’Dimm",
+        "archivo": "resto-guia/xviii-vi-xii-gaunter.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 699,
+        "titulo": "Gaunter O’Dimm: Oscuridad",
+        "archivo": "resto-guia/xviii-vi-xiii-oscuridad.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 700,
+        "titulo": "Vaca",
+        "archivo": "resto-guia/xviii-vi-xiv-vaca.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 701,
+        "titulo": "Fuerza de defensa bovina",
+        "archivo": "resto-guia/xviii-vi-xv-defensa-bovina.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 702,
+        "titulo": "Señuelo",
+        "archivo": "resto-guia/xviii-vi-xvi-senuelo.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 703,
+        "titulo": "Cuerno de comandante",
+        "archivo": "resto-guia/xviii-vi-xvii-cuerno.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 704,
+        "titulo": "Tierra arrasada",
+        "archivo": "resto-guia/xviii-vi-xviii-tierra-arrasada.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 705,
+        "titulo": "Escarcha heladora",
+        "archivo": "resto-guia/xviii-vi-xix-escarcha.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 706,
+        "titulo": "Niebla impenetrable",
+        "archivo": "resto-guia/xviii-vi-xx-niebla.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 707,
+        "titulo": "Lluvia torrencial",
+        "archivo": "resto-guia/xviii-vi-xxi-lluvia.png",
+        "categoria": "Gwynt"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "045",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-045.png",
+    "pages": [
+      {
+        "pagina": 708,
+        "titulo": "Tiempo despejado",
+        "archivo": "resto-guia/xviii-vi-xxii-tiempo-despejado.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 709,
+        "titulo": "Tormenta de Skellige",
+        "archivo": "resto-guia/xviii-vi-xxiii-tormenta-skellige.png",
+        "categoria": "Gwynt"
+      },
+      {
+        "pagina": 710,
+        "titulo": "Tesoros",
+        "archivo": "resto-guia/apertura-xix-tesoros.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 711,
+        "titulo": "Huerto Blanco",
+        "archivo": "resto-guia/apertura-xix-i-huerto-blanco.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 712,
+        "titulo": "Oro de los desertores",
+        "archivo": "resto-guia/xix-i-i-oro-desertores.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 713,
+        "titulo": "Dinero sucio",
+        "archivo": "resto-guia/xix-i-ii-dinero-sucio.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 714,
+        "titulo": "Objetos valiosos temerios",
+        "archivo": "resto-guia/xix-i-iii-objetos-temerios.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 715,
+        "titulo": "Velen",
+        "archivo": "resto-guia/apertura-xix-ii-velen.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 716,
+        "titulo": "Un desafortunado giro de los acontecimientos",
+        "archivo": "resto-guia/xix-ii-i-giro-desafortunado.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 717,
+        "titulo": "Las cosas que los hombres hacen por dinero...",
+        "archivo": "resto-guia/xix-ii-ii-cosas-por-dinero.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 718,
+        "titulo": "Dote",
+        "archivo": "resto-guia/xix-ii-iii-dote.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 719,
+        "titulo": "Oro manchado de sangre",
+        "archivo": "resto-guia/xix-ii-iv-oro-sangre.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 720,
+        "titulo": "Mala suerte",
+        "archivo": "resto-guia/xix-ii-v-mala-suerte.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 721,
+        "titulo": "Objetos perdidos",
+        "archivo": "resto-guia/xix-ii-vi-objetos-perdidos.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 722,
+        "titulo": "De la sartén al fuego",
+        "archivo": "resto-guia/xix-ii-vii-sarten-fuego.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 723,
+        "titulo": "Oculto del mundo",
+        "archivo": "resto-guia/xix-ii-viii-oculto-mundo.png",
+        "categoria": "Tesoros"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "046",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-046.png",
+    "pages": [
+      {
+        "pagina": 724,
+        "titulo": "Tesoro hundido",
+        "archivo": "resto-guia/xix-ii-ix-tesoro-hundido.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 725,
+        "titulo": "Un error demasiado caro",
+        "archivo": "resto-guia/xix-ii-x-error-caro.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 726,
+        "titulo": "Una súplica ignorada",
+        "archivo": "resto-guia/xix-ii-xi-suplica-ignorada.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 727,
+        "titulo": "El tesoro de la reina Zuleyka",
+        "archivo": "resto-guia/xix-ii-xii-reina-zuleyka.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 728,
+        "titulo": "Con los dioses no se juega",
+        "archivo": "resto-guia/xix-ii-xiii-dioses.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 729,
+        "titulo": "Los muertos no pueden defenderse",
+        "archivo": "resto-guia/xix-ii-xiv-muertos.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 730,
+        "titulo": "Cofre hundido",
+        "archivo": "resto-guia/xix-ii-xv-cofre-hundido.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 731,
+        "titulo": "Novigrado y Oxenfurt",
+        "archivo": "resto-guia/apertura-xix-iii-novigrado.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 732,
+        "titulo": "Costa de naufragios",
+        "archivo": "resto-guia/xix-iii-i-costa-naufragios.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 733,
+        "titulo": "Botín del campo de batalla",
+        "archivo": "resto-guia/xix-iii-ii-botin-batalla.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 734,
+        "titulo": "Skellige",
+        "archivo": "resto-guia/apertura-xix-iv-skellige.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 735,
+        "titulo": "Herencia",
+        "archivo": "resto-guia/xix-iv-i-herencia.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 736,
+        "titulo": "¡Alabada sea Freya!",
+        "archivo": "resto-guia/xix-iv-ii-freya.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 737,
+        "titulo": "La X señala el lugar",
+        "archivo": "resto-guia/xix-iv-iii-x-lugar.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 738,
+        "titulo": "Fortuna familiar",
+        "archivo": "resto-guia/xix-iv-iv-fortuna-familiar.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 739,
+        "titulo": "Perlas costeras",
+        "archivo": "resto-guia/xix-iv-v-perlas.png",
+        "categoria": "Tesoros"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "047",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-047.png",
+    "pages": [
+      {
+        "pagina": 740,
+        "titulo": "Tesoro nilfgaardiano",
+        "archivo": "resto-guia/xix-iv-vi-tesoro-nilfgaardiano.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 741,
+        "titulo": "Cargamento de gran valor",
+        "archivo": "resto-guia/xix-iv-vii-cargamento-valor.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 742,
+        "titulo": "Ruinas, tesoro escondido, ya sabes…",
+        "archivo": "resto-guia/xix-iv-viii-ruinas.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 743,
+        "titulo": "Atajo",
+        "archivo": "resto-guia/xix-iv-ix-atajo.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 744,
+        "titulo": "El desafío de las águilas",
+        "archivo": "resto-guia/xix-iv-x-aguilas.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 745,
+        "titulo": "El tesoro de un desgraciado",
+        "archivo": "resto-guia/xix-iv-xi-desgraciado.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 746,
+        "titulo": "Oculto en las profundidades",
+        "archivo": "resto-guia/xix-iv-xii-profundidades.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 747,
+        "titulo": "El tesoro de Flancoférreo",
+        "archivo": "resto-guia/xix-iv-xiii-flancoferreo.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 748,
+        "titulo": "Novigrado y Oxenfurt",
+        "archivo": "resto-guia/apertura-xix-v-hos.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 749,
+        "titulo": "La capilla maldita",
+        "archivo": "resto-guia/xix-v-i-capilla.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 750,
+        "titulo": "Un oscuro legado",
+        "archivo": "resto-guia/xix-v-ii-legado.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 751,
+        "titulo": "Cadena perpetua en Drakenborg",
+        "archivo": "resto-guia/xix-v-iii-drakenborg.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 752,
+        "titulo": "De las lejanas costas de Ofir",
+        "archivo": "resto-guia/xix-v-iv-ofir.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 753,
+        "titulo": "La Fuerza Aérea Real",
+        "archivo": "resto-guia/xix-v-v-fuerza-aerea.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 754,
+        "titulo": "La vida secreta del conde Romilly",
+        "archivo": "resto-guia/xix-v-vi-romilly.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 755,
+        "titulo": "Una herencia inesperada",
+        "archivo": "resto-guia/xix-v-vii-herencia.png",
+        "categoria": "Tesoros"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "048",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-048.png",
+    "pages": [
+      {
+        "pagina": 756,
+        "titulo": "Espada, hambre y perfidia",
+        "archivo": "resto-guia/xix-v-viii-espada-hambre.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 757,
+        "titulo": "El topo",
+        "archivo": "resto-guia/xix-v-ix-topo.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 758,
+        "titulo": "Toussaint",
+        "archivo": "resto-guia/apertura-xix-vi-toussaint.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 759,
+        "titulo": "Las últimas fechorías de la banda de Selina",
+        "archivo": "resto-guia/xix-vi-i-selina.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 760,
+        "titulo": "What Was This About Again?",
+        "archivo": "resto-guia/xix-vi-ii-asunto.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 761,
+        "titulo": "La maldición de Carnarvon",
+        "archivo": "resto-guia/xix-vi-iii-carnarvon.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 762,
+        "titulo": "La vuelta al mundo en… ocho días",
+        "archivo": "resto-guia/xix-vi-iv-ocho-dias.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 763,
+        "titulo": "La viuda negra",
+        "archivo": "resto-guia/xix-vi-v-viuda.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 764,
+        "titulo": "El experimento de la prisión de Toussaint",
+        "archivo": "resto-guia/xix-vi-vi-experimento.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 765,
+        "titulo": "Las cuitas del joven François",
+        "archivo": "resto-guia/xix-vi-vii-francois.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 766,
+        "titulo": "Aparte de eso, ¿te ha gustado la obra?",
+        "archivo": "resto-guia/xix-vi-viii-obra.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 767,
+        "titulo": "Un jardinero infiel",
+        "archivo": "resto-guia/xix-vi-ix-jardinero.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 768,
+        "titulo": "Escapismo aplicado",
+        "archivo": "resto-guia/xix-vi-x-escapismo.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 769,
+        "titulo": "Filibert siempre paga sus deudas",
+        "archivo": "resto-guia/xix-vi-xi-filibert.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 770,
+        "titulo": "Esperando a Goe y Doh",
+        "archivo": "resto-guia/xix-vi-xii-goe-doh.png",
+        "categoria": "Tesoros"
+      },
+      {
+        "pagina": 771,
+        "titulo": "A vueltas con las cucharas",
+        "archivo": "resto-guia/xix-vi-xiii-cucharas.png",
+        "categoria": "Tesoros"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "049",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-049.png",
+    "pages": [
+      {
+        "pagina": 772,
+        "titulo": "Equipo de brujo",
+        "archivo": "resto-guia/apertura-xx-equipo-brujo.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 773,
+        "titulo": "Escuela de la Víbora",
+        "archivo": "resto-guia/apertura-xx-i-vibora.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 774,
+        "titulo": "Las espadas de Huerto Blanco",
+        "archivo": "resto-guia/xx-i-i-vibora-inicial.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 775,
+        "titulo": "Armadura y acero venenoso",
+        "archivo": "resto-guia/xx-i-ii-vibora-hos.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 776,
+        "titulo": "Plata venenosa",
+        "archivo": "resto-guia/xx-i-iii-vibora-plata.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 777,
+        "titulo": "Escuela del Grifo",
+        "archivo": "resto-guia/apertura-xx-ii-grifo.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 778,
+        "titulo": "Equipo básico",
+        "archivo": "resto-guia/xx-ii-i-basico.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 779,
+        "titulo": "Equipo mejorado: primera ruta",
+        "archivo": "resto-guia/xx-ii-ii-mejorado-uno.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 780,
+        "titulo": "Equipo mejorado: segunda ruta",
+        "archivo": "resto-guia/xx-ii-iii-mejorado-dos.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 781,
+        "titulo": "Equipo superior",
+        "archivo": "resto-guia/xx-ii-iv-superior.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 782,
+        "titulo": "Equipo magistral",
+        "archivo": "resto-guia/xx-ii-v-magistral.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 783,
+        "titulo": "Gran maestro: Ussar y Monte Grulla",
+        "archivo": "resto-guia/xx-ii-vi-gran-maestro-uno.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 784,
+        "titulo": "Gran maestro: la prisión de Jerome",
+        "archivo": "resto-guia/xx-ii-vii-gran-maestro-dos.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 785,
+        "titulo": "Escuela del Gato",
+        "archivo": "resto-guia/apertura-xx-iii-gato-revision.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 786,
+        "titulo": "La armadura de Kiyan",
+        "archivo": "resto-guia/xx-iii-i-basico-armadura.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 787,
+        "titulo": "Acero, plata y ballesta",
+        "archivo": "resto-guia/xx-iii-ii-basico-armas.png",
+        "categoria": "Equipo de brujo"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "050",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-050.png",
+    "pages": [
+      {
+        "pagina": 788,
+        "titulo": "Equipo mejorado: primera ruta",
+        "archivo": "resto-guia/xx-iii-iii-mejorado-uno.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 789,
+        "titulo": "Equipo mejorado: segunda ruta",
+        "archivo": "resto-guia/xx-iii-iv-mejorado-dos.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 790,
+        "titulo": "Equipo superior",
+        "archivo": "resto-guia/xx-iii-v-superior.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 791,
+        "titulo": "Equipo magistral",
+        "archivo": "resto-guia/xx-iii-vi-magistral-revision.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 792,
+        "titulo": "Equipo de gran maestro",
+        "archivo": "resto-guia/xx-iii-vii-gran-maestro.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 793,
+        "titulo": "Escuela del Oso",
+        "archivo": "resto-guia/apertura-xx-iv-oso.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 794,
+        "titulo": "El castillo de Tuirseach",
+        "archivo": "resto-guia/xx-iv-i-armadura.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 795,
+        "titulo": "Las armas de Gerd",
+        "archivo": "resto-guia/xx-iv-ii-armas.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 796,
+        "titulo": "Equipo mejorado: primera ruta",
+        "archivo": "resto-guia/xx-iv-iii-mejorado-uno.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 797,
+        "titulo": "Equipo mejorado: segunda ruta",
+        "archivo": "resto-guia/xx-iv-iv-mejorado-dos.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 798,
+        "titulo": "Equipo superior",
+        "archivo": "resto-guia/xx-iv-v-superior.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 799,
+        "titulo": "Equipo magistral",
+        "archivo": "resto-guia/xx-iv-vi-magistral.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 800,
+        "titulo": "Equipo de gran maestro",
+        "archivo": "resto-guia/xx-iv-vii-gran-maestro.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 801,
+        "titulo": "Escuela del Lobo",
+        "archivo": "resto-guia/apertura-xx-v-lobo.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 802,
+        "titulo": "Equipo básico",
+        "archivo": "resto-guia/xx-v-i-basico.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 803,
+        "titulo": "Equipo mejorado: Velen",
+        "archivo": "resto-guia/xx-v-ii-mejorado-velen.png",
+        "categoria": "Equipo de brujo"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "051",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-051.png",
+    "pages": [
+      {
+        "pagina": 804,
+        "titulo": "Equipo mejorado: Kaer Morhen",
+        "archivo": "resto-guia/xx-v-iii-mejorado-kaer.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 805,
+        "titulo": "Equipo superior: Skellige",
+        "archivo": "resto-guia/xx-v-iv-superior-skellige.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 806,
+        "titulo": "Equipo superior: Kaer Morhen",
+        "archivo": "resto-guia/xx-v-v-superior-kaer.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 807,
+        "titulo": "Equipo magistral: Velen",
+        "archivo": "resto-guia/xx-v-vi-magistral-velen.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 808,
+        "titulo": "Equipo magistral: Skellige",
+        "archivo": "resto-guia/xx-v-vii-magistral-skellige.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 809,
+        "titulo": "Equipo de gran maestro",
+        "archivo": "resto-guia/xx-v-viii-gran-maestro.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 810,
+        "titulo": "Escuela de la Mantícora",
+        "archivo": "resto-guia/apertura-xx-vi-manticora.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 811,
+        "titulo": "Acero y armadura",
+        "archivo": "resto-guia/xx-vi-i-acero-armadura.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 812,
+        "titulo": "Botas y pantalones",
+        "archivo": "resto-guia/xx-vi-ii-botas-pantalones.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 813,
+        "titulo": "Plata y guanteletes",
+        "archivo": "resto-guia/xx-vi-iii-plata-guanteletes.png",
+        "categoria": "Equipo de brujo"
+      },
+      {
+        "pagina": 814,
+        "titulo": "Atlas",
+        "archivo": "resto-guia/apertura-xxi-atlas.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 815,
+        "titulo": "Orientación y señales",
+        "archivo": "resto-guia/xxi-i-orientacion.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 816,
+        "titulo": "Huerto Blanco",
+        "archivo": "resto-guia/xxi-ii-huerto-blanco.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 817,
+        "titulo": "Wyzima",
+        "archivo": "resto-guia/xxi-iii-wyzima.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 818,
+        "titulo": "Velen",
+        "archivo": "resto-guia/xxi-iv-velen.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 819,
+        "titulo": "Novigrado y Oxenfurt",
+        "archivo": "resto-guia/xxi-v-novigrado.png",
+        "categoria": "Atlas"
+      }
+    ],
+    "status": "generado"
+  },
+  {
+    "id": "052",
+    "reference": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\referencias\\lote-052.png",
+    "pages": [
+      {
+        "pagina": 820,
+        "titulo": "Skellige",
+        "archivo": "resto-guia/xxi-vi-skellige.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 821,
+        "titulo": "Kaer Morhen",
+        "archivo": "resto-guia/xxi-vii-kaer-morhen.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 822,
+        "titulo": "Los caminos de Ofir y los Everec",
+        "archivo": "resto-guia/xxi-viii-hos.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 823,
+        "titulo": "Toussaint",
+        "archivo": "resto-guia/xxi-ix-toussaint.png",
+        "categoria": "Atlas"
+      },
+      {
+        "pagina": 824,
+        "titulo": "Otros mundos",
+        "archivo": "resto-guia/xxi-x-otros-mundos.png",
+        "categoria": "Atlas"
+      }
+    ],
+    "status": "generado"
+  }
+]

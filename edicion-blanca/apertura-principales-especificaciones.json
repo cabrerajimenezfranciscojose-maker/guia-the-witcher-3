@@ -1,0 +1,14 @@
+{
+  "pagina": 5,
+  "archivo": "C:\\Users\\Fco. Jose\\Desktop\\GUIA\\edicion-blanca\\color\\apertura-misiones-principales-completa.png",
+  "formato": "Ilustracion A4 a sangre; titulo Pristina y adorno superpuestos; folio inferior derecho",
+  "herramienta": "image_gen integrada",
+  "prompt_resumen": "Ampliar la ilustracion original hasta los cuatro bordes, conservando el mapa, vela, pergamino, carta sellada, medallon del lobo y brujula. Sin margenes blancos; espacio superior despejado para el titulo.",
+  "validacion_usuario": "Pendiente de revision visual",
+  "titulo_alineacion": "Centrado",
+  "color_titulo_folio": "#FF0000",
+  "titulo_fontsize": 44,
+  "color_subrayado": "#FF0000",
+  "folio_fontsize": 18,
+  "fondo_folio": "Beige discreto para contraste sobre ilustracion"
+}
