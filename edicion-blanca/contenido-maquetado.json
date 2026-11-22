@@ -1897,7 +1897,7 @@
   },
   {
     "origen": 473,
-    "texto": "Oso. Animal territorial que golpea con las zarpas y embiste.\nAceite: para bestias. Señales indicadas: Quen."
+    "texto": "Oso. Animal territorial que golpea con las zarpas y embiste.\nAceite: para bestias. Señal defensiva: Quen."
   },
   {
     "origen": 474,
@@ -1921,7 +1921,7 @@
   },
   {
     "origen": 479,
-    "texto": "Gárgola. Criatura de piedra que lanza proyectiles y se deja caer sobre su objetivo.\nAceite: para constructos. Señales indicadas: Quen."
+    "texto": "Gárgola. Criatura de piedra que lanza proyectiles y se deja caer sobre su objetivo.\nAceite: para constructos. Señal defensiva: Quen."
   },
   {
     "origen": 480,
@@ -1949,7 +1949,7 @@
   },
   {
     "origen": 486,
-    "texto": "Matriarca eslizón. Ejemplar grande que defiende el nido sobre la cantera de Ardaiso.\nAceite: para dracónidos. Señales indicadas: Aard, Quen.\n\nEslizón. Dracónido de Toussaint capaz de escupir fuego.\nAceite: para dracónidos. Señales indicadas: Aard, Quen."
+    "texto": "Matriarca eslizón. Ejemplar grande que defiende el nido sobre la cantera de Ardaiso.\nAceite: para dracónidos. Señales: Aard. Señal defensiva: Quen.\n\nEslizón. Dracónido de Toussaint capaz de escupir fuego.\nAceite: para dracónidos. Señales: Aard. Señal defensiva: Quen."
   },
   {
     "origen": 487,
@@ -1957,7 +1957,7 @@
   },
   {
     "origen": 488,
-    "texto": "Diablo del pozo. Dama del mediodía que ronda el pozo donde murió Claer.\nAceite: para espectros. Señales: Yrden.\n\nJenny de los bosques. Aparición nocturna ligada a una muerte cerca de Sotomedio.\nAceite: para espectros. Señales: Yrden.\n\nAparición nocturna. Espectro activo de noche que crea copias para recuperar fuerza.\nAceite: para espectros. Señales: Yrden.\n\nDama del mediodía. Espectro ligado a una muerte violenta que aparece a plena luz.\nAceite: para espectros. Señales: Yrden.\n\nPenitente. Espectro que cubre de niebla el faro de Eldberg.\nAceite: para espectros. Señales indicadas: Quen, Yrden.\n\nDama blanca. Dama del mediodía que aparece en los campos de Novigrado.\nAceite: para espectros. Señales: Yrden.\n\nAparición. Espíritu incorpóreo que se materializa para atacar.\nAceite: para espectros. Señales indicadas: Quen, Yrden."
+    "texto": "Diablo del pozo. Dama del mediodía que ronda el pozo donde murió Claer.\nAceite: para espectros. Señales: Yrden.\n\nJenny de los bosques. Aparición nocturna ligada a una muerte cerca de Sotomedio.\nAceite: para espectros. Señales: Yrden.\n\nAparición nocturna. Espectro activo de noche que crea copias para recuperar fuerza.\nAceite: para espectros. Señales: Yrden.\n\nDama del mediodía. Espectro ligado a una muerte violenta que aparece a plena luz.\nAceite: para espectros. Señales: Yrden.\n\nPenitente. Espectro que cubre de niebla el faro de Eldberg.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen.\n\nDama blanca. Dama del mediodía que aparece en los campos de Novigrado.\nAceite: para espectros. Señales: Yrden.\n\nAparición. Espíritu incorpóreo que se materializa para atacar.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen."
   },
   {
     "origen": 489,
@@ -1977,11 +1977,11 @@
   },
   {
     "origen": 493,
-    "texto": "Erynia. Híbrido alado que se lanza sobre su presa desde el aire.\nAceite: para híbridos. Señales: Aard.\n\nArpía. Híbrido que suele acosar a sus presas en bandada.\nAceite: para híbridos. Señales: Aard.\n\nMelusina. Ekhidna que se oculta en las cuevas de Spikeroog.\nAceite: para híbridos. Señales: Aard, Igni.\n\nSirena. Híbrido marino que ataca tanto a navegantes como a nadadores.\nAceite: para híbridos. Señales: Aard, Igni.\n\nEkhidna. Híbrido marino emparentado con la sirena, capaz de atacar en picado.\nAceite: para híbridos. Señales: Aard e Igni."
+    "texto": "Erynia. Pariente de la arpía que ataca en picado. Cuando forma parte de una bandada, puede lanzarse sobre Geralt mientras los demás híbridos lo distraen.\nAceite: para híbridos. Señales: Aard.\n\nArpía. Híbrido que suele acosar a sus presas en bandada.\nAceite: para híbridos. Señales: Aard.\n\nMelusina. Ekhidna de las cuevas de Spikeroog que se lleva al prometido de Britt. La búsqueda de Nils conduce hasta su guarida.\nAceite: para híbridos. Señales: Aard, Igni.\n\nSirena. Híbrido marino que ataca tanto a navegantes como a nadadores.\nAceite: para híbridos. Señales: Aard, Igni.\n\nEkhidna. Híbrido marino emparentado con la sirena, capaz de atacar en picado.\nAceite: para híbridos. Señales: Aard e Igni."
   },
   {
     "origen": 494,
-    "texto": "Salma. Súcubo de Novigrado investigada por la muerte de varios guardias.\nAceite: para híbridos. Señales indicadas: Quen.\n\nSúcubo. Híbrido capaz de hablar y de atacar con fuego si se le enfrenta.\nAceite: para híbridos. Señales indicadas: Quen."
+    "texto": "Salma. Súcubo de Novigrado investigada por la muerte de varios guardias.\nAceite: para híbridos. Señal defensiva: Quen.\n\nSúcubo. Híbrido capaz de hablar y de atacar con fuego si se le enfrenta.\nAceite: para híbridos. Señal defensiva: Quen."
   },
   {
     "origen": 495,
@@ -1989,7 +1989,7 @@
   },
   {
     "origen": 496,
-    "texto": "Arachas. Insectoide voluminoso que ataca con sus patas delanteras.\nAceite: para insectoides. Señales: ninguna consignada.\n\nAracnomorfo. Depredador veloz que se retira y vuelve a atacar desde otro ángulo.\nAceite: para insectoides. Señales: Aard, Axii.\n\nArachas acorazado. Variante protegida por un caparazón grueso.\nAceite: para insectoides. Señales: ninguna consignada.\n\nHarrisi. Gran arachas que habita en la mina donde desapareció Mikel.\nAceite: para insectoides. Señales: ninguna consignada.\n\nArachas venenoso. Variante que expulsa veneno y deja nubes tóxicas.\nAceite: para insectoides. Señales: ninguna consignada."
+    "texto": "Arachas. Insectoide voluminoso que ataca con sus patas delanteras.\nAceite: para insectoides. Señales: ninguna consignada.\n\nAracnomorfo. Depredador veloz que se retira y vuelve a atacar desde otro ángulo.\nAceite: para insectoides. Señales: Aard, Axii.\n\nArachas acorazado. Variante protegida por un caparazón grueso.\nAceite: para insectoides. Señales: ninguna consignada.\n\nHarrisi. Arachas que ocupa la mina donde desapareció Mikel. Sus huevos están repartidos por la gruta y las crías pueden sumarse al combate.\nAceite: para insectoides. Señales: ninguna consignada.\n\nArachas venenoso. Variante que expulsa veneno y deja nubes tóxicas.\nAceite: para insectoides. Señales: ninguna consignada."
   },
   {
     "origen": 497,
@@ -1997,7 +1997,7 @@
   },
   {
     "origen": 498,
-    "texto": "Ciempiés gigante. Excava túneles y emerge cerca de su presa.\nAceite: para insectoides. Señales: Yrden.\n\nViuda pálida. Variante de ciempiés gigante que embosca desde el subsuelo.\nAceite: para insectoides. Señales: Yrden."
+    "texto": "Ciempiés gigante. Excava túneles y emerge cerca de su presa.\nAceite: para insectoides. Señales: Yrden.\n\nViuda pálida. Variante del ciempiés gigante de Toussaint. Se oculta bajo tierra y el círculo de Yrden ayuda a detenerla cuando emerge.\nAceite: para insectoides. Señales: Yrden."
   },
   {
     "origen": 499,
@@ -2005,7 +2005,7 @@
   },
   {
     "origen": 500,
-    "texto": "Berserker. Guerrero capaz de adoptar la forma de un oso durante el combate.\nAceite: para malditos. Señales indicadas: Igni, Quen.\n\nUlfhedinn. Licántropo de Skellige emparentado con el hombre lobo.\nAceite: para malditos. Señales: Igni.\n\nHombre lobo. Humano maldito que ataca con garras y puede regenerar sus heridas.\nAceite: para malditos. Señales: Igni."
+    "texto": "Berserker. Guerrero capaz de adoptar la forma de un oso durante el combate.\nAceite: para malditos. Señales: Igni. Señal defensiva: Quen.\n\nUlfhedinn. Licántropo de Skellige emparentado con el hombre lobo.\nAceite: para malditos. Señales: Igni.\n\nHombre lobo. Humano maldito que ataca con garras y puede regenerar sus heridas.\nAceite: para malditos. Señales: Igni."
   },
   {
     "origen": 501,
@@ -2025,11 +2025,11 @@
   },
   {
     "origen": 505,
-    "texto": "Abaya. Bruja del agua que acecha cerca de Kaer Trolde.\nAceite: para necrófagos. Señales indicadas: Igni, Quen.\n\nBoira. Necrófago que se oculta en la niebla y crea señuelos.\nAceite: para necrófagos. Señales indicadas: Quen.\n\nBruja sepulcral. Necrófago de cementerio que golpea con la lengua.\nAceite: para necrófagos. Señales indicadas: Quen, Yrden.\n\nIgnis Fatuus. Boira que se esconde tras una entrada ilusoria en la ciénaga de Velen.\nAceite: para necrófagos. Señales indicadas: Quen.\n\nViuda alegre. Bruja sepulcral que profana las tumbas cerca de Valdetilo.\nAceite: para necrófagos. Señales indicadas: Quen, Yrden.\n\nDemonio podrido. Necrófago que explota cuando está a punto de morir.\nAceite: para necrófagos. Señales: ninguna consignada.\n\nBruja del agua. Necrófago que arroja barro para cegar a su presa.\nAceite: para necrófagos. Señales indicadas: Igni, Quen."
+    "texto": "Abaya. Bruja del agua que acecha cerca de Kaer Trolde.\nAceite: para necrófagos. Señales: Igni. Señal defensiva: Quen.\n\nBoira. Necrófago que se oculta en la niebla y crea señuelos.\nAceite: para necrófagos. Señal defensiva: Quen.\n\nBruja sepulcral. Necrófago de cementerio que golpea con la lengua.\nAceite: para necrófagos. Señales: Yrden. Señal defensiva: Quen.\n\nIgnis Fatuus. Boira que se esconde tras una entrada ilusoria en la ciénaga de Velen.\nAceite: para necrófagos. Señal defensiva: Quen.\n\nViuda alegre. Bruja sepulcral que profana las tumbas cerca de Valdetilo.\nAceite: para necrófagos. Señales: Yrden. Señal defensiva: Quen.\n\nDemonio podrido. Necrófago que explota cuando está a punto de morir.\nAceite: para necrófagos. Señales: ninguna consignada.\n\nBruja del agua. Necrófago que arroja barro para cegar a su presa.\nAceite: para necrófagos. Señales: Igni. Señal defensiva: Quen."
   },
   {
     "origen": 506,
-    "texto": "Espinoso. Variante que arroja púas al estallar al final del combate.\nAceite: para necrófagos. Señales: ninguna consignada.\n\nMoteado. Variante de necrófago entre cuyos ejemplares está la criatura maldita de la casa del coleccionista.\nAceite: para necrófagos. Señales: Igni, Yrden.\n\nNecrófago de cucharas. Criatura encorvada que utiliza su guarida para tender emboscadas.\nAceite: para necrófagos. Señales: Axii."
+    "texto": "Espinoso. Variante que arroja púas al estallar al final del combate.\nAceite: para necrófagos. Señales: ninguna consignada.\n\nMoteado. Variante de los necrófagos de cucharas. Marlene de Trastámara tiene esta forma cuando Geralt la encuentra en la casa del coleccionista. En su caso, el hambre forma parte de la maldición.\nAceite: para necrófagos. Señales: Igni, Yrden.\n\nNecrófago de cucharas. Criatura encorvada que utiliza su guarida para tender emboscadas.\nAceite: para necrófagos. Señales: Axii."
   },
   {
     "origen": 507,
@@ -2037,7 +2037,7 @@
   },
   {
     "origen": 508,
-    "texto": "Gigante de las nubes. Gigante del País de las Mil Fábulas que combate sobre una nube.\nAceite: para ogroides. Señales: Igni.\n\nCíclope. Ogro de un solo ojo que derriba con golpes y embestidas.\nAceite: para ogroides. Señales indicadas: Axii, Quen.\n\nGolyat. Gigante que ataca junto al molino a la entrada de Toussaint.\nAceite: para ogroides. Señales indicadas: Quen.\n\nGigante de hielo. Gigante que asola Undvik y acumula restos en su guarida.\nAceite: para ogroides. Señales indicadas: Quen.\n\nViejo Punta de Lanza. Cíclope que duerme en una caverna de Kaer Morhen.\nAceite: para ogroides. Señal defensiva: Quen."
+    "texto": "Gigante de las nubes. Gigante del País de las Mil Fábulas que combate sobre una nube.\nAceite: para ogroides. Señales: Igni.\n\nCíclope. Ogro de un solo ojo que derriba con golpes y embestidas.\nAceite: para ogroides. Señales: Axii. Señal defensiva: Quen.\n\nGolyat. Gigante que ataca junto al molino a la entrada de Toussaint.\nAceite: para ogroides. Señal defensiva: Quen.\n\nGigante de hielo. Gigante que asola Undvik y acumula restos en su guarida.\nAceite: para ogroides. Señal defensiva: Quen.\n\nViejo Punta de Lanza. Cíclope que duerme en una caverna de Kaer Morhen.\nAceite: para ogroides. Señal defensiva: Quen."
   },
   {
     "origen": 509,
@@ -2045,7 +2045,7 @@
   },
   {
     "origen": 510,
-    "texto": "Trol de hielo. Trol de las montañas que emplea piedras y golpes pesados.\nAceite: para ogroides. Señales indicadas: Quen.\n\nTrol de roca. Criatura de espalda acorazada que a veces acepta negociar.\nAceite: para ogroides. Señales indicadas: Quen.\n\nWham-a-Wham. Trol de roca que defiende las minas de Blandare.\nAceite: para ogroides. Señales indicadas: Quen."
+    "texto": "Trol de hielo. Trol de las montañas que emplea piedras y golpes pesados.\nAceite: para ogroides. Señal defensiva: Quen.\n\nTrol de roca. Criatura de espalda acorazada que a veces acepta negociar.\nAceite: para ogroides. Señal defensiva: Quen.\n\nWham-a-Wham. Trol de roca que defiende las minas de Blandare.\nAceite: para ogroides. Señal defensiva: Quen."
   },
   {
     "origen": 511,
@@ -2057,11 +2057,11 @@
   },
   {
     "origen": 513,
-    "texto": "Moira. Una de las tres hermanas que dominan el cenagal de Velen.\nAceite: para relictos. Señales indicadas: Quen.\n\nDoppler. Criatura que adopta el aspecto y la voz de otras personas.\nAceite: para relictos. Señales: ninguna consignada.\n\nCriaño. Espíritu de aspecto infantil que suele vivir cerca de los humanos.\nAceite: sin aceite consignado. Señales: ninguna consignada.\n\nDiablillo. Nombre que un mercader de Novigrado da al doppler que le roba.\nAceite: para relictos. Señales: ninguna consignada.\n\nSilvano. Criatura cornuda capaz de hablar y hacerse pasar por una deidad.\nAceite: para relictos. Señales: Igni."
+    "texto": "Moira. Una de las tres hermanas que dominan el cenagal de Velen.\nAceite: para relictos. Señal defensiva: Quen.\n\nDoppler. Criatura que adopta el aspecto y la voz de otras personas.\nAceite: para relictos. Señales: ninguna consignada.\n\nCriaño. Espíritu de aspecto infantil que suele vivir cerca de los humanos.\nAceite: sin aceite consignado. Señales: ninguna consignada.\n\nDiablillo. Nombre que un mercader de Novigrado da al doppler que le roba.\nAceite: para relictos. Señales: ninguna consignada.\n\nSilvano. Criatura cornuda capaz de hablar y hacerse pasar por una deidad.\nAceite: para relictos. Señales: Igni."
   },
   {
     "origen": 514,
-    "texto": "Grottore. Relicto de Toussaint que defiende su territorio en una cueva.\nAceite: para relictos. Señales: Igni.\n\nShaelmaar del emperador. Criatura que se enfrenta a Guillaume en la arena de Toussaint.\nAceite: para relictos. Señales: Aard.\n\nShaelmaar. Relicto ciego que localiza a sus presas por el ruido y se protege con su caparazón.\nAceite: para relictos. Señales: Aard.\n\nCavernoso. Relicto del bosque emparentado con el leshen.\nAceite: para relictos. Señales: Igni.\n\nGuardián. Servidor de los von Everec que combate con una pala y recupera fuerza al golpear.\nAceite: para relictos. Señales indicadas: Quen.\n\nMonstruo de Tufo. Shaelmaar que excava las grutas debajo de un viñedo de Toussaint.\nAceite: para relictos. Señales: Aard.\n\nBruja Malvada. Habitante del País de las Mil Fábulas que ataca volando sobre su escoba.\nAceite: para relictos. Señales: ninguna consignada."
+    "texto": "Grottore. Relicto de Toussaint que defiende su territorio en una cueva.\nAceite: para relictos. Señales: Igni.\n\nShaelmaar del emperador. Relicto ciego que combate contra Guillaume en el torneo de Beauclair. Su caparazón protege la espalda y deja el vientre expuesto cuando vuelca.\nAceite: para relictos. Señales: Aard.\n\nShaelmaar. Relicto ciego que localiza a sus presas por el ruido y se protege con su caparazón.\nAceite: para relictos. Señales: Aard.\n\nCavernoso. Relicto del bosque emparentado con el leshen.\nAceite: para relictos. Señales: Igni.\n\nGuardián. Servidor de los von Everec que combate con una pala y recupera fuerza al golpear.\nAceite: para relictos. Señal defensiva: Quen.\n\nMonstruo de Tufo. Shaelmaar que excava bajo el viñedo Tufo. Geralt encuentra el cuerpo de Jean-Luc en las galerías y prepara un cebo para atraer a la criatura.\nAceite: para relictos. Señales: Aard.\n\nBruja Malvada. Habitante del País de las Mil Fábulas que ataca volando sobre su escoba.\nAceite: para relictos. Señales: ninguna consignada."
   },
   {
     "origen": 515,
@@ -2069,15 +2069,15 @@
   },
   {
     "origen": 516,
-    "texto": "Ekimmara. Vampiro que se abalanza sobre su presa y puede regenerarse.\nAceite: para vampiros. Señales: Igni.\n\nGael. Katakan que acecha a las personas ebrias en Oxenfurt.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nKatakan. Vampiro que puede desvanecerse para cambiar de posición.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nSarasti. Ekimmara que se oculta en las ruinas debajo de Senderos.\nAceite: para vampiros. Señales: Igni."
+    "texto": "Ekimmara. Vampiro que se abalanza sobre su presa y puede regenerarse.\nAceite: para vampiros. Señales: Igni.\n\nGael. Katakan de Oxenfurt que se alimenta de bebedores. Geralt se emborracha para atraerlo y lo sigue hasta su cubil.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nKatakan. Vampiro que puede desvanecerse para cambiar de posición.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nSarasti. Ekimmara que se oculta bajo Senderos. Los rastros de sangre y los cadáveres de la aldea conducen a los túneles donde se refugia.\nAceite: para vampiros. Señales: Igni."
   },
   {
     "origen": 517,
-    "texto": "Garkain alfa. Vampiro poderoso que combina ataques físicos y perturbaciones mentales.\nAceite: para vampiros. Señales: ninguna consignada.\n\nAlp. Vampiro veloz que alterna apariciones con gritos.\nAceite: para vampiros. Señales: Yrden.\n\nBruxa. Vampiro rápido capaz de ocultarse y atacar con un chillido.\nAceite: para vampiros. Señales: Yrden.\n\nFleder. Vampiro robusto que acorta distancias con grandes saltos.\nAceite: para vampiros. Señales: ninguna consignada.\n\nGarkain. Vampiro de Toussaint que puede aturdir a su presa antes de saltar.\nAceite: para vampiros. Señales: ninguna consignada.\n\nProtofleder. Variante de fleder que golpea con gran fuerza a corta distancia.\nAceite: para vampiros. Señales: ninguna consignada.\n\nBruxa de Corvo Bianco. Vampiro que Geralt encuentra en la bodega del viñedo.\nAceite: para vampiros. Señales: Yrden."
+    "texto": "Garkain alfa. Vampiro poderoso que combina ataques físicos y perturbaciones mentales.\nAceite: para vampiros. Señales: ninguna consignada.\n\nAlp. Vampiro veloz que alterna apariciones con gritos.\nAceite: para vampiros. Señales: Yrden.\n\nBruxa. Vampiro rápido capaz de ocultarse y atacar con un chillido.\nAceite: para vampiros. Señales: Yrden.\n\nFleder. Vampiro robusto que acorta distancias con grandes saltos.\nAceite: para vampiros. Señales: ninguna consignada.\n\nGarkain. Vampiro de Toussaint que puede aturdir a su presa antes de saltar.\nAceite: para vampiros. Señales: ninguna consignada.\n\nProtofleder. Variante de fleder que golpea con gran fuerza a corta distancia.\nAceite: para vampiros. Señales: ninguna consignada.\n\nBruxa de Corvo Bianco. Bruxa que Geralt encuentra en la bodega de Corvo Bianco. Su ocultación y sus chillidos la distinguen de los necrófagos que suelen acechar a los muertos.\nAceite: para vampiros. Señales: Yrden."
   },
   {
     "origen": 518,
-    "texto": "Dettlaff van der Eretein. Vampiro superior capaz de adoptar varias formas en combate.\nAceite: para vampiros. Señales indicadas: Quen.\n\nVampiro superior. Vampiro inteligente que adopta forma humana y posee una regeneración excepcional.\nAceite: para vampiros. Señales: Igni."
+    "texto": "Dettlaff van der Eretein. Vampiro superior capaz de adoptar una forma alada. En la última fase del combate de Tesham Mutna, tres columnas de carne sostienen su capullo.\nAceite: para vampiros. Señal defensiva: Quen.\n\nVampiro superior. Vampiro inteligente que adopta forma humana y posee una regeneración excepcional.\nAceite: para vampiros. Señales: Igni."
   },
   {
     "origen": 519,
