@@ -1709,7 +1709,7 @@
   },
   {
     "origen": 414,
-    "texto": "Geralt recupera el brazalete y quema la joya junto a los restos. Derrota al espectro que aparece junto al pozo e informa a Odolan."
+    "texto": "Geralt recupera el brazalete del fondo del pozo y lo quema junto a los restos de Claer. Usa Yrden para que la aparición tome forma y la derrota. Si renuncia al pago de Odolan, recibe una amatista."
   },
   {
     "origen": 415,
@@ -1737,19 +1737,19 @@
   },
   {
     "origen": 421,
-    "texto": "Geralt examina un convoy redaniano y descubre que lo atacaron unos elfos. Los encuentra en el bosque y decide si enfrentarse a ellos y qué contar al capitán."
+    "texto": "Geralt descubre que los atacantes del convoy son los elfos de Vernossiel. Puede combatirlos o dejarlos en paz. Si oculta al capitán su presencia, pierde la recompensa. Si los delata después de prometer silencio, los elfos pueden tenderle una emboscada."
   },
   {
     "origen": 422,
-    "texto": "Geralt sigue el rastro de una patrulla nilfgaardiana y mata al wyverno que la atacó. La búsqueda también puede revelar indicios de ejecuciones atribuidas a los soldados."
+    "texto": "Geralt rastrea a la patrulla nilfgaardiana y abate al wyverno que la atacó. Si sigue las huellas más allá del combate, encuentra indicios de ejecuciones y puede pedir explicaciones al intendente Eggerbracht o rechazar el pago."
   },
   {
     "origen": 423,
-    "texto": "Geralt elimina a los ghules que infestan Senderos y examina los cadáveres. Las pruebas llevan a unas ruinas subterráneas, donde puede enfrentarse al ekimmara Sarasti."
+    "texto": "Los cadáveres de Senderos conducen a unas ruinas subterráneas donde se esconde Sarasti. Geralt puede entrar y derrotar al ekimmara o informar a Milan Noran sin bajar, dejando al vampiro con vida."
   },
   {
     "origen": 424,
-    "texto": "Geralt encuentra a Harrisi en la mina donde desapareció Mikel. Mata al arachas, confirma la muerte de Mikel y vuelve con Bruno, que intenta reducir el pago."
+    "texto": "Geralt descubre que Harrisi mató a Mikel en la mina. Puede destruir los huevos para reducir el número de crías durante el combate. Cuando vuelve con el trofeo, Bruno intenta rebajar el pago."
   },
   {
     "origen": 425,
@@ -1769,7 +1769,7 @@
   },
   {
     "origen": 429,
-    "texto": "Geralt examina el lugar donde murieron los hombres de Hans de Cidaris. El rastro llega al nido de un archigrifo, donde derrota a la criatura y encuentra una carta relacionada con el encargo."
+    "texto": "Geralt sigue las huellas hasta el nido de Opinicus y espera a que el archigrifo regrese de noche. Tras abatirlo, recoge el trofeo y una carta que le permite renegociar el pago con Hans."
   },
   {
     "origen": 430,
@@ -1777,7 +1777,7 @@
   },
   {
     "origen": 431,
-    "texto": "Geralt investiga la muerte de varios guardias y sigue unas huellas de pezuñas hasta el burdel. Identifica a la súcubo Salma y escucha su versión de los hechos."
+    "texto": "Las huellas de pezuñas llevan a Geralt hasta la súcubo Salma. Tras escuchar su versión, puede exigirle que abandone Novigrado y recibir una espada, o matarla. Después vuelve a informar al guardia."
   },
   {
     "origen": 432,
@@ -1785,7 +1785,7 @@
   },
   {
     "origen": 433,
-    "texto": "Geralt sigue el rastro del ladrón del mercado y descubre que es un doppler. Lo alcanza y se enfrenta a él cuando adopta la apariencia del propio Geralt."
+    "texto": "El ladrón adopta el aspecto de Geralt y se enfrenta a él. Cuando se rinde, Geralt puede matarlo para cobrar el pago completo o perdonarlo a cambio de que abandone Novigrado. En ese caso, Sylvester paga la mitad."
   },
   {
     "origen": 434,
@@ -1805,11 +1805,11 @@
   },
   {
     "origen": 438,
-    "texto": "Geralt investiga la niebla que envuelve el faro de Eldberg. El farero prende la luz mientras Geralt combate al Penitente, el espectro ligado a la maldición."
+    "texto": "Geralt combate al Penitente mientras Mikkjal enciende el faro de Eldberg. Con la luz encendida, el espectro queda vulnerable. Si encontró la carta que implica al farero, Geralt puede dejarlo quedarse o exigirle que abandone la isla."
   },
   {
     "origen": 439,
-    "texto": "Geralt examina los cuerpos de dos víctimas en Fyresdal y rastrea a la criatura. Usa una oveja como cebo para atraer y matar al colihendido que los aldeanos llaman dragón."
+    "texto": "Geralt usa una oveja como cebo y mata al colihendido que ataca Fyresdal. Vagn paga lo pactado si Geralt mantiene la historia del dragón. Si le dice qué criatura era realmente, cobra la mitad."
   },
   {
     "origen": 440,
@@ -1837,7 +1837,7 @@
   },
   {
     "origen": 446,
-    "texto": "Geralt sigue el rastro de los mineros desaparecidos y encuentra al trol de roca responsable. El trol dice que los mató para defender su territorio."
+    "texto": "Geralt encuentra al trol de roca que mató a los mineros de Blandare. Si lo perdona, el trol se compromete a dejar de matar y le da monedas y mineral de plata. Si lo mata y lleva el trofeo al anciano, recibe una recompensa mayor."
   },
   {
     "origen": 447,
@@ -1845,7 +1845,7 @@
   },
   {
     "origen": 448,
-    "texto": "Un doppler, un trol, un criaño y un hombre lobo juzgan a Geralt por matar monstruos. Geralt puede defenderse contando los casos en que perdonó a criaturas capaces de razonar."
+    "texto": "Un doppler, un trol, un criaño y un hombre lobo tienden una trampa a Geralt para juzgarlo. Si cita casos en los que perdonó a otras criaturas y convence al grupo, solo el hombre lobo insiste en atacarlo."
   },
   {
     "origen": 449,
@@ -1865,7 +1865,7 @@
   },
   {
     "origen": 453,
-    "texto": "Geralt encuentra el cuerpo de Jean-Luc y un colgante en la gruta. Atrae al shaelmaar con un cebo, lo abate y regresa al viñedo para cerrar el contrato."
+    "texto": "Geralt encuentra el cadáver de Jean-Luc y su colgante, prepara un cebo y abate al shaelmaar de Tufo. De vuelta en el viñedo, puede entregar el colgante a la esposa y guardar su secreto o contarle al marido qué relación tenía con Jean-Luc."
   },
   {
     "origen": 454,
@@ -1877,11 +1877,11 @@
   },
   {
     "origen": 456,
-    "texto": "Geralt y Sardinilla siguen al espectro hasta un cementerio y superan sus manifestaciones. Al resolverse el encuentro, Pinastri queda en paz y recompensa a Geralt."
+    "texto": "Geralt y Sardinilla persiguen al espectro hasta un cementerio. Si Geralt deja que Sardinilla decida, ella perdona al caballero y este descansa. Si le niega el perdón, Geralt debe derrotar al espectro. Pinastri entrega patatas como recompensa."
   },
   {
     "origen": 457,
-    "texto": "Geralt encuentra a François junto a la gruta de una planta monstruosa. Lo acompaña en la lucha y se reúne después con Jacquette para comunicarle el resultado."
+    "texto": "Geralt encuentra a François junto a la guarida de la planta monstruosa y lo ayuda a combatirla. Si François sobrevive, Geralt puede animarlo a volver con Jacquette y decidir quién se queda el trofeo. Después informa a Jacquette del desenlace."
   },
   {
     "origen": 470,
