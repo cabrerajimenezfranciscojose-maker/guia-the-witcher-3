@@ -75,8 +75,16 @@
       "tema": "Orden de la investigación",
       "opciones": [
         {
-          "respuesta": "Elegir la primera región.",
-          "consecuencia": "Las tres pistas se pueden investigar en distinto orden."
+          "respuesta": "Empezar por Velen.",
+          "consecuencia": "Geralt busca a Hendrik y sigue las pistas de sus informes."
+        },
+        {
+          "respuesta": "Empezar por Novigrado.",
+          "consecuencia": "Geralt busca a Triss y averigua quién vio a Ciri en la ciudad."
+        },
+        {
+          "respuesta": "Empezar por Skellige.",
+          "consecuencia": "Geralt viaja a las islas y se reúne con Yennefer."
         }
       ]
     }
