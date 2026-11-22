@@ -30,7 +30,16 @@ illustrations.update({item["origen"]: root / item["ilustracion"] for item in rea
 cover = edition / "portada-escritorio-vela-apagada-final.png"
 portrait = root / read("retrato-validado.json")["imagen"]
 
-def artwork(path, width, height):
+class BodyArtwork(PDFImage):
+    def wrap(self, available_width, available_height):
+        max_height = min(360, max(110, available_height - self.spaceBefore - self.spaceAfter))
+        scale = min(available_width / self.imageWidth, max_height / self.imageHeight)
+        self.drawWidth = self.imageWidth * scale
+        self.drawHeight = self.imageHeight * scale
+        return super().wrap(available_width, available_height)
+
+
+def artwork(path, width, height, image_type=PDFImage):
     with Image.open(path) as source:
         raster = ImageOps.exif_transpose(source).convert("RGB")
         scale = min(width / raster.width, height / raster.height)
@@ -39,7 +48,7 @@ def artwork(path, width, height):
             image, format="JPEG", quality=92, optimize=True
         )
     image.seek(0)
-    return PDFImage(image, width=raster.width * scale, height=raster.height * scale)
+    return image_type(image, width=raster.width * scale, height=raster.height * scale)
 
 class GuideDocument(SimpleDocTemplate):
     def afterFlowable(self, flowable):
@@ -90,8 +99,6 @@ for entry in order:
     elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
         section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
     story.append(section_heading)
-    if illustration is not None:
-        story.extend([artwork(illustration, available, 205), Spacer(1, 12)])
     character_profiles = False
     for block in re.split(r"\n\s*\n", content):
         if not block.strip():
@@ -123,6 +130,11 @@ for entry in order:
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ]))
         story.append(KeepTogether([table, Spacer(1, 9)]))
+    if illustration is not None:
+        illustration_block = artwork(illustration, available, 360, BodyArtwork)
+        illustration_block.spaceBefore = 9
+        illustration_block.spaceAfter = 12
+        story.append(illustration_block)
 
 def furniture(canvas, document):
     width, height = A4
