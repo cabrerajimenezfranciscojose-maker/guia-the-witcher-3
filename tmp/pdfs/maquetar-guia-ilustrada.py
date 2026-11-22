@@ -1,0 +1,105 @@
+import argparse
+import json
+import re
+from io import BytesIO
+from pathlib import Path
+from xml.sax.saxutils import escape
+
+from PIL import Image, ImageOps
+from reportlab.lib import colors
+from reportlab.lib.pagesizes import A4
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import Image as PDFImage, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
+parser = argparse.ArgumentParser(description="Maqueta la guía con el texto y las ilustraciones de la edición blanca.")
+parser.add_argument("--raiz", type=Path, default=Path(__file__).resolve().parents[2])
+parser.add_argument("--salida", type=Path)
+args = parser.parse_args()
+root = args.raiz.resolve()
+edition = root / "edicion-blanca"
+output = args.salida or root / "output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf"
+
+def read(name):
+    return json.loads((edition / name).read_text(encoding="utf-8"))
+
+texts = {item["origen"]: item["texto"] for item in read("contenido-maquetado.json")}
+order = read("paginacion.json")
+decisions = read("recuadros-decisiones.json")
+illustrations = {int(key): edition / path for key, path in read("ilustraciones.json").items()}
+illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
+cover = edition / "portada-escritorio-vela-apagada-final.png"
+portrait = root / read("retrato-validado.json")["imagen"]
+
+def artwork(path, width, height):
+    with Image.open(path) as source:
+        fitted = ImageOps.contain(ImageOps.exif_transpose(source).convert("RGB"), (int(width * 1.5), int(height * 1.5)))
+        image = BytesIO()
+        fitted.save(image, format="JPEG", quality=86, optimize=True)
+    image.seek(0)
+    return PDFImage(image, width=fitted.width / 1.5, height=fitted.height / 1.5)
+
+output.parent.mkdir(parents=True, exist_ok=True)
+pdf = SimpleDocTemplate(
+    str(output), pagesize=A4,
+    leftMargin=54, rightMargin=54, topMargin=61, bottomMargin=54,
+    title="The Witcher 3 · El diario de Geralt", pageCompression=1,
+)
+available = pdf.width - 12
+required = {cover, portrait} | {illustrations[item["origen"]] for item in order if item["origen"] in illustrations and item["origen"] in texts and item["origen"] != 1}
+missing = sorted(path for path in required if not path.is_file())
+if missing:
+    parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
+
+red = colors.HexColor("#7A2728")
+stone = colors.HexColor("#63554F")
+title = ParagraphStyle("Título", fontName="Times-Bold", fontSize=28, leading=32, textColor=red, spaceAfter=20)
+heading = ParagraphStyle("Encabezado", fontName="Times-Bold", fontSize=19, leading=23, textColor=red, spaceBefore=9, spaceAfter=10, keepWithNext=True)
+body = ParagraphStyle("Texto", fontName="Times-Roman", fontSize=12, leading=17, spaceAfter=9, textColor=colors.HexColor("#231C18"))
+choice = ParagraphStyle("Decisión", parent=body, fontSize=11, leading=15, spaceAfter=5)
+story = [artwork(cover, available, pdf.height - 14), PageBreak(), artwork(portrait, available, pdf.height - 14)]
+for entry in order:
+    origin = entry["origen"]
+    if origin not in texts or origin == 1:
+        continue
+    label = entry["titulo"]
+    content = texts[origin].strip()
+    boxes = decisions.get(str(origin), [])
+    mission = 17 <= origin <= 457 or 712 <= origin <= 771
+    chapter = bool(re.match(r"^\d+ · ", label))
+    illustration = illustrations.get(origin)
+    if not content and not boxes and not chapter and illustration is None:
+        continue
+    if mission or chapter or origin in {2, 117, 142, 470}:
+        story.append(PageBreak())
+    story.append(Paragraph(escape(label), title if chapter else heading))
+    if illustration is not None:
+        story.extend([artwork(illustration, available, 205), Spacer(1, 12)])
+    for block in re.split(r"\n\s*\n", content):
+        if block.strip():
+            story.append(Paragraph(escape(block).replace("\n", "<br/>"), body))
+    for group in boxes:
+        elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
+        for option in group["opciones"]:
+            elements.append(Paragraph("<b>" + escape(option["respuesta"]) + "</b><br/>" + escape(option["consecuencia"]), choice))
+        table = Table([[element] for element in elements], colWidths=[pdf.width], splitByRow=1)
+        table.setStyle(TableStyle([
+            ("BOX", (0, 0), (-1, -1), 0.65, red),
+            ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#F7EFEB")),
+            ("LEFTPADDING", (0, 0), (-1, -1), 11),
+            ("RIGHTPADDING", (0, 0), (-1, -1), 11),
+            ("VALIGN", (0, 0), (-1, -1), "TOP"),
+        ]))
+        story.append(KeepTogether([table, Spacer(1, 9)]))
+
+def furniture(canvas, document):
+    width, height = A4
+    canvas.setFont("Times-Roman", 9)
+    canvas.setFillColor(stone)
+    if document.page > 1:
+        canvas.drawString(document.leftMargin, height - 37, "THE WITCHER 3   /   EL DIARIO DE GERALT")
+        canvas.setStrokeColor(colors.HexColor("#D6C8C0"))
+        canvas.line(document.leftMargin, height - 44, width - document.rightMargin, height - 44)
+    canvas.drawRightString(width - document.rightMargin, 31, str(document.page))
+
+pdf.build(story, onFirstPage=furniture, onLaterPages=furniture)
+print(output)
