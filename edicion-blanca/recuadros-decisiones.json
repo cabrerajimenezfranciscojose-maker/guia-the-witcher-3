@@ -919,6 +919,21 @@
       ]
     }
   ],
+  "188": [
+    {
+      "tema": "La caja de medicinas",
+      "opciones": [
+        {
+          "respuesta": "Entregar la caja.",
+          "consecuencia": "El trato termina sin perseguir al supuesto mercader."
+        },
+        {
+          "respuesta": "Acusarlo de mentir.",
+          "consecuencia": "Huye a caballo y Geralt puede alcanzarlo y escuchar su versión."
+        }
+      ]
+    }
+  ],
   "189": [
     {
       "tema": "El incendiario",
@@ -979,6 +994,21 @@
         {
           "respuesta": "Amenazarla e impedir por la fuerza que se lleve las notas.",
           "consecuencia": "La discusión termina en combate; debo matarla y no estará en Kaer Morhen."
+        }
+      ]
+    }
+  ],
+  "199": [
+    {
+      "tema": "Los cazadores de brujas",
+      "opciones": [
+        {
+          "respuesta": "Defender al Conjurador.",
+          "consecuencia": "Geralt combate a los cazadores y puede terminar el rito."
+        },
+        {
+          "respuesta": "Mantenerse al margen.",
+          "consecuencia": "El encargo termina sin completar la ceremonia."
         }
       ]
     }
@@ -1068,6 +1098,55 @@
       ]
     }
   ],
+  "209": [
+    {
+      "tema": "El precio del salvoconducto",
+      "opciones": [
+        {
+          "respuesta": "Pagar el precio inicial.",
+          "consecuencia": "El mercader pide cien coronas."
+        },
+        {
+          "respuesta": "Persuadir al mercader con Axii.",
+          "consecuencia": "Con Engaño de nivel uno, el precio baja a cincuenta coronas."
+        },
+        {
+          "respuesta": "Ayudar a su cuñado.",
+          "consecuencia": "Si Albin sobrevive, Geralt puede reclamar la rebaja."
+        }
+      ]
+    }
+  ],
+  "211": [
+    {
+      "tema": "El soborno del sacerdote",
+      "opciones": [
+        {
+          "respuesta": "Aceptar el dinero.",
+          "consecuencia": "El sacerdote se marcha y Geralt cobra el soborno."
+        },
+        {
+          "respuesta": "Rechazarlo.",
+          "consecuencia": "El sacerdote y sus hombres atacan."
+        }
+      ]
+    }
+  ],
+  "212": [
+    {
+      "tema": "Los estudiantes",
+      "opciones": [
+        {
+          "respuesta": "Detenerlos.",
+          "consecuencia": "Geralt se enfrenta al grupo para defender los altares."
+        },
+        {
+          "respuesta": "Dejarlos seguir.",
+          "consecuencia": "Geralt abandona el encargo de proteger los altares."
+        }
+      ]
+    }
+  ],
   "214": [
     {
       "tema": "La elfa en la cabaña",
@@ -1079,6 +1158,21 @@
         {
           "respuesta": "Abandonarla o tardar demasiado.",
           "consecuencia": "El incendio la mata; no podré rescatarla después."
+        }
+      ]
+    }
+  ],
+  "215": [
+    {
+      "tema": "La petición de Gert",
+      "opciones": [
+        {
+          "respuesta": "Poner fin a su sufrimiento.",
+          "consecuencia": "Geralt acepta la petición de Gert y puede quemar el cadáver."
+        },
+        {
+          "respuesta": "Dejarlo con vida.",
+          "consecuencia": "Geralt se marcha sin atender la petición."
         }
       ]
     }
@@ -1177,6 +1271,21 @@
         {
           "respuesta": "Enfrentarme a ellos.",
           "consecuencia": "Debo vencerlos antes de hablar con Rosa."
+        }
+      ]
+    }
+  ],
+  "232": [
+    {
+      "tema": "El informe al guardia",
+      "opciones": [
+        {
+          "respuesta": "Contar lo que revelan las pruebas.",
+          "consecuencia": "El guardia se entera de que alguien llevó al nekker al almacén."
+        },
+        {
+          "respuesta": "Informar solo de la muerte del nekker.",
+          "consecuencia": "El encargo termina sin revelar el origen de la criatura."
         }
       ]
     }
@@ -1346,6 +1455,25 @@
       ]
     }
   ],
+  "256": [
+    {
+      "tema": "Los documentos",
+      "opciones": [
+        {
+          "respuesta": "Ganar una partida de gwynt.",
+          "consecuencia": "Geralt consigue los documentos mediante el juego."
+        },
+        {
+          "respuesta": "Usar Axii.",
+          "consecuencia": "El hombre entrega los papeles si la persuasión está disponible."
+        },
+        {
+          "respuesta": "Ganar a puñetazos.",
+          "consecuencia": "Geralt se impone por la fuerza y recupera los papeles."
+        }
+      ]
+    }
+  ],
   "260": [
     {
       "tema": "Bertram y Caperucita",
@@ -1410,6 +1538,21 @@
         {
           "respuesta": "Aceptar y perder a propósito.",
           "consecuencia": "Cobro el arreglo, pero necesito volver a combatir y ganar para superar la prueba."
+        }
+      ]
+    }
+  ],
+  "274": [
+    {
+      "tema": "La invitación de Sasha",
+      "opciones": [
+        {
+          "respuesta": "Aceptar la cena.",
+          "consecuencia": "Geralt se reúne con Sasha en El Martín Pescador."
+        },
+        {
+          "respuesta": "Rechazarla.",
+          "consecuencia": "El encuentro termina tras repartir el dinero."
         }
       ]
     }
@@ -1572,6 +1715,21 @@
         {
           "respuesta": "Rechazarlo.",
           "consecuencia": "Completo la misión sin iniciar ese encuentro."
+        }
+      ]
+    }
+  ],
+  "299": [
+    {
+      "tema": "El duelo con Ulf",
+      "opciones": [
+        {
+          "respuesta": "Dejar que Ulf gane.",
+          "consecuencia": "La victoria rompe la maldición y el espectro puede partir."
+        },
+        {
+          "respuesta": "Derrotar a Ulf.",
+          "consecuencia": "El espectro vuelve y la arena sigue encantada."
         }
       ]
     }
@@ -1935,6 +2093,21 @@
       ]
     }
   ],
+  "374": [
+    {
+      "tema": "La adjudicación de Belgaard",
+      "opciones": [
+        {
+          "respuesta": "Resolver el encargo de uno de los viticultores.",
+          "consecuencia": "El funcionario puede adjudicarle Belgaard."
+        },
+        {
+          "respuesta": "Investigar el sabotaje en las dos fincas antes de resolver la disputa.",
+          "consecuencia": "Las pruebas permiten que Liam y Matilda se presenten juntos."
+        }
+      ]
+    }
+  ],
   "379": [
     {
       "tema": "El nombre del torneo",
@@ -1961,6 +2134,21 @@
         {
           "respuesta": "Contar la verdad a Guillaume y preparar la transferencia con su participación.",
           "consecuencia": "Abro el ritual que traslada la maldición a Guillaume, con una manifestación más leve. Vivienne puede quedar junto a él."
+        }
+      ]
+    }
+  ],
+  "382": [
+    {
+      "tema": "El rito de Vivienne",
+      "opciones": [
+        {
+          "respuesta": "Usar un huevo de oropéndola.",
+          "consecuencia": "Vivienne se libera de la transformación, con el riesgo de que su vida se acorte."
+        },
+        {
+          "respuesta": "Aceptar el ofrecimiento de Guillaume.",
+          "consecuencia": "Si Guillaume conoce la verdad, puede asumir la maldición en el rito."
         }
       ]
     }
