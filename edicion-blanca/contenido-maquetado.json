@@ -597,15 +597,15 @@
   },
   {
     "origen": 712,
-    "texto": "La pista\nDesde el Molino avanzo al nordeste hasta el pequeño campamento de observación. Recojo las notas del espía en la caja junto a la tienda y las leo.\n\nEl escondite\nRegreso a la casa cercana al Molino. Uso Aard para apartar los obstáculos, bajo al sótano y abro el cofre del alijo. El cofre cerrado de esa misma estancia pertenece a Objetos valiosos temerios.\n\nDos tesoros pueden compartir refugio. No doy por terminada la otra búsqueda solo por encontrar esta sala."
+    "texto": "Geralt recoge las notas del espía en un campamento al nordeste del Molino. Las indicaciones lo llevan a una casa cercana, donde despeja con Aard la entrada al sótano y abre el cofre."
   },
   {
     "origen": 713,
-    "texto": "La pista\nBusco el pequeño campamento al este y algo al norte del Molino. Después de ocuparme de los lobos, recojo y leo las notas del cofre junto a la tienda.\n\nEl escondite\nSigo hacia el este hasta el campamento de desertores cercano al puente. Elimino primero a los arqueros y mantengo espacio frente a los hombres con escudo. Registro el cofre de la tienda principal para terminar la búsqueda.\n\nLeo antes de continuar. Una pista solo me orienta si me detengo a entenderla."
+    "texto": "Geralt encuentra unas notas en un campamento al este del Molino. El escrito lo lleva al campamento de los desertores junto al puente, donde recupera su botín."
   },
   {
     "origen": 714,
-    "texto": "La pista\nVoy al puente al oeste del Molino y despejo los sumergidos. Recojo del cadáver de la orilla occidental la llave con el lirio temerio.\n\nLa ruta\nAbro con ella el cofre sumergido bajo el puente y leo las órdenes militares. Después regreso a la casa junto al Molino, despejo la entrada con Aard y bajo al sótano.\n\nEl tesoro\nAbro el cofre cerrado. Es distinto del alijo de los desertores que se encuentra en la misma habitación. conservo la llave hasta revisar ambos lugares."
+    "texto": "Geralt recoge una llave de un cadáver en la orilla occidental del puente del Molino. Abre el cofre sumergido, lee las órdenes militares y vuelve a la casa cercana para recuperar los objetos."
   },
   {
     "origen": 191,
@@ -753,63 +753,63 @@
   },
   {
     "origen": 716,
-    "texto": "Pista y recorrido\nBusco la carta sin enviar en el cadáver de la orilla, al sur de la Fosa del Diablo. La leo y rastreo el cargamento hundido en el río. Despejo los sumergidos antes de registrar el cofre bajo el agua.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "Geralt encuentra una carta sin enviar al sur de la Fosa del Diablo. La carta lo lleva a un cargamento hundido en el río, donde recupera el cofre tras despejar a los sumergidos."
   },
   {
     "origen": 717,
-    "texto": "Pista y recorrido\nVoy a la isla al oeste del Puesto Fronterizo. Tras enfrentarme a los nekkers, recojo la carta y la llave del enano muerto. Leo la carta y sigo las marcas con mis sentidos hasta el cofre oculto bajo la estructura de madera.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "En una isla al oeste del Puesto Fronterizo, Geralt recoge de un enano muerto una carta y una llave. El rastro lleva a un cofre escondido bajo una estructura de madera."
   },
   {
     "origen": 718,
-    "texto": "Pista y recorrido\nDesde el Fuerte del Águila Blanca me dirijo a la ribera del norte. Recojo la carta sin enviar y la llave del cuerpo de una mujer. Después de leer la pista, localizo con mis sentidos el cofre cercano y lo abro. Vigilo el basilisco que guarda la zona y preparo aceite para dracónidos.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "Geralt encuentra una carta y una llave en la ribera al norte del Fuerte del Águila Blanca. Se abre paso por la zona que guarda un basilisco y localiza el cofre cercano."
   },
   {
     "origen": 719,
-    "texto": "Pista y recorrido\nBusco el campamento de prospectores al noroeste del Fuerte del Águila Blanca. El cadáver guarda una carta y una llave manchadas. Tras leerlas, sigo el rastro con mis sentidos. Uso Aard sobre los barriles que ocultan el cofre antes de abrirlo.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "En el campamento de prospectores al noroeste del Fuerte del Águila Blanca, Geralt recoge una carta y una llave. Sigue la pista y aparta con Aard los barriles que ocultan el cofre."
   },
   {
     "origen": 720,
-    "texto": "Pista y recorrido\nEncuentro el carro destruido al sudeste de la Fosa del Diablo. Me ocupo del boira, recojo la carta del hombre y la llave del cuerpo cercano. Leo la carta y abro el cofre junto al carro.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "Geralt abate a la boira junto a un carro destrozado al sudeste de la Fosa del Diablo. Una carta y la llave de un cadáver cercano le permiten abrir el cofre junto al carro."
   },
   {
     "origen": 721,
-    "texto": "Pista y recorrido\nCamino al norte desde la estación de transbordo hasta los restos de un soldado nilfgaardiano. Leo sus notas, avanzo hacia el agua y despejo los sumergidos. Mis sentidos me permiten encontrar el cofre perdido.\n\nLeo la nota que activa la búsqueda y compruebo el diario después de registrar el escondite."
+    "texto": "Las notas de un soldado nilfgaardiano llevan a Geralt al agua al norte de la estación de transbordo. Allí despeja a los sumergidos y localiza el cofre perdido."
   },
   {
     "origen": 722,
-    "texto": "Pista y recorrido\nAl este de Lurtch y al oeste de Toderas encuentro una aldea quemada. Despejo los gules, rompo con Aard la puerta del sótano y recojo la llave y las notas del cadáver.\n\nDespués de leerlas salgo a los almiares del otro lado de la aldea. El cofre está parcialmente oculto en uno de ellos. no abandono el lugar tras registrar el sótano: la pista conduce al exterior."
+    "texto": "Geralt registra las ruinas de una aldea quemada entre Lurtch y Toderas. Las notas que encuentra lo guían hasta un cofre oculto entre los almiares."
   },
   {
     "origen": 723,
-    "texto": "Pista y recorrido\nSigo el camino al este del Puente de los Saqueadores hasta el campamento de desertores. Recojo y leo la carta que lleva uno de ellos.\n\nCruzo hacia la zona de búsqueda al sur y subo a la colina. Localizo con mis sentidos el cofre oculto entre la vegetación. la marca del campamento señala la pista; el alijo se encuentra fuera de él."
+    "texto": "Geralt recoge unas notas en un campamento de desertores al este del Puente de los Saqueadores. El escondite está al sur, entre la vegetación de una colina."
   },
   {
     "origen": 724,
-    "texto": "Pista y recorrido\nEn la costa cercana al Callejón del Verdugo recojo de un cadáver la carta dañada por el agua. La leo antes de internarme en el golfo.\n\nNado hacia la zona indicada, despejo los sumergidos con la ballesta y busco bajo el agua los restos de la embarcación. Abro el cofre del cargamento. vigilo el aire que me queda mientras registro el fondo."
+    "texto": "Una carta empapada que Geralt encuentra cerca del Callejón del Verdugo lo guía hasta un pecio. Bucea entre los restos y recupera el cofre."
   },
   {
     "origen": 725,
-    "texto": "Pista y recorrido\nDesde el Callejón del Verdugo tomo el camino hacia la costa occidental. Junto a una barca encuentro las notas del contrabandista y las leo.\n\nNado al oeste hasta el naufragio. El cofre ha caído junto al casco, entre las plantas del fondo. Mis sentidos me ayudan a distinguirlo. preparo la ballesta para los sumergidos antes de bucear."
+    "texto": "Geralt encuentra una pista junto a una barca en la costa occidental de Velen. Nadar hacia el oeste lo lleva hasta el cofre caído junto al casco de un naufragio."
   },
   {
     "origen": 726,
-    "texto": "Pista y recorrido\nAvanzo al sur de Condyle por la península costera. Cerca de una casa quemada encuentro una bruja sepulcral y un cadáver con una carta arrugada y una llave.\n\nTras despejar el lugar y leer la carta, registro el borde occidental de la casa y abro el cofre. una súplica puede llegar tarde; aun así, me dice qué ocurrió en ese lugar."
+    "texto": "Al sur de Condyle, Geralt derrota a la bruja sepulcral de una casa quemada y lee la carta del lugar. Encuentra el cofre junto al lado occidental de la casa."
   },
   {
     "origen": 727,
-    "texto": "Pista y recorrido\nEn la Costa de Naufragios despejo el campamento de piratas y recojo sus notas junto a la hoguera. Las leo para localizar el barco que buscaban.\n\nNado al noroeste hasta el naufragio. Buceo, entro por la abertura del casco y registro el cofre del interior. Regreso por la misma salida. no pierdo de vista el paso por el que debo volver a la superficie."
+    "texto": "Las notas del campamento pirata de la Costa de Naufragios señalan un pecio al noroeste. Geralt bucea por la abertura del casco y encuentra el cofre."
   },
   {
     "origen": 728,
-    "texto": "Pista y recorrido\nVoy a las ruinas élficas al norte de Byways, al oeste de la Isla del Palangre. Tras enfrentarme a las apariciones, recojo la carta y la llave junto a los escalones.\n\nLeo la carta y subo a la plataforma. Uso Yrden contra la dama espectral. Despejo los barriles con Aard y abro el cofre junto a la piedra caída. preparo aceite para espectros antes de entrar."
+    "texto": "Geralt recoge una carta en unas ruinas élficas al norte de Byways. Sube a la plataforma, derrota a la aparición y aparta los barriles que ocultan el cofre."
   },
   {
     "origen": 729,
-    "texto": "Pista y recorrido\nAl sur de Duen Hen encuentro un campamento de desertores. Busco en uno de ellos las notas del saqueador y la llave.\n\nDespués de leerlas reviso el escondite cercano con mis sentidos y abro el cofre. los papeles de los saqueadores permiten reconocer qué hallazgo pertenece a esta búsqueda."
+    "texto": "Geralt encuentra las notas de un saqueador en un campamento de desertores al sur de Duen Hen. Las lee y descubre el cofre oculto cerca del campamento."
   },
   {
     "origen": 730,
-    "texto": "Pista y recorrido\nNado hasta la pequeña isla con ruinas al sur de la Isla del Palangre. Despejo los sumergidos y leo las notas manchadas del cadáver.\n\nBusco después entre las ruinas sumergidas al sudeste. Hay varios cofres: reviso el que completa la búsqueda, sin confundirlo con el diagrama de equipo del Lobo de las cercanías. consulto el diario antes de dar por terminado el registro."
+    "texto": "Geralt encuentra unas notas en la isla con ruinas al sur de la isla del Palangre. El cofre que busca está entre los restos sumergidos al sudeste."
   },
   {
     "origen": 227,
@@ -1033,11 +1033,11 @@
   },
   {
     "origen": 732,
-    "texto": "Al sur de la Gruta de la Viuda, cerca de Ursten, encuentro tres islotes. En la orilla del situado al norte recojo una carta de un cofre y la leo antes de seguir.\n\nLa carga que busco está repartida entre cuatro cofres: dos bajo el agua y dos en tierra. Me sumerjo primero junto al lugar de la carta; después registro la pequeña oquedad sumergida. En el islote del sudeste reviso el cofre próximo a un barril explosivo y el que queda entre la hierba, cerca de una barca.\n\nDistingo los cofres señalados por la búsqueda del botín que pueda encontrar alrededor. Salgo a respirar antes de cambiar de punto de inmersión."
+    "texto": "Geralt halla una carta en uno de los islotes al sur de la Gruta de la Viuda. Recupera los cuatro cofres del cargamento, dos sumergidos y dos en tierra."
   },
   {
     "origen": 733,
-    "texto": "Al sur de la Capilla del Fuego Eterno cruzo hacia los islotes bajos del Pontar. Entre los restos del combate examino un cadáver acompañado por un perro: recojo una llave y unas notas arrugadas.\n\nLeo el escrito y sigo las manchas de sangre entre los restos de la balista. El rastro conduce a una plataforma donde unos barriles ocultan el cofre. Los aparto con Aard y empleo la llave. Una bruja del agua ronda la zona; antes de arrodillarme ante el botín, despejo el terreno.\n\nLas manchas de sangre hablan mejor que una conjetura. Uso los sentidos de brujo para reconocer el trayecto hasta el escondite."
+    "texto": "Geralt recoge una llave y unas notas en los islotes del Pontar. Sigue la sangre entre los restos de una balista y aparta los barriles que esconden el cofre."
   },
   {
     "origen": 282,
@@ -1261,55 +1261,55 @@
   },
   {
     "origen": 735,
-    "texto": "Ard Skellig. Al norte del indicador de Boxholm examino el cadáver próximo a un oso muerto. Recojo la carta amarillenta y la llave; leo el escrito.\n\nEl escondite queda muy cerca, en la siguiente casa arruinada, junto a un barril. Busco el cofre con mis sentidos de brujo y empleo la llave. No necesito adentrarme en la fortaleza donde ronda Morvudd para recuperar esta herencia."
+    "texto": "Geralt recoge una carta y una llave de un cadáver cerca de Boxholm. La herencia se encuentra en un cofre junto a un barril de la siguiente casa en ruinas."
   },
   {
     "origen": 736,
-    "texto": "Ard Skellig. Sigo el camino al sur de Blandare hasta encontrar al mercader muerto junto a su caballo. Recojo sus notas y una llave pequeña de cofre.\n\nTras leer el documento, bajo hacia la orilla norte del lago. Despejo el paso de ahogados y me sumerjo en la zona señalada. El cofre está en el fondo del sector septentrional. localizo primero la superficie despejada a la que regresaré para respirar."
+    "texto": "Las notas de un mercader muerto al sur de Blandare llevan a Geralt a la orilla norte del lago. Se sumerge y recupera el cofre."
   },
   {
     "origen": 737,
-    "texto": "Ard Skellig. Al sudeste de Blandare, al este del lago, entro en una granja arruinada sin indicador propio. Un esqueleto conserva un mapa y una llave antigua. Puede aparecer un espectro al registrar los restos.\n\nAbro el mapa en el inventario y viajo a la cascada situada al sudeste de Fayrlund. Desciendo al cauce y busco el cofre al pie del salto de agua. El símbolo del lobo en la roca ayuda a reconocer el lugar. Conservo la llave hasta abrirlo."
+    "texto": "Un mapa encontrado en una granja al sudeste de Blandare señala una cascada cerca de Fayrlund. Geralt baja al cauce y encuentra allí el cofre."
   },
   {
     "origen": 738,
-    "texto": "Ard Skellig. En la costa de la Posada en ruinas registro la pequeña casa junto al mar. Un cofre de su interior contiene la carta que pone en marcha la búsqueda.\n\nLeo el escrito y sigo la zona de búsqueda hasta el pecio próximo a la costa. Las sirenas pueden atacarme durante la travesía. Busco el cofre en la parte sumergida del barco, cerca del mástil, y lo saqueo. reconozco los restos desde la superficie antes de lanzarme a bucear."
+    "texto": "Geralt recoge una pista en una casa junto a la Posada en ruinas. Bucea en el pecio cercano para recuperar la fortuna de la familia."
   },
   {
     "origen": 739,
-    "texto": "Ard Skellig. Desde Arinbjorn avanzo hacia las islas del faro de Eldberg. En la segunda isla busco el campamento de piratas de la costa oriental. Tras despejarlo, recojo una carta sin enviar del paquete situado junto al catre y la fogata.\n\nLa leo y busco al este, bajo el agua. El cofre descansa junto a la proa de un barco hundido, entre la costa y la entrada de la cueva de los pescadores de perlas. La búsqueda termina en el pecio: no tengo que internarme en la cueva."
+    "texto": "Geralt encuentra una nota en un campamento pirata de las islas de Eldberg. La pista señala un cofre sumergido al este, junto a la proa de un barco."
   },
   {
     "origen": 740,
-    "texto": "An Skellig. Desde el puerto de Urialla avanzo hasta el extremo sudeste de la isla. En los restos de un barco que asoman entre las rocas encuentro un cadáver con el manifiesto de carga.\n\nLeo el documento y busco al sudeste el mástil que sobresale del agua. Me sumerjo junto al pecio y registro el cofre de su cubierta. Vigilo las sirenas durante el trayecto y preparo la ballesta para defenderme bajo el agua."
+    "texto": "Geralt encuentra un documento en un pecio al sudeste de An Skellig. Sigue la pista hasta un mástil que sobresale del agua y se sumerge para abrir el cofre."
   },
   {
     "origen": 741,
-    "texto": "Undvik. En la costa, al sudeste de Tor Gvalch’ca, examino el cadáver de un barco naufragado y recojo las notas de viajero.\n\nLeo el documento y nado hacia el norte, en dirección a la isla de Tor Gvalch’ca. Cerca de su costa meridional me sumerjo para localizar el cofre en el lecho marino. Las sirenas rondan estas aguas: despejo el lugar antes de detenerme a recoger la carga."
+    "texto": "Unas notas de viaje halladas en un naufragio de Undvik llevan a Geralt a la costa sur de Tor Gvalch’ca. Allí se sumerge para recuperar el cargamento."
   },
   {
     "origen": 742,
-    "texto": "Undvik. Cerca de la entrada de las ruinas de Dorve examino un esqueleto que conserva una llave antigua y un mapa. Abro el dibujo en el inventario: señala una torre del mismo poblado.\n\nCruzo las ruinas y subo hacia la torre del extremo oriental. Me preparo para las sirenas y los espectros de la zona. Dentro, asciendo por la escalera y alcanzo el cofre junto al nido. La llave de los restos abre este escondite."
+    "texto": "Geralt encuentra una llave y un mapa cerca de la entrada de Dorve. Cruza las ruinas hasta la torre oriental, donde busca el tesoro."
   },
   {
     "origen": 743,
-    "texto": "Undvik. En la orilla norte del lago, entre Urskar y las ruinas de Dorve, encuentro una barca que pueden custodiar unos bandidos. Registro su bolsa y recojo un trozo de papel rasgado.\n\nLeo las notas y nado hacia el centro del lago, al sudoeste de la barca. El mástil que emerge del agua orienta la inmersión. El cofre está en el fondo, entre los restos del casco. no confundo la barca de la pista con el barco sumergido del tesoro."
+    "texto": "Geralt recoge unas notas en una barca junto a la orilla del lago de Undvik. Bucea junto al mástil que sobresale hacia el centro del lago y localiza el cofre."
   },
   {
     "origen": 744,
-    "texto": "Spikeroog. Al sudeste de Svorlag, en el promontorio de la entrada de la bahía, elimino los necrófagos y examino el cadáver junto a los restos de una barca. Recojo la nota y la llave con anilla.\n\nDespués de leerla, me sumerjo cerca de las rocas del promontorio, un poco hacia el este y el sur. El cofre queda bajo el agua, entre la vegetación. Uso los sentidos de brujo para distinguirlo y mantengo la ballesta preparada por si aparecen sirenas."
+    "texto": "Geralt recoge una pista de un cadáver en el promontorio al sudeste de Svorlag. El cofre está bajo el agua, junto a las rocas al este del promontorio."
   },
   {
     "origen": 745,
-    "texto": "Isla de Snidhall. Navego al norte de Ard Skellig hasta la isla del archigrifo. Esta bestia exige una preparación seria; si todavía me supera, dejo la búsqueda para más adelante.\n\nEn la cumbre registro el cadáver del nido para recoger unas notas y la llave con calavera. Leo el documento y sigo por la parte alta hasta otros cuerpos y el cofre parcialmente desenterrado. La llave abre el tesoro. llegar al nido no significa que esté preparado para defenderme allí."
+    "texto": "En Snidhall, Geralt encuentra unas notas y una llave en el nido del archigrifo. Recorre la cumbre hasta dar con el cofre parcialmente desenterrado."
   },
   {
     "origen": 746,
-    "texto": "Faroe. En la costa sudoeste, cerca de Harviken, elimino al endriago junto al cadáver de un aventurero. Recojo el mensaje y la llave, y leo el escrito.\n\nEntro en la cueva de la ensenada y cruzo a nado el paso sumergido. Salgo a respirar en la cámara interior, donde me esperan endriagos y un arachas venenoso. Tras vencerlos, registro los huecos de la cámara: el cofre buscado está en el sector sudeste. No me entretengo bajo el agua antes de alcanzar aire."
+    "texto": "Geralt recoge el mensaje de un aventurero muerto cerca de Harviken. Cruza a nado el paso sumergido de la cueva y registra la cámara interior."
   },
   {
     "origen": 747,
-    "texto": "Archipiélago al norte de Faroe. Rodeo la isla mayor por el este y busco una más pequeña al norte. Junto a una barca volcada encuentro un esqueleto con notas sobre un tesoro.\n\nLeo el documento y nado hacia el este desde esa isla. Bajo la superficie hay un barco hundido; localizo el cofre medio cubierto de sedimento con mis sentidos de brujo. Vigilo las sirenas antes de comenzar la inmersión. fijo la posición de la barca volcada: será mi referencia para orientarme."
+    "texto": "Un documento hallado junto a una barca volcada lleva a Geralt a un pecio al este de un islote al norte de Faroe. El cofre está entre los restos sumergidos."
   },
   {
     "origen": 337,
@@ -1393,39 +1393,39 @@
   },
   {
     "origen": 749,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nCerca del Molino de Arriba, examino al sacerdote muerto junto a la Capilla Vieja. Recojo su diario y la llave de la cripta, y leo el escrito.\n\nPaso detrás de la capilla y busco la entrada al pie del roble. Tras las apariciones del exterior, abro la cripta y me enfrento a la Madre Maldita. Yrden y el aceite para espectros me ayudan contra esta aparición nocturna. Al vencerla, registro el cadáver del interior y recojo su nota de despedida para cerrar la búsqueda."
+    "texto": "El diario y la llave de un sacerdote muerto llevan a Geralt a la cripta de la Capilla Vieja. Tras enfrentarse a las apariciones, abre la entrada junto al roble y registra la cripta."
   },
   {
     "origen": 750,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nDurante la subasta de «¡Ábrete, sésamo!», compro la figurilla del conde Romilly. La llevo a un artesano para desmontarla: dentro están un testamento y una llave ornamentada. Leo el documento.\n\nVoy al castillo de Arnskrone y vigilo al leshen y los lobos de las ruinas. Desciendo por la torre circular hasta el sótano. Abro con Aard el acceso de la izquierda, hacia el norte, despejo los espectros y busco el cofre entre las celdas. La biblioteca de la otra puerta corresponde a otra búsqueda de Romilly."
+    "texto": "Un artesano desmonta la figurilla de Romilly y descubre una pista dentro. Geralt va a las ruinas de Arnskrone y baja al sótano de la torre circular."
   },
   {
     "origen": 751,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nAl norte de Yantra entro en la cueva de Bloodrot Pit. Tras eliminar a los aracnomorfos de la entrada registro el cadáver que yace cerca de la boca de la cueva. Recojo la carta amarillenta y la llave doblada; leo la carta.\n\nAvanzo hasta la cámara del fondo, donde espera un aracnomorfo mayor. Tras vencerlo examino el extremo oriental con los sentidos: junto a una pala encuentro el cofre medio enterrado y lo abro con la llave.\n\nPuedo hacer esta búsqueda durante la expedición en busca de jade del encantador, pero no depende de terminar aquel encargo."
+    "texto": "En Bloodrot Pit, Geralt encuentra una pista en un cadáver. Avanza hasta la cámara del fondo, derrota al aracnomorfo y registra su extremo oriental."
   },
   {
     "origen": 752,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nHablo con el mercader ofiri del Molino de Arriba sobre el equipo de su tierra y acepto recuperar los diagramas robados. Investigo el ataque a la caravana y sigo las huellas, la sangre y el rastro que conduce a una trampilla.\n\nEn el escondite de los caballeros caídos recupero un diagrama y las órdenes que señalan otros tres campamentos. Registro el de poniente de Erde; la casa al nordeste de la Cabaña aislada, al noroeste de la finca Garin; y el del castillo de Zuetzer, en la gran tienda. Reúno los cuatro diagramas sin traducir.\n\nRegreso con el mercader, le entrego los documentos y espero un día para recoger sus traducciones. conservo cada diagrama: ninguno de los cuatro sustituye a los demás."
+    "texto": "Un mercader de Ofir pide a Geralt que recupere unos diagramas robados. Geralt encuentra el primero y unas órdenes que le indican qué otros campamentos registrar."
   },
   {
     "origen": 753,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nBusco la atalaya de Vikk, al nordeste de Est Tayiar. Entre las ruinas encuentro el cadáver que conserva el cuaderno de Nicolas Vogel y una llave de cofre. Leo el cuaderno antes de ascender.\n\nLas arpías han ocupado la torre. Las elimino para poder trepar por los pisos derruidos sin que me arrojen al vacío. Subo hasta la parte más alta y abro el cofre con la llave. reconozco cada tramo de escalera y cada saliente antes de saltar al siguiente."
+    "texto": "El cuaderno de un cadáver guía a Geralt por la atalaya de Vikk. Se enfrenta a las arpías y trepa entre los pisos derruidos hasta localizar el botín."
   },
   {
     "origen": 754,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nJunto al indicador del castillo de Arnskrone registro un cadáver con una llave y la segunda parte de un diario. Leo el escrito para seguir el rastro del conde.\n\nEntre las ruinas desciendo al sótano de la torre. La puerta que queda de frente, hacia el este, conduce a la biblioteca. Uso la llave y busco el cofre tras la mesa. La primera parte del diario amplía la historia, pero la pista que inicia esta búsqueda está en el cadáver exterior.\n\nNo confundo esta biblioteca con las celdas de «Un oscuro legado»: las dos búsquedas comparten castillo."
+    "texto": "Geralt recoge una llave y parte de un diario cerca de Arnskrone. Baja a la torre y busca en la biblioteca el escondite del conde."
   },
   {
     "origen": 755,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nAl norte de Heddel exploro Stacheier, donde los necrófagos han ocupado el pequeño asentamiento. Tras despejarlo busco el cadáver de Knut Kreutzman cerca de la balista de la colina. Recojo su diario y la llave corriente; leo el diario.\n\nCruzo el arroyo hacia el nordeste, en dirección a las ruinas de Arnskrone. Me enfrento al archigrifo que ocupa el lugar y examino la casa derruida con la chimenea de piedra. La trampilla del umbral baja a un pequeño sótano.\n\nAbro allí el cofre con la llave. las notas de Knut conducen al tesoro; no necesito esperar a que otra partida de cazadores despeje el nido."
+    "texto": "Geralt encuentra una pista en Stacheier y cruza el arroyo hacia Arnskrone. Tras lidiar con el archigrifo de las ruinas, busca la herencia."
   },
   {
     "origen": 756,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nEn la costa al norte de Novigrado, cerca del naufragio ofiri, encuentro una cabaña. Aparto con Aard los barriles que ocultan la trampilla y desciendo al sótano.\n\nRegistro el cadáver para recoger una carta escrita con sangre y una llave oxidada. Leo la carta y busco el tesoro al sudoeste, bajo el agua. El cofre está junto a una barca hundida. vuelvo a la superficie después de localizarlo si necesito aire antes de abrirlo."
+    "texto": "Geralt encuentra una carta ensangrentada y una llave oxidada en una cabaña de la costa. El escrito orienta la búsqueda hacia el sudeste."
   },
   {
     "origen": 757,
-    "texto": "Hearts of Stone. Novigrado y Oxenfurt.\n\nEn Mohrin despejo el campamento de los caballeros caídos y subo a la torre de vigilancia de madera. Registro el cadáver de la plataforma: conservo una carta ensangrentada y una llave.\n\nLeo el informe y viajo hacia el estanque señalado al sur, cerca de la residencia Moldavie. Busco el pequeño embarcadero y me sumerjo bajo él para localizar el cofre del espía. Uso la llave y recojo el contenido. una torre vigila los caminos, pero un buen escondite puede quedar lejos de ella."
+    "texto": "En Mohrin, Geralt encuentra un informe en una torre de vigilancia. La pista conduce a un estanque junto a la residencia Moldavie."
   },
   {
     "origen": 357,
@@ -1637,55 +1637,55 @@
   },
   {
     "origen": 759,
-    "texto": "Blood and Wine. Toussaint.\n\nEn la orilla junto al cementerio de Beauclair registro el cadáver tras eliminar a los ahogados. Recojo la carta empapada y la llave ornamentada, y leo el escrito. También puedo encontrar la primera pista en el saco de los ladrones de las catacumbas.\n\nEntro en el cementerio y desciendo a las catacumbas. Tras la puerta avanzo por el corredor curvo hasta la cámara grande y giro a la izquierda. Elimino a los ladrones y busco el cofre en el hueco del nordeste. Conservo la llave del cadáver de la orilla hasta abrirlo."
+    "texto": "Una carta empapada recogida junto al cementerio de Beauclair dirige a Geralt a las catacumbas. Desciende por el corredor hasta la cámara donde está el botín."
   },
   {
     "origen": 760,
-    "texto": "Blood and Wine. Toussaint.\n\nAl sur de la posada de la Salamandra de Plata busco el barco hundido junto a la ribera. Registro los restos del capitán para recoger su diario y una llave. Leo el documento.\n\nMe sumerjo por la entrada de la cueva próxima al pecio y salgo a respirar en la cámara interior. Allí me enfrento a un shaelmaar. Tras derrotarlo, trepo a la repisa del sector sudeste y sigo el pequeño túnel elevado. El cofre del fondo se abre con la llave. antes de registrar la cámara asegúrate de que la bestia ha dejado de ser una amenaza."
+    "texto": "Geralt recoge un diario y una llave de los restos del capitán de un pecio. Bucea hasta una cueva, derrota al shaelmaar y abre el cofre al fondo de un pasadizo elevado."
   },
   {
     "origen": 761,
-    "texto": "Blood and Wine. Toussaint.\n\nAl este de Fox Hollow y al norte de Castel Ravello busco el puente del camino boscoso. Cerca de él, entre la hierba, unos barghests rondan el cadáver de Alistair Carnarvon. Los elimino y recojo su diario y la llave.\n\nLeo el escrito y avanzo hacia el norte, al campamento de excavación próximo a las ruinas élficas. Los arquespores han ocupado el lugar. Tras vencerlos, localizo bajo el toldo el cofre ornamentado y empleo la llave. examino los recipientes después de despejar el campamento."
+    "texto": "Una nota hallada junto a un puente boscoso lleva a Geralt a un campamento de excavación. Se abre paso entre las arquesporas y registra el lugar."
   },
   {
     "origen": 762,
-    "texto": "Blood and Wine. Toussaint.\n\nAl este y algo al norte del viñedo Coronata despejo el campamento de bandidos. Registro el cofre junto al carro y los barriles para recoger un informe sin terminar y la llave de un cofre de viaje. Leo el informe.\n\nDesciendo hacia la orilla, al este, donde otros bandidos registran un carro encallado. Tras eliminarlos, busco el cofre bajo el agua, detrás del vehículo, y uso la llave. sigo la pista hasta el carro: el primer cofre guarda el documento, no el destino de la búsqueda."
+    "texto": "Geralt encuentra una pista en un campamento de bandidos cerca de Coronata. Baja hasta la orilla y recupera el botín que buscan otros bandidos junto a un carro encallado."
   },
   {
     "origen": 763,
-    "texto": "Blood and Wine. Toussaint.\n\nEntre el molino del conde de la Croix y Flovive encuentro un pequeño campamento junto al agua. Elimino a los ahogados y registro el cadáver para recoger una carta dirigida a Pascal Pélissier y una llave pequeña.\n\nLeo la carta y busco al sur los restos de un barco que sobresalen de la superficie. Me sumerjo bajo el casco y localizo el cofre en la sección rota. Mantengo la ballesta preparada contra los ahogados. uso los sentidos de brujo para separar el cofre de las maderas del naufragio."
+    "texto": "Un escrito hallado junto al agua cerca de Flovive lleva a Geralt a un barco hundido al sur del campamento. El cofre está bajo el casco."
   },
   {
     "origen": 764,
-    "texto": "Blood and Wine. Toussaint.\n\nEn las ruinas de la prisión de Bastoy encuentro a una mujer encapuchada que revela ser una alpa. La derroto antes de registrar el cuerpo que vigilaba. Recojo el diario de un empleado y una llave vieja.\n\nLeo el diario y busco entre los muros derruidos del sector sudeste. Junto a las cajas hay un pequeño cofre sobre los escombros. La llave lo abre. esta búsqueda pertenece a las ruinas de Bastoy; no necesito entrar como recluso en la prisión de Beauclair."
+    "texto": "Geralt derrota a un alp en la prisión en ruinas y encuentra un diario. La pista lo lleva a un pequeño cofre entre los escombros del sector sudeste."
   },
   {
     "origen": 765,
-    "texto": "Blood and Wine. Toussaint.\n\nAl sur de las ruinas de Astre, junto a una casa del bosque, elimino a la aparición que ronda el jardín. Registro los restos de François en el árbol para recoger el diario de un hombre desesperado.\n\nLeo sus páginas y cruzo el prado hacia la finca Cutterin, al nordeste. Despejo las apariciones del viñedo y busco la estatua del extremo sudoeste. Las joyas están enterradas en la tierra, delante de las piedras. aquí no busco un cofre: examino el escondite del suelo."
+    "texto": "El diario de François guía a Geralt a la finca Cutterin. Tras derrotar a las apariciones, desentierra las joyas frente a la estatua del viñedo."
   },
   {
     "origen": 766,
-    "texto": "Blood and Wine. Toussaint.\n\nEn el anfiteatro de Seidhe Llygad registro a la actriz muerta y recojo su diario y el vino Vis la Crac. Leo el diario y examino las huellas con mis sentidos de brujo.\n\nPara completar la escena enciendo las cinco velas siguiendo el recorrido de la actriz, desde la primera situada junto al cadáver. Después coloco el vino entre los consumibles y lo bebo. Derroto al fantasma del anfiteatro y registro sus restos para recoger el colgante con forma de llave.\n\nEn el extremo sur salto los pilares caídos y bajo a la reja. Uso el colgante para abrirla y registro el pequeño cofre del interior. respeta el orden de las huellas al encender las velas."
+    "texto": "Geralt sigue las huellas de la actriz y enciende las cinco velas del anfiteatro en el orden de su recorrido. Bebe el vino, derrota al espectro y usa su colgante para abrir la reja del tesoro."
   },
   {
     "origen": 767,
-    "texto": "Blood and Wine. Toussaint.\n\nAl oeste de Tesham Mutna, al sur de la finca Hortense, entro en el taller de tonelería abandonado. Elimino a los bandidos y registro el pequeño saco para recoger sus órdenes y la llave del jardinero.\n\nLeo la carta y busco el cofre dentro del mismo recinto. Está oculto tras los barriles próximos al montón de leña y al brasero. Aparto los obstáculos y lo abro con la llave. el diario que conserve el cofre me permitirá conocer mejor lo ocurrido en este taller."
+    "texto": "Una carta del taller de tonelería abandonado señala el escondite dentro del recinto. Geralt aparta los barriles junto al montón de leña y recupera el cofre."
   },
   {
     "origen": 768,
-    "texto": "Blood and Wine. Toussaint.\n\nEn el exterior de la isla de la prisión de Toussaint encuentro un esqueleto bajo un árbol. Recojo y leo el diario del escapista.\n\nBusco el túnel inundado del sector noroeste de la prisión y me sumerjo hasta el cadáver que conserva una llave ornamentada. Salgo a respirar antes de continuar la búsqueda al sur, en las ruinas élficas sumergidas.\n\nEntro por el gran arco de la estructura meridional, desciendo a la cámara inundada y busco el cofre que requiere la llave. preparo cada inmersión y vigilo el aire: encontrar una salida en la oscuridad lleva más tiempo que entrar."
+    "texto": "El diario de un preso guía a Geralt a un túnel inundado bajo la prisión. Recupera la llave ornamentada de un cadáver y la usa para abrir un cofre en las ruinas élficas sumergidas."
   },
   {
     "origen": 769,
-    "texto": "Blood and Wine. Toussaint.\n\nEn la finca abandonada de Casteldaccia derroto al caballero espectral. Registro el cadáver junto al pozo y leo las notas de un vándalo de la hansa de Filibert.\n\nCruzo el patio y entro en la casa de Macrinus. Subo por la escalerilla hasta el altillo y examino el candelabro sospechoso junto al mueble. Al accionarlo se descubre el escondite. Registro el cofre y recojo su contenido. los sentidos de brujo sirven también para distinguir un mecanismo entre los objetos de una habitación."
+    "texto": "Geralt elimina a un caballero espectral y encuentra unas notas junto al pozo de Casteldaccia. En la casa de Macrinus, examina el candelabro del altillo para descubrir el escondite."
   },
   {
     "origen": 770,
-    "texto": "Blood and Wine. Toussaint.\n\nAl sudeste de Casteldaccia, al este de la prisión de Toussaint, encuentro un campamento. Puede estar ocupado por bandidos o por ahogados, según lo ocurrido con la hansa cercana. Despejo el lugar y recojo las órdenes manchadas y una llave.\n\nLeo el documento y me dirijo al agua, hacia el oeste. Bajo la superficie busco el barco partido entre la vegetación. Localizo el cofre con mis sentidos de brujo y lo abro con la llave. registro el campamento y el botín de los enemigos para no dejar atrás la pista."
+    "texto": "Un documento hallado cerca de Casteldaccia señala un barco partido bajo el agua. Geralt se sumerge al oeste del campamento y recupera el botín."
   },
   {
     "origen": 771,
-    "texto": "Blood and Wine. Toussaint.\n\nEn la casa de los Trastámara, durante «Pasar el trance» o después, recojo la llave con forma de cuchara de una mesa y leo su nota.\n\nVisito El Faisán en Beauclair y pregunto a la posadera por la cuchara. En la bodega busco el recetario de Smigole Louis Serkis y leo sus últimas anotaciones. La pista conduce a las ruinas del templo Danamebi, al nordeste de la granja Basane.\n\nDesciendo por las escaleras de las ruinas y abro la puerta con la cuchara. Registro el cofre del estudio de Gor’Thon. conservo esta llave aunque parezca un cubierto corriente; es la que permite entrar."
+    "texto": "Geralt encuentra una llave con forma de cuchara en la casa de los Trastámara. Un recetario de El Faisán lo guía hasta las ruinas de Danamebi, donde la cuchara abre el estudio de Gor’Thon."
   },
   {
     "origen": 409,
