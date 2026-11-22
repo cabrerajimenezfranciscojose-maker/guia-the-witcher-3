@@ -1973,15 +1973,15 @@
   },
   {
     "origen": 492,
-    "texto": "Grifo. Depredador alado que ataca con el pico y las garras.\nAceite: para híbridos. Señales: Aard.\n\nOpinicus. Archigrifo que anida en el bosque de Oxenfurt.\nAceite: para híbridos. Señales: Aard.\n\nArchigrifo. Variante del grifo que también escupe ácido.\nAceite: para híbridos. Señales: Aard."
+    "texto": "Grifo. Depredador alado que alterna ataques en picado con golpes de pico y garras en tierra. En Huerto Blanco, Geralt y Vesemir preparan un cebo y usan la ballesta para hacerlo bajar.\nAceite: para híbridos. Señales: Aard.\n\nOpinicus. Archigrifo que mata a dos hombres de Hans de Cidaris. Geralt sigue el rastro hasta su nido en el bosque de Oxenfurt y espera a que regrese de noche.\nAceite: para híbridos. Señales: Aard.\n\nArchigrifo. Variante del grifo que escupe ácido además de atacar con el pico y las garras. Yoana pide a Geralt el ácido de uno para preparar su armadura.\nAceite: para híbridos. Señales: Aard."
   },
   {
     "origen": 493,
-    "texto": "Erynia. Pariente de la arpía que ataca en picado. Cuando forma parte de una bandada, puede lanzarse sobre Geralt mientras los demás híbridos lo distraen.\nAceite: para híbridos. Señales: Aard.\n\nArpía. Híbrido que suele acosar a sus presas en bandada.\nAceite: para híbridos. Señales: Aard.\n\nMelusina. Ekhidna de las cuevas de Spikeroog que se lleva al prometido de Britt. La búsqueda de Nils conduce hasta su guarida.\nAceite: para híbridos. Señales: Aard, Igni.\n\nSirena. Híbrido marino que ataca tanto a navegantes como a nadadores.\nAceite: para híbridos. Señales: Aard, Igni.\n\nEkhidna. Híbrido marino emparentado con la sirena, capaz de atacar en picado.\nAceite: para híbridos. Señales: Aard e Igni."
+    "texto": "Erynia. Pariente de la arpía que ataca en picado. Cuando forma parte de una bandada, puede lanzarse sobre Geralt mientras los demás híbridos lo distraen.\nAceite: para híbridos. Señales: Aard.\n\nArpía. Híbrido alado que suele atacar en bandada. Se abalanza sobre la presa desde el aire y puede caer al suelo con Aard o un disparo de ballesta.\nAceite: para híbridos. Señales: Aard.\n\nMelusina. Ekhidna de las cuevas de Spikeroog que se lleva al prometido de Britt. La búsqueda de Nils conduce hasta su guarida.\nAceite: para híbridos. Señales: Aard, Igni.\n\nSirena. Híbrido marino que hostiga las embarcaciones de Skellige y persigue a los nadadores. Geralt puede recurrir a la ballesta si el encuentro continúa bajo el agua.\nAceite: para híbridos. Señales: Aard, Igni.\n\nEkhidna. Híbrido marino emparentado con la sirena, capaz de atacar en picado.\nAceite: para híbridos. Señales: Aard e Igni."
   },
   {
     "origen": 494,
-    "texto": "Salma. Súcubo de Novigrado investigada por la muerte de varios guardias.\nAceite: para híbridos. Señal defensiva: Quen.\n\nSúcubo. Híbrido capaz de hablar y de atacar con fuego si se le enfrenta.\nAceite: para híbridos. Señal defensiva: Quen."
+    "texto": "Salma. Súcubo a la que Geralt localiza siguiendo huellas de pezuñas en Novigrado. Tras escuchar su versión de la muerte de unos guardias, puede exigirle que abandone la ciudad o enfrentarse a ella.\nAceite: para híbridos. Señal defensiva: Quen.\n\nSúcubo. Híbrido capaz de hablar y de atacar con fuego si se le enfrenta.\nAceite: para híbridos. Señal defensiva: Quen."
   },
   {
     "origen": 495,
@@ -2065,19 +2065,19 @@
   },
   {
     "origen": 515,
-    "texto": "Bestia de Beauclair. Nombre dado durante la investigación al vampiro responsable de los asesinatos.\nAceite: sin aceite consignado. Señales: ninguna consignada."
+    "texto": "Bestia de Beauclair. Nombre que se da al responsable de los asesinatos investigados por Geralt. Cuando Regis interviene tras la persecución por Beauclair, identifica al vampiro superior Dettlaff.\nAceite: sin aceite consignado. Señales: ninguna consignada."
   },
   {
     "origen": 516,
-    "texto": "Ekimmara. Vampiro que se abalanza sobre su presa y puede regenerarse.\nAceite: para vampiros. Señales: Igni.\n\nGael. Katakan de Oxenfurt que se alimenta de bebedores. Geralt se emborracha para atraerlo y lo sigue hasta su cubil.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nKatakan. Vampiro que puede desvanecerse para cambiar de posición.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nSarasti. Ekimmara que se oculta bajo Senderos. Los rastros de sangre y los cadáveres de la aldea conducen a los túneles donde se refugia.\nAceite: para vampiros. Señales: Igni."
+    "texto": "Ekimmara. Vampiro que se abalanza sobre su presa y puede regenerarse.\nAceite: para vampiros. Señales: Igni.\n\nGael. Katakan de Oxenfurt que se alimenta de bebedores. Geralt se emborracha para atraerlo y lo sigue hasta su cubil.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nKatakan. Vampiro capaz de ocultarse y cambiar de posición antes de atacar de nuevo. En las alcantarillas de Novigrado, uno bloquea la ruta por la que Geralt intenta evacuar a los magos.\nAceite: para vampiros. Señales: Igni, Yrden.\n\nSarasti. Ekimmara que se oculta bajo Senderos. Los rastros de sangre y los cadáveres de la aldea conducen a los túneles donde se refugia.\nAceite: para vampiros. Señales: Igni."
   },
   {
     "origen": 517,
-    "texto": "Garkain alfa. Vampiro poderoso que combina ataques físicos y perturbaciones mentales.\nAceite: para vampiros. Señales: ninguna consignada.\n\nAlp. Vampiro veloz que alterna apariciones con gritos.\nAceite: para vampiros. Señales: Yrden.\n\nBruxa. Vampiro rápido capaz de ocultarse y atacar con un chillido.\nAceite: para vampiros. Señales: Yrden.\n\nFleder. Vampiro robusto que acorta distancias con grandes saltos.\nAceite: para vampiros. Señales: ninguna consignada.\n\nGarkain. Vampiro de Toussaint que puede aturdir a su presa antes de saltar.\nAceite: para vampiros. Señales: ninguna consignada.\n\nProtofleder. Variante de fleder que golpea con gran fuerza a corta distancia.\nAceite: para vampiros. Señales: ninguna consignada.\n\nBruxa de Corvo Bianco. Bruxa que Geralt encuentra en la bodega de Corvo Bianco. Su ocultación y sus chillidos la distinguen de los necrófagos que suelen acechar a los muertos.\nAceite: para vampiros. Señales: Yrden."
+    "texto": "Garkain alfa. Vampiro poderoso que combina ataques físicos y perturbaciones mentales.\nAceite: para vampiros. Señales: ninguna consignada.\n\nAlp. Vampiro veloz que alterna apariciones con gritos.\nAceite: para vampiros. Señales: Yrden.\n\nBruxa. Vampiro rápido capaz de ocultarse y atacar con un chillido que obliga a Geralt a mantener la distancia. Yrden ayuda a limitar su movilidad.\nAceite: para vampiros. Señales: Yrden.\n\nFleder. Vampiro robusto que acorta distancias con grandes saltos.\nAceite: para vampiros. Señales: ninguna consignada.\n\nGarkain. Vampiro de Toussaint que puede aturdir a su presa antes de saltar.\nAceite: para vampiros. Señales: ninguna consignada.\n\nProtofleder. Variante robusta del fleder. Acorta la distancia al saltar y encadena golpes fuertes cuando alcanza a su presa.\nAceite: para vampiros. Señales: ninguna consignada.\n\nBruxa de Corvo Bianco. Bruxa que Geralt encuentra en la bodega de Corvo Bianco. Su ocultación y sus chillidos la distinguen de los necrófagos que suelen acechar a los muertos.\nAceite: para vampiros. Señales: Yrden."
   },
   {
     "origen": 518,
-    "texto": "Dettlaff van der Eretein. Vampiro superior capaz de adoptar una forma alada. En la última fase del combate de Tesham Mutna, tres columnas de carne sostienen su capullo.\nAceite: para vampiros. Señal defensiva: Quen.\n\nVampiro superior. Vampiro inteligente que adopta forma humana y posee una regeneración excepcional.\nAceite: para vampiros. Señales: Igni."
+    "texto": "Dettlaff van der Eretein. Vampiro superior capaz de adoptar una forma alada. En la última fase del combate de Tesham Mutna, tres columnas de carne sostienen su capullo.\nAceite: para vampiros. Señal defensiva: Quen.\n\nVampiro superior. Vampiro inteligente que puede adoptar forma humana y se regenera incluso tras heridas extremas. En Tesham Mutna, Regis interviene para impedir que Dettlaff vuelva a regenerarse.\nAceite: para vampiros. Señales: Igni."
   },
   {
     "origen": 519,
