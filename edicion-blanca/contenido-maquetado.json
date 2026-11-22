@@ -1049,11 +1049,11 @@
   },
   {
     "origen": 284,
-    "texto": "Geralt deposita Brokvar junto a los restos del hermano de Udalryk. Al descubrir que un hym se alimenta de la culpa del jarl, puede confiar en el engaño que prepara Cerys."
+    "texto": "Geralt deja Brokvar junto a los restos del hermano de Udalryk y descubre que un hym se alimenta de la culpa del jarl. Si sigue el plan de Cerys, ella le pide que ponga al bebé en el horno. El niño sale ileso por detrás y el hym abandona al jarl al descubrir el engaño."
   },
   {
     "origen": 285,
-    "texto": "Si Geralt decide combatir al hym, prepara la casa con antorchas y hace que Udalryk entre. Cuando el espectro aparece, lo persigue al sótano y lo derrota."
+    "texto": "Si Geralt decide combatir al hym, coloca cuatro antorchas en la casa y hace entrar a Udalryk. Persigue al espectro hasta el sótano y lo derrota. Al volver, Udalryk ya no oye las voces."
   },
   {
     "origen": 286,
@@ -1193,7 +1193,7 @@
   },
   {
     "origen": 320,
-    "texto": "Simun reclama el favor que Geralt le debe y le pide que mate a Volund. Geralt escucha a ambos y decide a quién apoya."
+    "texto": "Simun pide a Geralt que mate a Volund para saldar su deuda. Volund acusa a Simun de haber asesinado a su hermano. Si Geralt cumple la promesa, se enfrenta a Volund. Si se niega, Simun lo ataca."
   },
   {
     "origen": 321,
@@ -1233,7 +1233,7 @@
   },
   {
     "origen": 330,
-    "texto": "Geralt descubre que un leshen ancestral acecha Fayrlund. Harald propone apaciguarlo con un rito y Sven quiere matarlo."
+    "texto": "En Fayrlund, Geralt descubre que la criatura es un leshen ancestral. Con Harald puede apaciguarlo ofreciendo cinco corazones de lobo y decidir después si lo defiende de Sven. Si ayuda a Sven, identifica a Hilde como la persona marcada, pide su destierro, destruye tres tótems y abate al leshen. Al regresar, descubre que Sven ha matado a Harald y a los ancianos."
   },
   {
     "origen": 331,
@@ -1437,7 +1437,7 @@
   },
   {
     "origen": 359,
-    "texto": "Marlene empieza a recuperarse en Corvo Bianco. Geralt habla con ella y puede ofrecerle un hogar en la finca o animarla a empezar otra vida en la ciudad."
+    "texto": "Marlene se recupera en Corvo Bianco. Si Geralt le ofrece quedarse, ella acepta trabajar como cocinera y le cuenta dónde dejó sus pertenencias. Geralt puede recuperarlas en un barril del sótano de los Trastámara. Si la anima a instalarse en la ciudad, Marlene abandona la finca."
   },
   {
     "origen": 360,
@@ -1469,7 +1469,7 @@
   },
   {
     "origen": 367,
-    "texto": "Geralt retira una urna según el acuerdo que haya hecho con Louis o Margot. Busca un lugar para las cenizas y vuelve a hablar con el espíritu que queda."
+    "texto": "Geralt lleva las cenizas de Louis a la cámara de los aficionados al gwynt o las de Margot a la tumba de su madre. Si ayuda a Margot, ella le dice dónde enterró las cartas de Louis. Separadas las urnas, Geralt informa a Charles Lanzano y cobra por el encargo."
   },
   {
     "origen": 368,
@@ -1493,7 +1493,7 @@
   },
   {
     "origen": 373,
-    "texto": "Geralt prepara un rito con las hogueras y los objetos necesarios para liberar a Daphne. La forma en que trate a la bruja y conduzca el rito determina el desenlace."
+    "texto": "Geralt recupera el pañuelo y el hueso de Gareth y enciende las cuatro hogueras. Con esos restos, el rito libera a Daphne. Si los omite, Daphne aparece como un espectro hostil. Si Geralt amenaza a la bruja, deberá combatirla y luego encontrará a Jacob muerto y a su perro poseído."
   },
   {
     "origen": 374,
@@ -1529,7 +1529,7 @@
   },
   {
     "origen": 382,
-    "texto": "Geralt prepara el rito para liberar a Vivienne. Puede usar un huevo de oropéndola o permitir que Guillaume acepte la maldición."
+    "texto": "En el claro, Geralt puede usar un huevo de oropéndola para liberar a Vivienne, aunque su vida podría quedar reducida a siete años. Si Guillaume conoce el secreto y se ofrece a cargar con la maldición, el rito también libera a Vivienne y ambos permanecen juntos."
   },
   {
     "origen": 383,
@@ -1609,7 +1609,7 @@
   },
   {
     "origen": 402,
-    "texto": "Si Geralt ayuda a los cazadores, se enfrenta a Yocasta y cobra su parte tras abatirla. También puede proteger al basilisco y dejarlo con vida."
+    "texto": "Si Geralt ayuda a los Saqueadores, abate a Yocasta y recibe su parte de la paga. Si perdona al basilisco, Borhis compensa a los cazadores. Geralt también puede pedir que se instalen puestos de vigilancia para advertir a los viajeros."
   },
   {
     "origen": 403,
