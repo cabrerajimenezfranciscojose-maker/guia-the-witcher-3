@@ -381,7 +381,7 @@
   },
   {
     "origen": 132,
-    "texto": "En la cámara, el organizador revela que es Ewald Borsodi, hermano de Horst. Geralt toma partido durante la disputa y se hace con el cofre de Maximilian Borsodi."
+    "texto": "En la cámara acorazada, el organizador revela que es Ewald Borsodi. Geralt toma partido entre Ewald y Horst. Tras el enfrentamiento, puede negociar para llevarse el cofre de Maximilian o insistir en quedarse también con los documentos."
   },
   {
     "origen": 133,
@@ -397,7 +397,7 @@
   },
   {
     "origen": 136,
-    "texto": "Geralt derrota al mayor temor de Iris, encarnado por varias sombras de Olgierd. El espíritu le permite decidir qué hacer con la rosa."
+    "texto": "Geralt vence a las sombras que encarnan el mayor temor de Iris. Si se lleva la rosa, Iris abandona el mundo pintado y el gato y el perro quedan libres. Si la deja, puede llevarse un fragmento del cuadro con la imagen de Iris y la flor."
   },
   {
     "origen": 137,
@@ -405,7 +405,7 @@
   },
   {
     "origen": 139,
-    "texto": "Geralt se reúne con Olgierd en el templo y le entrega la prueba de que cumplió su deseo. O’Dimm aparece para reclamar la deuda."
+    "texto": "Geralt se reúne con Olgierd en el templo de Lilvani y le entrega la rosa de Iris o el fragmento del cuadro. O’Dimm aparece para cobrar la deuda. Si Geralt investigó el pacto con Shani y el profesor Shakeslock, puede desafiarlo para salvar a Olgierd."
   },
   {
     "origen": 140,
@@ -413,7 +413,7 @@
   },
   {
     "origen": 141,
-    "texto": "Si Geralt desafía a O’Dimm, debe resolver su acertijo a contrarreloj. Encuentra el reflejo en una fuente y salva a Olgierd."
+    "texto": "Geralt atraviesa el mundo de O’Dimm a contrarreloj. Los espejos se rompen al acercarse, así que usa Aard para liberar el agua que llena la fuente. El reflejo resuelve el acertijo, la marca desaparece y Olgierd le entrega su espada Iris."
   },
   {
     "origen": 142,
@@ -489,7 +489,7 @@
   },
   {
     "origen": 162,
-    "texto": "Los vampiros invaden Beauclair. Regis pone a salvo a Anna Henrietta y Geralt se abre paso entre los atacantes."
+    "texto": "Los vampiros invaden Beauclair y Regis pone a salvo a Anna Henrietta. Geralt combate a los atacantes y decide si busca a Syanna en el País de las Mil Fábulas o pide a Orianna que le abra el camino al Anciano Oculto."
   },
   {
     "origen": 163,
@@ -505,7 +505,7 @@
   },
   {
     "origen": 167,
-    "texto": "Geralt y Syanna recorren el mundo de los cuentos para reunir las tres habichuelas que abren la salida."
+    "texto": "Geralt y Syanna consiguen las tres habichuelas del Lobo Feroz, los tres cerditos y la torre de Rapunzel. También pueden comprarle a la vendedora de pedernal el lazo de Syanna o ganárselo al gwynt."
   },
   {
     "origen": 168,
@@ -529,15 +529,15 @@
   },
   {
     "origen": 174,
-    "texto": "Geralt y Regis se reúnen con Dettlaff en Tesham Mutna. Si Syanna está presente, el vampiro intenta matarla y el lazo encantado puede salvarla."
+    "texto": "En Tesham Mutna, Dettlaff intenta matar a Syanna si ella está presente. El lazo la protege. Si Syanna muere, Geralt puede dejar marchar al vampiro o combatirlo. En ambos casos lo encarcelan por la muerte de Syanna."
   },
   {
     "origen": 175,
-    "texto": "Si Geralt combate contra Dettlaff, lo derrota al superar sus formas sucesivas. Regis interviene para acabar con él."
+    "texto": "Dettlaff cambia de forma durante el combate. En la última fase, Geralt destruye las tres columnas de carne que alimentan el capullo mientras esquiva a la figura que lo persigue. Tras derrotarlo, Regis impide que se regenere."
   },
   {
     "origen": 176,
-    "texto": "Anna Henrietta prepara una ceremonia en honor a Geralt. Regis y Geralt investigan quién era la quinta persona marcada para morir."
+    "texto": "Mientras se prepara la ceremonia en Beauclair, Geralt y Regis preguntan al limpiabotas por las cartas de Dettlaff. Siguen la pista hasta el refugio de los mendigos y encuentran una carta que identifica a Anna Henrietta como la quinta víctima."
   },
   {
     "origen": 177,
@@ -545,7 +545,7 @@
   },
   {
     "origen": 178,
-    "texto": "Anna Henrietta entrega a Geralt la Orden de Vitis Vinifera. En la audiencia posterior, las hermanas pueden reconciliarse o morir."
+    "texto": "Anna Henrietta concede a Geralt la Orden de Vitis Vinifera. En la audiencia, una respuesta comprensiva permite que las hermanas se abracen y sobrevivan si Geralt ya ha preparado la reconciliación. Si no se dan esas condiciones, Syanna mata a Anna y Damien dispara contra Syanna."
   },
   {
     "origen": 179,
@@ -561,7 +561,7 @@
   },
   {
     "origen": 182,
-    "texto": "Geralt vuelve a Corvo Bianco. Allí lo recibe una visita que depende de sus relaciones y del destino de Ciri."
+    "texto": "Barnabas anuncia que alguien espera a Geralt en Corvo Bianco. La visita puede ser de Yennefer, Triss, Ciri o Jaskier, según la partida. Si Blood and Wine se inició como aventura independiente, llega Jaskier."
   },
   {
     "origen": 183,
