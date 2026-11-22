@@ -1989,15 +1989,15 @@
   },
   {
     "origen": 496,
-    "texto": "Arachas. Insectoide voluminoso que ataca con sus patas delanteras.\nAceite: para insectoides. Señales: ninguna consignada.\n\nAracnomorfo. Depredador veloz que se retira y vuelve a atacar desde otro ángulo.\nAceite: para insectoides. Señales: Aard, Axii.\n\nArachas acorazado. Variante protegida por un caparazón grueso.\nAceite: para insectoides. Señales: ninguna consignada.\n\nHarrisi. Arachas que ocupa la mina donde desapareció Mikel. Sus huevos están repartidos por la gruta y las crías pueden sumarse al combate.\nAceite: para insectoides. Señales: ninguna consignada.\n\nArachas venenoso. Variante que expulsa veneno y deja nubes tóxicas.\nAceite: para insectoides. Señales: ninguna consignada."
+    "texto": "Arachas. Insectoide voluminoso que ataca con sus patas delanteras.\nAceite: para insectoides. Señales: ninguna consignada.\n\nAracnomorfo. Insectoide rápido que se aparta antes de volver a atacar desde otro ángulo. Se encuentra, entre otros lugares, en la cueva de Bloodrot Pit y en Chuchote.\nAceite: para insectoides. Señales: Aard, Axii.\n\nArachas acorazado. Variante del arachas con un caparazón grueso. Su armadura lo protege de los golpes frontales y obliga a buscar una abertura para atacar.\nAceite: para insectoides. Señales: ninguna consignada.\n\nHarrisi. Arachas que ocupa la mina donde desapareció Mikel. Sus huevos están repartidos por la gruta y las crías pueden sumarse al combate.\nAceite: para insectoides. Señales: ninguna consignada.\n\nArachas venenoso. Variante del arachas que expulsa veneno y deja nubes tóxicas. Uno ocupa la cámara interior de la cueva costera de Harviken, junto con varios endriagos.\nAceite: para insectoides. Señales: ninguna consignada."
   },
   {
     "origen": 497,
-    "texto": "Endriago zángano. Variante que mantiene la distancia y lanza proyectiles.\nAceite: para insectoides. Señales: ninguna consignada.\n\nEndriago guerrero. Defensor del grupo que golpea con su cola.\nAceite: para insectoides. Señales: ninguna consignada.\n\nEndriago obrero. Insectoide que busca alimento y suele aparecer acompañado.\nAceite: para insectoides. Señales: ninguna consignada.\n\nKikimora guerrera. Defensora de la colonia que acompaña a las obreras.\nAceite: para insectoides. Señales: Igni.\n\nKikimora obrera. Insectoide que busca alimento cerca de la colonia.\nAceite: para insectoides. Señales: Igni."
+    "texto": "Endriago zángano. Endriago que puede atacar a distancia lanzando proyectiles. El guerrero, en cambio, protege al grupo con golpes de cola a corta distancia.\nAceite: para insectoides. Señales: ninguna consignada.\n\nEndriago guerrero. Defensor del grupo que golpea con su cola.\nAceite: para insectoides. Señales: ninguna consignada.\n\nEndriago obrero. Insectoide que busca alimento y suele aparecer acompañado.\nAceite: para insectoides. Señales: ninguna consignada.\n\nKikimora guerrera. Defensora de la colonia que acompaña a las obreras.\nAceite: para insectoides. Señales: Igni.\n\nKikimora obrera. Insectoide que busca alimento cerca de la colonia.\nAceite: para insectoides. Señales: Igni."
   },
   {
     "origen": 498,
-    "texto": "Ciempiés gigante. Excava túneles y emerge cerca de su presa.\nAceite: para insectoides. Señales: Yrden.\n\nViuda pálida. Variante del ciempiés gigante de Toussaint. Se oculta bajo tierra y el círculo de Yrden ayuda a detenerla cuando emerge.\nAceite: para insectoides. Señales: Yrden."
+    "texto": "Ciempiés gigante. Insectoide de Toussaint que excava túneles y emerge cerca de su presa. Yrden puede detenerlo al salir del suelo y dar a Geralt una oportunidad para golpearlo.\nAceite: para insectoides. Señales: Yrden.\n\nViuda pálida. Variante del ciempiés gigante de Toussaint. Se oculta bajo tierra y el círculo de Yrden ayuda a detenerla cuando emerge.\nAceite: para insectoides. Señales: Yrden."
   },
   {
     "origen": 499,
@@ -2005,15 +2005,15 @@
   },
   {
     "origen": 500,
-    "texto": "Berserker. Guerrero capaz de adoptar la forma de un oso durante el combate.\nAceite: para malditos. Señales: Igni. Señal defensiva: Quen.\n\nUlfhedinn. Licántropo de Skellige emparentado con el hombre lobo.\nAceite: para malditos. Señales: Igni.\n\nHombre lobo. Humano maldito que ataca con garras y puede regenerar sus heridas.\nAceite: para malditos. Señales: Igni."
+    "texto": "Berserker. Guerrero capaz de tomar la forma de un oso. Tras el ataque al banquete de Kaer Trolde, la investigación revela el papel de la hidromiel adulterada y del hongo mardroeme.\nAceite: para malditos. Señales: Igni. Señal defensiva: Quen.\n\nUlfhedinn. Licántropo de Skellige emparentado con el hombre lobo. Morkvarg, el ulfhedinn del jardín de Freya, vuelve tras morir y sufre un hambre que no puede saciar.\nAceite: para malditos. Señales: Igni.\n\nHombre lobo. Humano convertido en licántropo. Ataca con las garras y puede regenerar sus heridas en combate. Niellen, en Velen, se transforma en el bosque cerca de Ramanegra.\nAceite: para malditos. Señales: Igni."
   },
   {
     "origen": 501,
-    "texto": "Malograda. Espíritu de un bebé sin sepultura que puede transformarse al agitarse.\nAceite: para malditos. Señales: Axii."
+    "texto": "Malograda. Criatura nacida de un bebé muerto al que no se le dio sepultura. Geralt puede calmarla con Axii mientras el Barón la lleva en brazos para enterrarla y convertirla en un espíritu protector del hogar.\nAceite: para malditos. Señales: Axii."
   },
   {
     "origen": 502,
-    "texto": "Arquespora. Planta maldita que escupe veneno y deja vainas explosivas.\nAceite: para malditos. Señales: Aard, Igni.\n\nPríncipe sapo. Príncipe de Ofir convertido en un sapo gigante y venenoso.\nAceite: para malditos. Señales: Yrden."
+    "texto": "Arquespora. Planta maldita que ataca con veneno. Puede desplazarse entre brotes y deja vainas que estallan. En Toussaint, varias infestan viñedos y lugares abandonados.\nAceite: para malditos. Señales: Aard, Igni.\n\nPríncipe sapo. Príncipe de Ofir maldito que toma la forma de un sapo gigante en las cloacas de Oxenfurt. Ataca con saltos y veneno y recupera su forma humana al morir.\nAceite: para malditos. Señales: Yrden."
   },
   {
     "origen": 503,
