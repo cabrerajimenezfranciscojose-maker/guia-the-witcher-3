@@ -38,8 +38,17 @@ def artwork(path, width, height):
     image.seek(0)
     return PDFImage(image, width=fitted.width / 1.5, height=fitted.height / 1.5)
 
+class GuideDocument(SimpleDocTemplate):
+    def afterFlowable(self, flowable):
+        bookmark = getattr(flowable, "guide_bookmark", None)
+        if bookmark is not None:
+            title, key, level = bookmark
+            self.canv.bookmarkPage(key)
+            self.canv.addOutlineEntry(title, key, level=level, closed=level == 0)
+
+
 output.parent.mkdir(parents=True, exist_ok=True)
-pdf = SimpleDocTemplate(
+pdf = GuideDocument(
     str(output), pagesize=A4,
     leftMargin=54, rightMargin=54, topMargin=61, bottomMargin=54,
     title="The Witcher 3 · El diario de Geralt", pageCompression=1,
@@ -72,7 +81,12 @@ for entry in order:
         continue
     if mission or chapter or origin in {2, 117, 142, 470}:
         story.append(PageBreak())
-    story.append(Paragraph(escape(label), title if chapter else heading))
+    section_heading = Paragraph(escape(label), title if chapter else heading)
+    if chapter or origin == 2:
+        section_heading.guide_bookmark = (label, f"seccion-{origin}", 0)
+    elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
+        section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
+    story.append(section_heading)
     if illustration is not None:
         story.extend([artwork(illustration, available, 205), Spacer(1, 12)])
     character_profiles = False
@@ -80,7 +94,9 @@ for entry in order:
         if not block.strip():
             continue
         if origin == 470 and block == "Personajes":
-            story.append(Paragraph("Personajes", heading))
+            profiles_heading = Paragraph("Personajes", heading)
+            profiles_heading.guide_bookmark = ("Personajes", "personajes", 1)
+            story.append(profiles_heading)
             character_profiles = True
             continue
         name, separator, details = block.partition(". ")
