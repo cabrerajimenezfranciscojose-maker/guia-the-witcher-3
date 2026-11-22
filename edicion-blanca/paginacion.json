@@ -3775,58 +3775,73 @@
     "titulo": "6.6.3 · Plata y guanteletes"
   },
   {
-    "origen": 814,
+    "origen": 825,
     "pagina": 924,
+    "titulo": "6.7 · Escuela del Lobo Olvidado"
+  },
+  {
+    "origen": 826,
+    "pagina": 925,
+    "titulo": "6.7.1 · Equipo básico · Fosa del Diablo"
+  },
+  {
+    "origen": 827,
+    "pagina": 926,
+    "titulo": "6.7.2 · Equipo magistral y de gran maestro · Kaer Morhen"
+  },
+  {
+    "origen": 814,
+    "pagina": 927,
     "titulo": "7 · Atlas"
   },
   {
     "origen": 815,
-    "pagina": 926,
+    "pagina": 929,
     "titulo": "7.1 · Orientación y señales"
   },
   {
     "origen": 816,
-    "pagina": 927,
+    "pagina": 930,
     "titulo": "7.2 · Huerto Blanco"
   },
   {
     "origen": 817,
-    "pagina": 928,
+    "pagina": 931,
     "titulo": "7.3 · Wyzima"
   },
   {
     "origen": 818,
-    "pagina": 929,
+    "pagina": 932,
     "titulo": "7.4 · Velen"
   },
   {
     "origen": 819,
-    "pagina": 930,
+    "pagina": 933,
     "titulo": "7.5 · Novigrado y Oxenfurt"
   },
   {
     "origen": 820,
-    "pagina": 931,
+    "pagina": 934,
     "titulo": "7.6 · Skellige"
   },
   {
     "origen": 821,
-    "pagina": 932,
+    "pagina": 935,
     "titulo": "7.7 · Kaer Morhen"
   },
   {
     "origen": 822,
-    "pagina": 933,
+    "pagina": 936,
     "titulo": "7.8 · Los caminos de Ofir y los Everec"
   },
   {
     "origen": 823,
-    "pagina": 934,
+    "pagina": 937,
     "titulo": "7.9 · Toussaint"
   },
   {
     "origen": 824,
-    "pagina": 935,
+    "pagina": 938,
     "titulo": "7.10 · Otros mundos"
   }
 ]

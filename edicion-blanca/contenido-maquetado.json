@@ -2845,7 +2845,7 @@
   },
   {
     "origen": 772,
-    "texto": "1. Escuela de la Víbora\n2. Escuela del Grifo\n3. Escuela del Gato\n4. Escuela del Oso\n5. Escuela del Lobo\n6. Escuela de la Mantícora\n\nNo elijo mis herramientas por su brillo. Busco los diagramas, reúno los materiales y encargo la pieza que necesito. En estas páginas encontraré las rutas de cada escuela, con sus mejoras y con las adquisiciones ligadas a las expansiones. Conservo mis piezas mientras compruebo qué necesita la siguiente mejora."
+    "texto": "1. Escuela de la Víbora\n2. Escuela del Grifo\n3. Escuela del Gato\n4. Escuela del Oso\n5. Escuela del Lobo\n6. Escuela de la Mantícora\n7. Escuela del Lobo Olvidado\n\nNo elijo mis herramientas por su brillo. Busco los diagramas, reúno los materiales y encargo la pieza que necesito. En estas páginas encontraré las rutas de cada escuela, con sus mejoras y con las adquisiciones ligadas a las expansiones. Conservo mis piezas mientras compruebo qué necesita la siguiente mejora."
   },
   {
     "origen": 773,
@@ -3010,6 +3010,18 @@
   {
     "origen": 813,
     "texto": "Blood and Wine. Toussaint.\n\nEn la costa occidental del lago Seidhe Llygad nado a la cueva de la Capilla Oculta. Entre sus visiones evito acercarme a las mujeres, doy limosna a los mendigos y defiendo al hombre de las kikimoras sin tomar el oro.\n\nAbro con Aard el paso bloqueado y alcanzo la última capilla. La figura desaparece; registro el cofre para recoger el diagrama de la espada de plata y las notas de Merten.\n\nLas notas me llevan al Lago de la Purificación, al nordeste de la granja Basane. Tras despejar el embarcadero buceo y recojo el saco con el diagrama de los guanteletes y la última carta.\n\nLeo la carta y llevo los seis diagramas a Lafargue."
+  },
+  {
+    "origen": 825,
+    "texto": "El equipo del Lobo Olvidado es un conjunto de la Escuela del Lobo con diagramas propios. Consta de armadura, pantalones, botas, guanteletes, espada de acero y espada de plata. Tiene tres grados: básico (nivel 20), magistral (nivel 34) y gran maestro (nivel 40)."
+  },
+  {
+    "origen": 826,
+    "texto": "En Velen, habla con el diácono del Fuego Eterno en la Fosa del Diablo para iniciar «A la sombra del Fuego Eterno». En la mina, investiga el rastro del brujo Reinald y entra en la cámara donde está atrapado. Derrota al Miasma Rojo y termina la conversación con Reinald para recibir los seis diagramas básicos."
+  },
+  {
+    "origen": 827,
+    "texto": "Sigue la búsqueda de los diagramas del Lobo Olvidado hasta la fortaleza de Kaer Morhen. Sube por la escalera de mano a la galería del salón y recoge de la estantería las notas de Osmund y la nota de Vesemir. Lee los dos documentos en el inventario para desbloquear los doce diagramas de las dos mejoras. Lleva las piezas de grado magistral a Lazare Lafargue, en Beauclair, para que fabrique las de gran maestro."
   },
   {
     "origen": 814,
