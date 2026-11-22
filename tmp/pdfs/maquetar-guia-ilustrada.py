@@ -66,17 +66,29 @@ for entry in order:
     boxes = decisions.get(str(origin), [])
     mission = 17 <= origin <= 457 or 712 <= origin <= 771
     chapter = bool(re.match(r"^\d+ · ", label))
+    bestiary_family = bool(re.match(r"^4\.\d+ · ", label))
     illustration = illustrations.get(origin)
-    if not content and not boxes and not chapter and illustration is None:
+    if not content and not boxes and not (chapter or bestiary_family) and illustration is None:
         continue
     if mission or chapter or origin in {2, 117, 142, 470}:
         story.append(PageBreak())
     story.append(Paragraph(escape(label), title if chapter else heading))
     if illustration is not None:
         story.extend([artwork(illustration, available, 205), Spacer(1, 12)])
+    character_profiles = False
     for block in re.split(r"\n\s*\n", content):
-        if block.strip():
-            story.append(Paragraph(escape(block).replace("\n", "<br/>"), body))
+        if not block.strip():
+            continue
+        if origin == 470 and block == "Personajes":
+            story.append(Paragraph("Personajes", heading))
+            character_profiles = True
+            continue
+        name, separator, details = block.partition(". ")
+        if separator and (character_profiles or 471 <= origin <= 518):
+            formatted = f"<b>{escape(name)}</b>{separator}{escape(details)}"
+        else:
+            formatted = escape(block)
+        story.append(Paragraph(formatted.replace("\n", "<br/>"), body))
     for group in boxes:
         elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
         for option in group["opciones"]:
