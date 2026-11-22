@@ -225,15 +225,15 @@
   },
   {
     "origen": 85,
-    "texto": "Los defensores de Kaer Morhen se reúnen en consejo. Cuando llega la Cacería, Geralt y Lambert salen al bosque a cerrar sus portales."
+    "texto": "En el consejo de Kaer Morhen, Geralt decide cómo usar el laboratorio y el taller para preparar la defensa. Cuando llega la Cacería Salvaje, sale al bosque con Lambert y cierra los portales que permiten entrar a los atacantes."
   },
   {
     "origen": 86,
-    "texto": "Ciri y los defensores cubren la retirada a la fortaleza. Imlerith mata a Vesemir y Ciri desata una descarga que obliga a retirarse a la Cacería."
+    "texto": "Ciri atraviesa las almenas para socorrer a Triss y los defensores se repliegan hacia el interior. Imlerith mata a Vesemir al intentar capturar a Ciri. El dolor desata el poder de Ciri y obliga a la Cacería Salvaje a retirarse."
   },
   {
     "origen": 87,
-    "texto": "Geralt despide a Vesemir y trata de animar a Ciri. Ella propone ir a Montaña Calva."
+    "texto": "Tras despedir a Vesemir, Geralt encuentra a Ciri abatida. Puede animarla con una pelea de bolas de nieve o sentarse a beber con ella. Cuando Ciri propone ir a Montaña Calva, Geralt puede acompañarla directamente o llevarla antes a ver a Emhyr, que le ofrece una recompensa."
   },
   {
     "origen": 89,
@@ -245,7 +245,7 @@
   },
   {
     "origen": 92,
-    "texto": "Geralt y sus aliados se reparten los preparativos en Novigrado. Ciri decide cómo presentarse ante las hechiceras de la Logia."
+    "texto": "Geralt y sus aliados se reparten los preparativos en Novigrado. Cuando las hechiceras de la Logia piden hablar con Ciri, Geralt puede dejar que ella se reúna sola con ellas o entrar para acompañarla."
   },
   {
     "origen": 93,
@@ -289,11 +289,11 @@
   },
   {
     "origen": 105,
-    "texto": "Geralt, Ciri y Yennefer exploran el laboratorio de Avallac’h. Allí descubren su investigación sobre el linaje de Ciri y conocen a una elfa que la desprecia."
+    "texto": "Geralt, Ciri y Yennefer descubren que Avallac’h investigaba el linaje de Ciri. Una elfa habla de ella con desprecio. Geralt puede dejar que Ciri descargue su enfado destrozando el laboratorio o pedirle que se calme. Ciri le pide después que la acompañe a despedirse de Skjall."
   },
   {
     "origen": 106,
-    "texto": "Geralt acompaña a Ciri a la tumba de Skjall. Ciri honra su memoria y defiende su decisión ante los aldeanos."
+    "texto": "Geralt acompaña a Ciri a buscar el cuerpo de Skjall. Ciri le da sepultura y explica a los aldeanos que el joven la salvó cuando la Cacería Salvaje atacó Lofoten."
   },
   {
     "origen": 107,
@@ -305,11 +305,11 @@
   },
   {
     "origen": 109,
-    "texto": "Geralt alcanza la torre con ayuda de Yennefer. Ciri entra sola en el portal para enfrentarse a la Escarcha Blanca."
+    "texto": "Geralt y Yennefer llegan a la torre entre portales y una tormenta. Dentro, Ciri explica que quiere enfrentarse a la Escarcha Blanca y cruza sola el portal. Su regreso depende de cómo Geralt haya apoyado su confianza durante el viaje."
   },
   {
     "origen": 111,
-    "texto": "Inconsolable por la desaparición de Ciri, Geralt vuelve al cenagal, derrota a la Moira superviviente y recupera el medallón de Vesemir."
+    "texto": "Ciri no regresa. Geralt vuelve al cenagal y puede pedir a Berem que lo guíe hasta la última Moira o seguir solo. Derrota a la Moira y recupera el medallón de Vesemir. Los monstruos rodean la cabaña mientras Geralt sostiene el medallón."
   },
   {
     "origen": 113,
@@ -321,7 +321,7 @@
   },
   {
     "origen": 116,
-    "texto": "Geralt pasa el día con Ciri en Huerto Blanco. Ella se despide para asumir su papel como heredera de Emhyr."
+    "texto": "Geralt pasa el día con Ciri en Huerto Blanco. Ella acaba confesando que ha decidido ir a Nilfgaard y asumir su papel como heredera de Emhyr. Se despide de Geralt antes de partir con la escolta imperial."
   },
   {
     "origen": 117,
