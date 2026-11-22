@@ -1185,7 +1185,7 @@
   },
   {
     "origen": 318,
-    "texto": "Geralt encuentra a un bardo junto a una cueva. Dentro descubre que la supuesta amada del hombre es una criatura que lo atrae con su canto y se enfrenta a ella."
+    "texto": "Geralt encuentra a un trovador en una cueva cerca de Empalizada. El hombre le pide que no despierte a su amada, que resulta ser una bruja del agua. Geralt la derrota y, al volver a la entrada, descubre que el trovador se ha marchado."
   },
   {
     "origen": 319,
@@ -1421,11 +1421,11 @@
   },
   {
     "origen": 756,
-    "texto": "Geralt encuentra una carta ensangrentada y una llave oxidada en una cabaña de la costa. El escrito orienta la búsqueda hacia el sudeste."
+    "texto": "Geralt encuentra una carta ensangrentada y una llave oxidada en el sótano de una cabaña de la costa. Bucea al sudoeste y usa la llave para abrir el cofre junto a una barca hundida."
   },
   {
     "origen": 757,
-    "texto": "En Mohrin, Geralt encuentra un informe en una torre de vigilancia. La pista conduce a un estanque junto a la residencia Moldavie."
+    "texto": "Geralt recoge una carta y una llave en la torre de vigilancia de Mohrin. La pista lo lleva al estanque de la residencia Moldavie, donde abre el cofre del espía bajo el embarcadero."
   },
   {
     "origen": 357,
@@ -1589,7 +1589,7 @@
   },
   {
     "origen": 397,
-    "texto": "En la prisión de Toussaint, Geralt examina un ladrillo suelto del patio y descubre que alguien ocultó algo en el muro."
+    "texto": "Geralt encuentra un ladrillo suelto en el patio de la prisión y esconde detrás un martillo y un cincel. Antes de salir, vuelve al escondite y recoge un póster que puede colgar en Corvo Bianco."
   },
   {
     "origen": 398,
@@ -1613,11 +1613,11 @@
   },
   {
     "origen": 403,
-    "texto": "Un mercader pide a Geralt que recupere la cueva de Chuchote para almacenar vino. Geralt entra y elimina las criaturas que la ocupan."
+    "texto": "Un viticultor quiere usar la cueva de Chuchote como almacén. Geralt elimina a los seis aracnomorfos que la ocupan y vuelve a la entrada para cobrar."
   },
   {
     "origen": 404,
-    "texto": "Geralt baja al almacén de Riberacalma para investigar los ruidos que asustan al viticultor. Se ocupa de las criaturas y le devuelve el almacén."
+    "texto": "Geralt baja al almacén de Riberacalma e identifica el origen del ruido: varios gules y un alghul. Los elimina, revisa las estancias y avisa al viticultor de que puede volver a usar el almacén."
   },
   {
     "origen": 405,
@@ -1625,11 +1625,11 @@
   },
   {
     "origen": 406,
-    "texto": "Un viticultor contrata a Geralt para limpiar la cueva de la Cima del Duchaton. Geralt se abre paso hasta la cámara y elimina la amenaza."
+    "texto": "Geralt encuentra a un shaelmaar en la cámara del fondo de la cueva de la Cima del Duchaton. Tras abatirlo, vuelve con el viticultor y cobra la recompensa."
   },
   {
     "origen": 407,
-    "texto": "Geralt encuentra a un viticultor herido cerca de Dun Tynne. Entra en la cueva, se ocupa de las criaturas y regresa con el mercader."
+    "texto": "Geralt se adentra en la cueva cercana a Dun Tynne y mata a los tres ciempiés gigantes que la ocupan. Después avisa al viticultor herido de que puede volver a entrar."
   },
   {
     "origen": 408,
@@ -1693,7 +1693,7 @@
   },
   {
     "origen": 410,
-    "texto": "Geralt encuentra una petición cerca de la vendedora de pedernal. Va a casa de Balbina y sigue las plumas para averiguar qué le ocurrió a la oca."
+    "texto": "Geralt sigue las plumas desde la casa de Balbina hasta el campamento de Barbarroja. Derrota a los bandidos, recoge la llave y abre la jaula de la oca. Balbina le entrega un huevo dorado que concede un punto de habilidad al consumirlo."
   },
   {
     "origen": 411,
