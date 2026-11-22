@@ -1305,7 +1305,7 @@
   },
   {
     "origen": 746,
-    "texto": "Geralt recoge el mensaje de un aventurero muerto cerca de Harviken. Cruza a nado el paso sumergido de la cueva y registra la cámara interior."
+    "texto": "Geralt recoge el mensaje de un aventurero muerto cerca de Harviken. Nada por el túnel de la cueva, derrota a los endriagos y al arachas venenoso y encuentra el cofre en el sector sudeste de la cámara."
   },
   {
     "origen": 747,
@@ -1393,31 +1393,31 @@
   },
   {
     "origen": 749,
-    "texto": "El diario y la llave de un sacerdote muerto llevan a Geralt a la cripta de la Capilla Vieja. Tras enfrentarse a las apariciones, abre la entrada junto al roble y registra la cripta."
+    "texto": "El diario y la llave de un sacerdote muerto llevan a Geralt hasta la cripta de la Capilla Vieja. Abre la entrada al pie del roble, derrota a la Madre Maldita y recoge la nota de despedida del cadáver."
   },
   {
     "origen": 750,
-    "texto": "Un artesano desmonta la figurilla de Romilly y descubre una pista dentro. Geralt va a las ruinas de Arnskrone y baja al sótano de la torre circular."
+    "texto": "Geralt manda desmontar la figurilla de Romilly y sigue la pista hasta Arnskrone. Baja por la torre circular, abre con Aard el paso norte y encuentra el cofre entre las celdas."
   },
   {
     "origen": 751,
-    "texto": "En Bloodrot Pit, Geralt encuentra una pista en un cadáver. Avanza hasta la cámara del fondo, derrota al aracnomorfo y registra su extremo oriental."
+    "texto": "En la entrada de Bloodrot Pit, Geralt recoge una carta y una llave doblada de un cadáver. Tras vencer al aracnomorfo de la cámara del fondo, busca al este el cofre medio enterrado junto a una pala."
   },
   {
     "origen": 752,
-    "texto": "Un mercader de Ofir pide a Geralt que recupere unos diagramas robados. Geralt encuentra el primero y unas órdenes que le indican qué otros campamentos registrar."
+    "texto": "Un mercader de Ofir pide a Geralt que recupere cuatro diagramas robados. El primer escondite contiene un diagrama y las órdenes que señalan los otros tres campamentos. Al devolver los cuatro documentos al mercader, Geralt espera un día para recoger sus traducciones."
   },
   {
     "origen": 753,
-    "texto": "El cuaderno de un cadáver guía a Geralt por la atalaya de Vikk. Se enfrenta a las arpías y trepa entre los pisos derruidos hasta localizar el botín."
+    "texto": "El cuaderno y la llave hallados en la atalaya de Vikk llevan a Geralt por sus pisos derruidos. Derrota a las arpías, trepa hasta lo más alto y abre el cofre con la llave."
   },
   {
     "origen": 754,
-    "texto": "Geralt recoge una llave y parte de un diario cerca de Arnskrone. Baja a la torre y busca en la biblioteca el escondite del conde."
+    "texto": "Geralt recoge una llave y parte del diario de Romilly de un cadáver junto a Arnskrone. Baja al sótano de la torre, abre la puerta este de la biblioteca y encuentra el cofre detrás de la mesa."
   },
   {
     "origen": 755,
-    "texto": "Geralt encuentra una pista en Stacheier y cruza el arroyo hacia Arnskrone. Tras lidiar con el archigrifo de las ruinas, busca la herencia."
+    "texto": "Geralt recoge el diario y la llave de Knut Kreutzman en Stacheier. Cruza el arroyo hacia Arnskrone y busca la casa derruida con chimenea de piedra. La trampilla del umbral lleva al sótano donde está el cofre."
   },
   {
     "origen": 756,
@@ -1637,7 +1637,7 @@
   },
   {
     "origen": 759,
-    "texto": "Una carta empapada recogida junto al cementerio de Beauclair dirige a Geralt a las catacumbas. Desciende por el corredor hasta la cámara donde está el botín."
+    "texto": "Geralt recoge la carta empapada y la llave de un cadáver junto al cementerio de Beauclair. Baja a las catacumbas, gira a la izquierda en la cámara grande y, tras vencer a los ladrones, abre el cofre del hueco nordeste."
   },
   {
     "origen": 760,
@@ -1645,7 +1645,7 @@
   },
   {
     "origen": 761,
-    "texto": "Una nota hallada junto a un puente boscoso lleva a Geralt a un campamento de excavación. Se abre paso entre las arquesporas y registra el lugar."
+    "texto": "Una nota y una llave junto al puente boscoso llevan a Geralt al campamento de excavación al norte. Tras abatir las arquesporas, usa la llave para abrir el cofre ornamentado que está bajo el toldo."
   },
   {
     "origen": 762,
@@ -1685,7 +1685,7 @@
   },
   {
     "origen": 771,
-    "texto": "Geralt encuentra una llave con forma de cuchara en la casa de los Trastámara. Un recetario de El Faisán lo guía hasta las ruinas de Danamebi, donde la cuchara abre el estudio de Gor’Thon."
+    "texto": "Geralt encuentra una llave con forma de cuchara en la casa de los Trastámara. Un recetario de El Faisán lo lleva a las ruinas de Danamebi, donde la cuchara abre el estudio de Gor’Thon. Dentro registra el cofre."
   },
   {
     "origen": 409,
