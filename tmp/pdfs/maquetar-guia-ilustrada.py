@@ -84,11 +84,13 @@ for entry in order:
             character_profiles = True
             continue
         name, separator, details = block.partition(". ")
-        if separator and (character_profiles or 471 <= origin <= 518):
+        is_profile = bool(separator) and (character_profiles or 471 <= origin <= 518)
+        if is_profile:
             formatted = f"<b>{escape(name)}</b>{separator}{escape(details)}"
         else:
             formatted = escape(block)
-        story.append(Paragraph(formatted.replace("\n", "<br/>"), body))
+        paragraph = Paragraph(formatted.replace("\n", "<br/>"), body)
+        story.append(KeepTogether([paragraph]) if is_profile else paragraph)
     for group in boxes:
         elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
         for option in group["opciones"]:
