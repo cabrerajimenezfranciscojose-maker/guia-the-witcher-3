@@ -5,7 +5,7 @@ from io import BytesIO
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageEnhance, ImageOps
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -32,11 +32,14 @@ portrait = root / read("retrato-validado.json")["imagen"]
 
 def artwork(path, width, height):
     with Image.open(path) as source:
-        fitted = ImageOps.contain(ImageOps.exif_transpose(source).convert("RGB"), (int(width * 1.5), int(height * 1.5)))
+        raster = ImageOps.exif_transpose(source).convert("RGB")
+        scale = min(width / raster.width, height / raster.height)
         image = BytesIO()
-        fitted.save(image, format="JPEG", quality=86, optimize=True)
+        ImageEnhance.Color(raster).enhance(0.70).save(
+            image, format="JPEG", quality=92, optimize=True
+        )
     image.seek(0)
-    return PDFImage(image, width=fitted.width / 1.5, height=fitted.height / 1.5)
+    return PDFImage(image, width=raster.width * scale, height=raster.height * scale)
 
 class GuideDocument(SimpleDocTemplate):
     def afterFlowable(self, flowable):
