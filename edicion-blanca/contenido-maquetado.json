@@ -729,7 +729,7 @@
   },
   {
     "origen": 221,
-    "texto": "Una mujer pide a Geralt que busque a su prometido. El brujo sigue su rastro, lo encuentra muerto y regresa para darle la noticia."
+    "texto": "Geralt sigue las huellas del prometido hasta un bosque donde una jauría de perros salvajes ronda el cadáver. Ahuyenta a los animales y vuelve para comunicarle la muerte a la mujer."
   },
   {
     "origen": 222,
@@ -1117,7 +1117,7 @@
   },
   {
     "origen": 301,
-    "texto": "Geralt investiga el nithing que enferma al hijo de Lothar. Las huellas y el olor de un chal lo llevan a Jonna, que admite haberlo maldecido."
+    "texto": "Un nithing enferma al hijo de Lothar. Geralt sigue el olor de un chal hasta Jonna, que admite haber lanzado la maldición. Lothar puede volver con ella para salvar al niño, o Geralt puede grabar el nombre de Jonna en el nithing y volver la maldición contra ella."
   },
   {
     "origen": 302,
@@ -1141,7 +1141,7 @@
   },
   {
     "origen": 307,
-    "texto": "Geralt registra un aserradero abandonado. Las cartas, los restos humanos y las marcas de las construcciones revelan el origen del ataque."
+    "texto": "Geralt inspecciona las cartas, los huesos y las marcas de un aserradero abandonado. Al completar el registro aparece el leshen responsable del ataque y Geralt lo derrota."
   },
   {
     "origen": 308,
@@ -1161,7 +1161,7 @@
   },
   {
     "origen": 312,
-    "texto": "Geralt salva a un guerrero atacado por piratas y busca a su hermana desaparecida. Un documento entre los restos de un naufragio le permite seguir la pista de la joven."
+    "texto": "Geralt rescata a un guerrero de unos piratas y encuentra en un naufragio una pista sobre su hermana. La joven, Kurisu, ha escapado de sus captores y se refugia en un santuario, donde Geralt se reúne con ella."
   },
   {
     "origen": 313,
@@ -1345,7 +1345,7 @@
   },
   {
     "origen": 345,
-    "texto": "Geralt ayuda a Yontek y descubre que varios aldeanos de Lurtch han sido convertidos en cerdos. En un santuario averigua cómo están relacionadas las ofrendas con la maldición."
+    "texto": "Geralt descubre que los aldeanos de Lurtch se convirtieron en cerdos por robar las ofrendas de un santuario. Los reúne con Axii, los protege de los nekkers y devuelve el oro para romper la maldición."
   },
   {
     "origen": 346,
@@ -1373,7 +1373,7 @@
   },
   {
     "origen": 352,
-    "texto": "Geralt investiga la desaparición de Folkert. Sigue las huellas desde el carro abandonado hasta una casa y descubre indicios que contradicen el relato de sus habitantes."
+    "texto": "Geralt sigue el rastro de Folkert hasta una pareja que atribuye su desaparición a los lobos. La pesquisa puede terminar con esa versión o continuar en el sótano, donde Geralt encuentra los restos de Folkert e identifica a los responsables antes de informar al herborista."
   },
   {
     "origen": 353,
@@ -1385,7 +1385,7 @@
   },
   {
     "origen": 355,
-    "texto": "Adela pide a Geralt que investigue un asesinato. Las huellas lo llevan a un campamento donde encuentra órdenes escritas y descubre quién dirige a los asaltantes."
+    "texto": "Geralt investiga un asesinato en Montearco y encuentra órdenes que lo conducen al laboratorio de unos caballeros renegados. Se enfrenta allí a Ulrich y sus hombres y vuelve con Adela a Oxenfurt para informar."
   },
   {
     "origen": 356,
@@ -1453,15 +1453,15 @@
   },
   {
     "origen": 363,
-    "texto": "Geralt protege a dos hermanos en una cueva y sigue las huellas de sangre hasta Hugo, el tercero. La herencia que buscan enfrenta a los hermanos."
+    "texto": "Geralt escolta a dos hermanos por una cueva y encuentra a Hugo siguiendo un rastro de sangre. Recupera, si acepta, el filtro del alambique. Al salir, la disputa por la herencia puede resolverse hablando o por la fuerza."
   },
   {
     "origen": 364,
-    "texto": "Geralt investiga el robo de una parte de la estatua de Reginald. El rastro de una tela lo lleva hasta quien se la llevó."
+    "texto": "Geralt sigue el rastro de una tela hasta Hughes, que admite haber robado parte de la estatua de Reginald. Puede recuperar las piezas enseguida o prestárselas un día antes de devolverlas al conservador."
   },
   {
     "origen": 365,
-    "texto": "Gaston pide ayuda a Geralt junto al cadáver de su compañero. La investigación en la finca Doren Alma conduce a las ruinas donde se esconde el responsable."
+    "texto": "Geralt investiga la muerte del compañero de Gaston y llega hasta unas ruinas élficas. Allí recrea un rito con lámparas, una ofrenda y armas ceremoniales. Las estatuas cobran vida, y Geralt las derrota antes de hablar con los supervivientes."
   },
   {
     "origen": 366,
@@ -1869,7 +1869,7 @@
   },
   {
     "origen": 454,
-    "texto": "Geralt descubre que unos dracónidos transportan el ganado que cae sobre la cantera de Ardaiso. Localiza el nido y derrota a las criaturas y a su matriarca."
+    "texto": "Geralt investiga por qué cae ganado sobre la cantera de Ardaiso. Localiza el nido de los eslizones, derrota a la matriarca y vuelve con Pafnuzio para informar y cobrar."
   },
   {
     "origen": 455,
