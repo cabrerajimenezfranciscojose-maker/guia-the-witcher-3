@@ -1913,11 +1913,11 @@
   },
   {
     "origen": 477,
-    "texto": "Elemental de tierra. Mole de roca que golpea el suelo y produce ondas de choque.\nAceite: para constructos. Señales: ninguna consignada.\n\nGólem. Guardián animado que combate con golpes pesados.\nAceite: para constructos. Señales: ninguna consignada.\n\nGólem de Moreau. Guardián del laboratorio subterráneo del profesor Moreau.\nAceite: para constructos. Señales: ninguna consignada.\n\nTherazane. Elemental de tierra encerrado bajo la residencia del conde Dysart.\nAceite: para constructos. Señales: ninguna consignada."
+    "texto": "Elemental de tierra. Mole de roca que golpea el suelo y produce ondas de choque.\nAceite: para constructos. Señales: ninguna consignada.\n\nGólem. Guardián de piedra animado por magia. Ataca a corta distancia con golpes pesados y puede derribar a quien se queda delante cuando embiste.\nAceite: para constructos. Señales: ninguna consignada.\n\nGólem de Moreau. Guardián de piedra que protege el laboratorio del profesor Moreau, oculto al otro lado de un portal submarino en Toussaint.\nAceite: para constructos. Señales: ninguna consignada.\n\nTherazane. Elemental de tierra encerrado bajo la residencia del conde Dysart. Sus movimientos hacen temblar la mansión y provocan los portazos que dieron origen al contrato.\nAceite: para constructos. Señales: ninguna consignada."
   },
   {
     "origen": 478,
-    "texto": "Elemental de fuego. Constructo llameante que quema a quien se acerca.\nAceite: para constructos. Señales: Aard.\n\nElemental de hielo. Constructo helado que golpea y lanza ondas por el terreno.\nAceite: para constructos. Señales: ninguna consignada."
+    "texto": "Elemental de fuego. Constructo envuelto en llamas que puede quemar a Geralt al acercarse. Aard permite apagar su fuego durante un breve intervalo.\nAceite: para constructos. Señales: Aard.\n\nElemental de hielo. Constructo helado que golpea y lanza ondas por el terreno.\nAceite: para constructos. Señales: ninguna consignada."
   },
   {
     "origen": 479,
@@ -1925,11 +1925,11 @@
   },
   {
     "origen": 480,
-    "texto": "Sabueso de la Cacería Salvaje. Criatura de hielo que forma púas defensivas a su alrededor.\nAceite: para constructos. Señales: Axii, Igni.\n\nFantasma apicultor. Sabueso de la Cacería que deja un rastro de escarcha entre las colmenas.\nAceite: para constructos. Señales: Axii, Igni."
+    "texto": "Sabueso de la Cacería Salvaje. Criatura de hielo que forma púas defensivas a su alrededor.\nAceite: para constructos. Señales: Axii, Igni.\n\nFantasma apicultor. Sabueso de la Cacería Salvaje que deja escarcha en las colmenas de Llenomiel. Geralt sigue el rastro hasta un sótano y lo persigue cuando escapa.\nAceite: para constructos. Señales: Axii, Igni."
   },
   {
     "origen": 481,
-    "texto": "Djinn. Espíritu del aire que puede lanzar descargas mágicas.\nAceite: para constructos. Señales: ninguna consignada."
+    "texto": "Djinn. Espíritu del aire que lanza descargas mágicas. Yennefer invoca a uno en un barco encallado en la montaña para pedirle que deshaga el vínculo mágico que la une a Geralt.\nAceite: para constructos. Señales: ninguna consignada."
   },
   {
     "origen": 482,
@@ -1957,15 +1957,15 @@
   },
   {
     "origen": 488,
-    "texto": "Diablo del pozo. Dama del mediodía que ronda el pozo donde murió Claer.\nAceite: para espectros. Señales: Yrden.\n\nJenny de los bosques. Aparición nocturna ligada a una muerte cerca de Sotomedio.\nAceite: para espectros. Señales: Yrden.\n\nAparición nocturna. Espectro activo de noche que crea copias para recuperar fuerza.\nAceite: para espectros. Señales: Yrden.\n\nDama del mediodía. Espectro ligado a una muerte violenta que aparece a plena luz.\nAceite: para espectros. Señales: Yrden.\n\nPenitente. Espectro que cubre de niebla el faro de Eldberg.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen.\n\nDama blanca. Dama del mediodía que aparece en los campos de Novigrado.\nAceite: para espectros. Señales: Yrden.\n\nAparición. Espíritu incorpóreo que se materializa para atacar.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen."
+    "texto": "Diablo del pozo. Dama del mediodía que ronda el pozo donde murió Claer. El brazalete de la difunta la ata al lugar. Al quemarlo con sus restos, Geralt hace que el espectro aparezca.\nAceite: para espectros. Señales: Yrden.\n\nJenny de los bosques. Aparición nocturna ligada al asesinato de Zula cerca de Sotomedio. Durante el combate invoca copias que le permiten recuperar salud si Geralt tarda en eliminarlas.\nAceite: para espectros. Señales: Yrden.\n\nAparición nocturna. Espectro activo de noche que crea copias para recuperar fuerza.\nAceite: para espectros. Señales: Yrden.\n\nDama del mediodía. Espectro ligado a una muerte violenta que aparece a plena luz.\nAceite: para espectros. Señales: Yrden.\n\nPenitente. Espectro que envuelve el faro de Eldberg en niebla. Mientras el faro permanece apagado, Geralt apenas puede dañarlo. Mikkjal debe encender la luz para que quede vulnerable.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen.\n\nDama blanca. Dama del mediodía que aparece en los campos de Novigrado.\nAceite: para espectros. Señales: Yrden.\n\nAparición. Espíritu incorpóreo que se materializa para atacar.\nAceite: para espectros. Señales: Yrden. Señal defensiva: Quen."
   },
   {
     "origen": 489,
-    "texto": "Hym. Espectro que se alimenta de la culpa de su víctima.\nAceite: para espectros. Señales: Igni.\n\nDoncella de la peste. Espectro ligado a la enfermedad, como Annabelle en la isla de Fyke.\nAceite: para espectros. Señales: Yrden."
+    "texto": "Hym. Espectro que se alimenta de la culpa de su víctima. En Spikeroog atormenta a Udalryk y puede ser expulsado con el engaño de Cerys o derrotado en la antigua casa del jarl.\nAceite: para espectros. Señales: Igni.\n\nDoncella de la peste. Espectro ligado a la enfermedad, como Annabelle en la isla de Fyke.\nAceite: para espectros. Señales: Yrden."
   },
   {
     "origen": 490,
-    "texto": "Barghest. Perro espectral que ataca en manada.\nAceite: para espectros. Señales: Axii, Yrden.\n\nBanshee. Espectro cuyo grito desorienta o hiere a quienes se acercan.\nAceite: para espectros. Señales: ninguna consignada.\n\nEspectro de Daphne. Espíritu vinculado a un árbol del bosque de Toussaint.\nAceite: para espectros. Señales: ninguna consignada.\n\nEtéreo. Sombra con el aspecto de Olgierd que encarna el miedo de Iris.\nAceite: para espectros. Señales: ninguna consignada.\n\nRicitos Largos. Espectro que ocupa la torre de un cuento en el País de las Mil Fábulas.\nAceite: para espectros. Señales: Yrden.\n\nMiasma rojo. Espectro que posee a Reinald en la mina del Hoyo del Diablo.\nAceite: para espectros. Señales: ninguna consignada.\n\nEspectro del cuadro. Aparición que usa los cuadros de la mansión para desplazarse y curarse.\nAceite: para espectros. Señales: Yrden.\n\nUmbra. Espectro al que Geralt y Sardinilla persiguen en el bosque de Toussaint.\nAceite: para espectros. Señales: ninguna consignada."
+    "texto": "Barghest. Perro espectral que ataca en manada.\nAceite: para espectros. Señales: Axii, Yrden.\n\nBanshee. Espectro cuyo grito desorienta o hiere a quienes se acercan.\nAceite: para espectros. Señales: ninguna consignada.\n\nEspectro de Daphne. Espíritu vinculado a un árbol que sangra en Toussaint. Si Geralt intenta liberarla con un rito incompleto, Daphne se manifiesta como una aparición hostil.\nAceite: para espectros. Señales: ninguna consignada.\n\nEtéreo. Sombra con el aspecto de Olgierd que encarna el mayor temor de Iris. En el mundo pintado, las otras sombras pueden activarse si Geralt las golpea antes de tiempo.\nAceite: para espectros. Señales: ninguna consignada.\n\nRicitos Largos. Espectro que ocupa la torre de un cuento en el País de las Mil Fábulas.\nAceite: para espectros. Señales: Yrden.\n\nMiasma rojo. Espectro que posee a Reinald en la mina del Hoyo del Diablo.\nAceite: para espectros. Señales: ninguna consignada.\n\nEspectro del cuadro. Aparición que usa los cuadros de la mansión para desplazarse y curarse.\nAceite: para espectros. Señales: Yrden.\n\nUmbra. Aparición con forma de caballo que Geralt y Sardinilla persiguen hasta un cementerio de Toussaint. Allí la investigación revela la historia del caballero al que está ligada.\nAceite: para espectros. Señales: ninguna consignada."
   },
   {
     "origen": 491,
