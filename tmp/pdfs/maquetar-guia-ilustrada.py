@@ -36,6 +36,7 @@ portrait = root / read("retrato-validado.json")["imagen"]
 glossary_art = {
     key: edition / path for key, path in read("ilustraciones-glosario.json").items()
 }
+glossary_backgrounds = set(glossary_art.values())
 
 def artwork(path, width, height):
     with Image.open(path) as source:
@@ -208,7 +209,7 @@ def build_story(pdf):
     return story
 
 
-def furniture(canvas, document):
+def furniture(canvas, document, on_illustration=False):
     width, height = A4
     canvas.setFont("Times-Roman", 9)
     canvas.setFillColor(stone)
@@ -216,7 +217,16 @@ def furniture(canvas, document):
         canvas.drawString(document.leftMargin, height - 37, "THE WITCHER 3   /   EL DIARIO DE GERALT")
         canvas.setStrokeColor(colors.HexColor("#D6C8C0"))
         canvas.line(document.leftMargin, height - 44, width - document.rightMargin, height - 44)
-    canvas.drawRightString(width - document.rightMargin, 31, str(document.page))
+    folio = str(document.page)
+    folio_right = width - document.rightMargin
+    if on_illustration:
+        folio_width = canvas.stringWidth(folio, "Times-Roman", 9)
+        canvas.saveState()
+        canvas.setFillColor(colors.HexColor("#FAF6F0"))
+        canvas.setFillAlpha(0.9)
+        canvas.roundRect(folio_right - folio_width - 5, 28, folio_width + 10, 13, 3, stroke=0, fill=1)
+        canvas.restoreState()
+    canvas.drawRightString(folio_right, 31, folio)
 
 # Lay out the text first so the section selected for each actual page can
 # be painted before any text or folio is drawn in the final PDF.
@@ -224,6 +234,18 @@ page_backgrounds = []
 layout = document(BytesIO())
 layout.page_backgrounds = page_backgrounds
 layout.build(build_story(layout))
+
+
+def soften_glossary_text_area(canvas, width, height):
+    canvas.saveState()
+    canvas.setFillColor(colors.HexColor("#FAF6F0"))
+    canvas.setFillAlpha(0.74)
+    canvas.rect(0, height - 156, width, 156, stroke=0, fill=1)
+    for index in range(16):
+        canvas.setFillAlpha(0.74 * (15 - index) / 16)
+        canvas.rect(0, height - 156 - (index + 1) * 4, width, 4, stroke=0, fill=1)
+    canvas.restoreState()
+
 
 def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
@@ -234,7 +256,9 @@ def paint_page(canvas, doc):
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
-    furniture(canvas, doc)
+        if path in glossary_backgrounds:
+            soften_glossary_text_area(canvas, width, height)
+    furniture(canvas, doc, on_illustration=path is not None)
 
 pdf = document(str(output))
 pdf.build(build_story(pdf), onFirstPage=paint_page, onLaterPages=paint_page)
