@@ -2,6 +2,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
@@ -32,6 +33,9 @@ illustrations = {int(key): edition / path for key, path in read("ilustraciones.j
 illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
 cover = edition / "portada-escritorio-vela-apagada-final.png"
 portrait = root / read("retrato-validado.json")["imagen"]
+glossary_art = {
+    key: edition / path for key, path in read("ilustraciones-glosario.json").items()
+}
 
 def artwork(path, width, height):
     with Image.open(path) as source:
@@ -43,6 +47,21 @@ def artwork(path, width, height):
         )
     image.seek(0)
     return PDFImage(image, width=raster.width * scale, height=raster.height * scale)
+
+def spanish_sort(name):
+    text = unicodedata.normalize("NFD", name.casefold().replace("ñ", "n~"))
+    return "".join(letter for letter in text if not unicodedata.combining(letter))
+
+
+def profile_blocks(text):
+    for block in re.split(r"\n\s*\n", text.strip()):
+        if not block:
+            continue
+        name, separator, details = block.partition(". ")
+        if not separator or not details:
+            raise ValueError(f"Ficha del glosario sin nombre o descripción: {block}")
+        yield name, details
+
 
 def background_sections(entries):
     in_scope = False
@@ -65,7 +84,7 @@ def background_image(path):
         width, height = raster.size
         page_width, page_height = A4
         scale = max(page_width / width, page_height / height)
-        if min(width, height) < 1080 or max(width, height) < 1920:
+        if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
         ImageEnhance.Color(raster).enhance(0.70).save(jpeg, format="JPEG", quality=95)
@@ -104,7 +123,11 @@ background_origins = background_sections(order)
 unmapped = sorted(background_origins - illustrations.keys())
 if unmapped:
     parser.exit(1, "Faltan fondos asociados a las entradas: " + ", ".join(map(str, unmapped)) + "\n")
-required = {cover, portrait} | {illustrations[origin] for origin in background_origins}
+required = (
+    {cover, portrait}
+    | {illustrations[origin] for origin in background_origins}
+    | set(glossary_art.values())
+)
 missing = sorted(path for path in required if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
@@ -115,6 +138,18 @@ title = ParagraphStyle("Título", fontName="Times-Bold", fontSize=28, leading=32
 heading = ParagraphStyle("Encabezado", fontName="Times-Bold", fontSize=19, leading=23, textColor=red, spaceBefore=9, spaceAfter=10, keepWithNext=True)
 body = ParagraphStyle("Texto", fontName="Times-Roman", fontSize=12, leading=17, spaceAfter=9, textColor=colors.HexColor("#231C18"))
 choice = ParagraphStyle("Decisión", parent=body, fontSize=11, leading=15, spaceAfter=5)
+illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent=185)
+def append_glossary_page(story, label, key, level, content="", fallback=None):
+    story.append(PageBreak())
+    section_heading = Paragraph(escape(label), title)
+    section_heading.guide_background = glossary_art.get(key, fallback)
+    section_heading.guide_bookmark = (label, key, level)
+    story.append(section_heading)
+    if content:
+        style = illustrated_profile if level == 2 and key in glossary_art else body
+        story.append(Paragraph(escape(content).replace("\n", "<br/>"), style))
+
+
 def build_story(pdf):
     available = pdf.width - 12
     story = [artwork(cover, available, pdf.height - 14), PageBreak(), artwork(portrait, available, pdf.height - 14)]
@@ -124,12 +159,26 @@ def build_story(pdf):
             continue
         label = entry["titulo"]
         content = texts[origin].strip()
+        if origin == 470:
+            introduction, _, characters = content.partition("\n\nPersonajes\n\n")
+            append_glossary_page(story, "Glosario", "seccion-470", 0, introduction, illustrations[origin])
+            if characters:
+                append_glossary_page(story, "Personajes", "personajes", 1)
+                for name, details in sorted(profile_blocks(characters), key=lambda profile: spanish_sort(profile[0])):
+                    append_glossary_page(story, name, f"personaje:{name}", 2, details)
+            continue
+        if 471 <= origin <= 518:
+            if re.match(r"^4\.\d+ · ", label):
+                family = label.partition(" · ")[2]
+                append_glossary_page(story, family, f"familia:{family}", 1, fallback=illustrations[origin])
+            for name, details in profile_blocks(content):
+                append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details)
+            continue
         boxes = decisions.get(str(origin), [])
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
         chapter = bool(re.match(r"^\d+ · ", label))
-        bestiary_family = bool(re.match(r"^4\.\d+ · ", label))
         illustration = illustrations.get(origin)
-        if not content and not boxes and not (chapter or bestiary_family) and illustration is None:
+        if not content and not boxes and not chapter and illustration is None:
             continue
         if origin in background_origins or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
@@ -140,24 +189,9 @@ def build_story(pdf):
         elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
         story.append(section_heading)
-        character_profiles = False
         for block in re.split(r"\n\s*\n", content):
-            if not block.strip():
-                continue
-            if origin == 470 and block == "Personajes":
-                profiles_heading = Paragraph("Personajes", heading)
-                profiles_heading.guide_bookmark = ("Personajes", "personajes", 1)
-                story.append(profiles_heading)
-                character_profiles = True
-                continue
-            name, separator, details = block.partition(". ")
-            is_profile = bool(separator) and (character_profiles or 471 <= origin <= 518)
-            if is_profile:
-                formatted = f"<b>{escape(name)}</b>{separator}{escape(details)}"
-            else:
-                formatted = escape(block)
-            paragraph = Paragraph(formatted.replace("\n", "<br/>"), body)
-            story.append(KeepTogether([paragraph]) if is_profile else paragraph)
+            if block.strip():
+                story.append(Paragraph(escape(block).replace("\n", "<br/>"), body))
         for group in boxes:
             elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
