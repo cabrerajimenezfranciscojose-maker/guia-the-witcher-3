@@ -135,25 +135,18 @@ title = ParagraphStyle("Título", fontName="Times-Bold", fontSize=28, leading=32
 heading = ParagraphStyle("Encabezado", fontName="Times-Bold", fontSize=19, leading=23, textColor=red, spaceBefore=9, spaceAfter=10, keepWithNext=True)
 body = ParagraphStyle("Texto", fontName="Times-Roman", fontSize=12, leading=17, spaceAfter=9, textColor=colors.HexColor("#231C18"))
 choice = ParagraphStyle("Decisión", parent=body, fontSize=11, leading=15, spaceAfter=5)
-text_backing = colors.Color(0.97, 0.94, 0.90, alpha=0.9)
-illustrated_title = ParagraphStyle("Título sobre ilustración", parent=title, backColor=text_backing, borderPadding=6)
-illustrated_heading = ParagraphStyle("Encabezado sobre ilustración", parent=heading, backColor=text_backing, borderPadding=6)
-illustrated_body = ParagraphStyle("Texto sobre ilustración", parent=body, backColor=text_backing, borderPadding=(3, 6, 3, 6))
-illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=illustrated_body, rightIndent=185)
+illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent=185)
 
 
 def append_glossary_page(story, label, key, level, content="", fallback=None):
     story.append(PageBreak())
     background = glossary_art.get(key, fallback)
-    has_backing = background is not None
-    section_heading = Paragraph(escape(label), illustrated_title if has_backing else title)
+    section_heading = Paragraph(escape(label), title)
     section_heading.guide_background = background
     section_heading.guide_bookmark = (label, key, level)
     story.append(section_heading)
     if content:
-        style = body
-        if has_backing:
-            style = illustrated_profile if level == 2 and key in glossary_art else illustrated_body
+        style = illustrated_profile if level == 2 and key in glossary_art else body
         story.append(Paragraph(escape(content).replace("\n", "<br/>"), style))
 
 
@@ -193,10 +186,7 @@ def build_story(pdf):
             continue
         if use_background or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
-        if use_background:
-            section_style = illustrated_title if chapter else illustrated_heading
-        else:
-            section_style = title if chapter else heading
+        section_style = title if chapter else heading
         section_heading = Paragraph(escape(label), section_style)
         section_heading.guide_background = illustration if use_background else None
         if chapter or origin == 2:
@@ -206,15 +196,13 @@ def build_story(pdf):
         story.append(section_heading)
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
-                story.append(Paragraph(escape(block).replace("\n", "<br/>"), illustrated_body if use_background else body))
+                story.append(Paragraph(escape(block).replace("\n", "<br/>"), body))
         for group in boxes:
             elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
                 elements.append(Paragraph("<b>" + escape(option["respuesta"]) + "</b><br/>" + escape(option["consecuencia"]), choice))
             table = Table([[element] for element in elements], colWidths=[pdf.width], splitByRow=1)
             table.setStyle(TableStyle([
-                ("BOX", (0, 0), (-1, -1), 0.65, red),
-                ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#F7EFEB")),
                 ("LEFTPADDING", (0, 0), (-1, -1), 11),
                 ("RIGHTPADDING", (0, 0), (-1, -1), 11),
                 ("VALIGN", (0, 0), (-1, -1), "TOP"),
@@ -223,23 +211,14 @@ def build_story(pdf):
     return story
 
 
-def furniture(canvas, document, has_backing=False):
+def furniture(canvas, document):
     width, height = A4
     canvas.setFont("Times-Roman", 9)
     folio = str(document.page)
     running_header = "THE WITCHER 3   /   EL DIARIO DE GERALT"
-    if has_backing:
-        canvas.setFillColor(text_backing)
-        if document.page > 1:
-            header_width = canvas.stringWidth(running_header)
-            canvas.rect(document.leftMargin - 4, height - 40, header_width + 8, 13, stroke=0, fill=1)
-        folio_width = canvas.stringWidth(folio)
-        canvas.rect(width - document.rightMargin - folio_width - 4, 28, folio_width + 8, 13, stroke=0, fill=1)
     canvas.setFillColor(stone)
     if document.page > 1:
         canvas.drawString(document.leftMargin, height - 37, running_header)
-        canvas.setStrokeColor(colors.HexColor("#D6C8C0"))
-        canvas.line(document.leftMargin, height - 44, width - document.rightMargin, height - 44)
     canvas.drawRightString(width - document.rightMargin, 31, folio)
 
 # Lay out the text first so the section selected for each actual page can
@@ -258,7 +237,7 @@ def paint_page(canvas, doc):
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
-    furniture(canvas, doc, has_backing=path is not None)
+    furniture(canvas, doc)
 
 pdf = document(str(output))
 pdf.build(build_story(pdf), onFirstPage=paint_page, onLaterPages=paint_page)
