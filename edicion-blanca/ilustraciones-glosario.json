@@ -96,5 +96,19 @@
   "criatura:500:Hombre lobo": "color/glosario-hombre-lobo.jpg",
   "criatura:501:Malograda": "color/glosario-malograda.jpg",
   "criatura:502:Arquespora": "color/glosario-arquespora.jpg",
-  "criatura:502:Príncipe sapo": "color/glosario-principe-sapo.jpg"
+  "criatura:502:Príncipe sapo": "color/glosario-principe-sapo.jpg",
+  "familia:Necrófagos": "color/glosario-necrofagos.jpg",
+  "criatura:504:Alghul": "color/glosario-alghul.jpg",
+  "criatura:504:Sumergido": "color/glosario-sumergido.jpg",
+  "criatura:504:Ghul": "color/glosario-ghul.jpg",
+  "criatura:505:Abaya": "color/glosario-abaya.jpg",
+  "criatura:505:Boira": "color/glosario-boira.jpg",
+  "criatura:505:Bruja sepulcral": "color/glosario-bruja-sepulcral.jpg",
+  "criatura:505:Ignis Fatuus": "color/glosario-ignis-fatuus.jpg",
+  "criatura:505:Viuda alegre": "color/glosario-viuda-alegre.jpg",
+  "criatura:505:Demonio podrido": "color/glosario-demonio-podrido.jpg",
+  "criatura:505:Bruja del agua": "color/glosario-bruja-del-agua.jpg",
+  "criatura:506:Espinoso": "color/glosario-espinoso.jpg",
+  "criatura:506:Moteado": "color/glosario-moteado.jpg",
+  "criatura:506:Necrófago de cucharas": "color/glosario-necrofago-de-cucharas.jpg"
 }
