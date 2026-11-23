@@ -1,4 +1,18 @@
 {
   "familia:Vampiros": "color/glosario-vampiros.jpg",
-  "criatura:473:Oso": "color/glosario-oso.jpg"
+  "criatura:473:Oso": "color/glosario-oso.jpg",
+  "criatura:515:Bestia de Beauclair": "color/glosario-bestia-de-beauclair.jpg",
+  "criatura:516:Ekimmara": "color/glosario-ekimmara.jpg",
+  "criatura:516:Gael": "color/glosario-gael.jpg",
+  "criatura:516:Katakan": "color/glosario-katakan-novigrado.jpg",
+  "criatura:516:Sarasti": "color/glosario-sarasti.jpg",
+  "criatura:517:Garkain alfa": "color/glosario-garkain-alfa.jpg",
+  "criatura:517:Alp": "color/glosario-alp.jpg",
+  "criatura:517:Bruxa": "color/glosario-bruxa.jpg",
+  "criatura:517:Fleder": "color/glosario-fleder-toussaint.jpg",
+  "criatura:517:Garkain": "color/glosario-garkain.jpg",
+  "criatura:517:Protofleder": "color/glosario-protofleder.jpg",
+  "criatura:517:Bruxa de Corvo Bianco": "color/glosario-bruxa-corvo-bianco.jpg",
+  "criatura:518:Dettlaff van der Eretein": "color/glosario-dettlaff.jpg",
+  "criatura:518:Vampiro superior": "color/glosario-vampiro-superior.jpg"
 }
