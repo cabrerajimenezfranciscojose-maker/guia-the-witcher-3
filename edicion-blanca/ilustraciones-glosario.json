@@ -76,5 +76,21 @@
   "criatura:493:Sirena": "color/glosario-sirena.jpg",
   "criatura:493:Ekhidna": "color/glosario-ekhidna.jpg",
   "criatura:494:Salma": "color/glosario-salma.jpg",
-  "criatura:494:Súcubo": "color/glosario-sucubo.jpg"
+  "criatura:494:Súcubo": "color/glosario-sucubo.jpg",
+  "familia:Insectoides": "color/glosario-insectoides.jpg",
+  "criatura:496:Arachas": "color/glosario-arachas.jpg",
+  "criatura:496:Aracnomorfo": "color/glosario-aracnomorfo.jpg",
+  "criatura:496:Arachas acorazado": "color/glosario-arachas-acorazado.jpg",
+  "criatura:496:Arachas venenoso": "color/glosario-arachas-venenoso.jpg",
+  "criatura:497:Endriago zángano": "color/glosario-endriago-zangano.jpg",
+  "criatura:497:Endriago guerrero": "color/glosario-endriago-guerrero.jpg",
+  "criatura:497:Endriago obrero": "color/glosario-endriago-obrero.jpg",
+  "criatura:497:Kikimora guerrera": "color/glosario-kikimora-guerrera.jpg",
+  "criatura:497:Kikimora obrera": "color/glosario-kikimora-obrera.jpg",
+  "criatura:498:Ciempiés gigante": "color/glosario-ciempies-gigante.jpg",
+  "criatura:498:Viuda pálida": "color/glosario-viuda-palida.jpg",
+  "criatura:505:Ignis Fatuus": "color/glosario-ignis-fatuus.jpg",
+  "criatura:509:Guerrero nekker": "color/glosario-guerrero-nekker.jpg",
+  "seccion:826": "color/glosario-seccion-826.jpg",
+  "seccion:827": "color/glosario-seccion-827.jpg"
 }

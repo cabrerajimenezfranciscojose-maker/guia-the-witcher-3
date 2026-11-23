@@ -177,13 +177,14 @@ def build_story(pdf):
         boxes = decisions.get(str(origin), [])
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
         chapter = bool(re.match(r"^\d+ · ", label))
-        illustration = illustrations.get(origin)
+        section_art = glossary_art.get(f"seccion:{origin}")
+        illustration = section_art or illustrations.get(origin)
         if not content and not boxes and not chapter and illustration is None:
             continue
-        if origin in background_origins or mission or chapter or origin in {2, 117, 142, 470}:
+        if section_art or origin in background_origins or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
         section_heading = Paragraph(escape(label), title if chapter else heading)
-        section_heading.guide_background = illustration if origin in background_origins else None
+        section_heading.guide_background = illustration if section_art or origin in background_origins else None
         if chapter or origin == 2:
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 0)
         elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
