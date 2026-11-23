@@ -63,18 +63,12 @@ def profile_blocks(text):
         yield name, details
 
 
-def background_sections(entries):
-    in_scope = False
-    sections = set()
-    for entry in entries:
-        origin = entry["origen"]
-        if origin == 17:
-            in_scope = True
-        if origin == 519:
-            break
-        if in_scope and origin in texts:
-            sections.add(origin)
-    return sections
+def section_background(origin):
+    return glossary_art.get(f"seccion:{origin}") or illustrations.get(origin)
+
+
+def is_atlas(origin):
+    return 814 <= origin <= 824
 
 
 @lru_cache(maxsize=2)
@@ -119,13 +113,16 @@ def document(destination):
     )
 
 
-background_origins = background_sections(order)
-unmapped = sorted(background_origins - illustrations.keys())
+illustrated_origins = {
+    entry["origen"] for entry in order
+    if entry["origen"] in texts and entry["origen"] != 1 and not is_atlas(entry["origen"])
+}
+unmapped = sorted(origin for origin in illustrated_origins if section_background(origin) is None)
 if unmapped:
     parser.exit(1, "Faltan fondos asociados a las entradas: " + ", ".join(map(str, unmapped)) + "\n")
 required = (
     {cover, portrait}
-    | {illustrations[origin] for origin in background_origins}
+    | {section_background(origin) for origin in illustrated_origins}
     | set(glossary_art.values())
 )
 missing = sorted(path for path in required if not path.is_file())
@@ -143,13 +140,12 @@ illustrated_title = ParagraphStyle("Título sobre ilustración", parent=title, b
 illustrated_heading = ParagraphStyle("Encabezado sobre ilustración", parent=heading, backColor=text_backing, borderPadding=6)
 illustrated_body = ParagraphStyle("Texto sobre ilustración", parent=body, backColor=text_backing, borderPadding=(3, 6, 3, 6))
 illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=illustrated_body, rightIndent=185)
-registered_backgrounds = set(glossary_art.values())
 
 
 def append_glossary_page(story, label, key, level, content="", fallback=None):
     story.append(PageBreak())
     background = glossary_art.get(key, fallback)
-    has_backing = background in registered_backgrounds
+    has_backing = background is not None
     section_heading = Paragraph(escape(label), illustrated_title if has_backing else title)
     section_heading.guide_background = background
     section_heading.guide_bookmark = (label, key, level)
@@ -157,7 +153,7 @@ def append_glossary_page(story, label, key, level, content="", fallback=None):
     if content:
         style = body
         if has_backing:
-            style = illustrated_profile if level == 2 else illustrated_body
+            style = illustrated_profile if level == 2 and key in glossary_art else illustrated_body
         story.append(Paragraph(escape(content).replace("\n", "<br/>"), style))
 
 
@@ -174,32 +170,35 @@ def build_story(pdf):
             introduction, _, characters = content.partition("\n\nPersonajes\n\n")
             append_glossary_page(story, "Glosario", "seccion-470", 0, introduction, illustrations[origin])
             if characters:
-                append_glossary_page(story, "Personajes", "personajes", 1)
+                character_background = glossary_art.get("personajes", illustrations[origin])
+                append_glossary_page(story, "Personajes", "personajes", 1, fallback=character_background)
                 for name, details in sorted(profile_blocks(characters), key=lambda profile: spanish_sort(profile[0])):
-                    append_glossary_page(story, name, f"personaje:{name}", 2, details)
+                    append_glossary_page(story, name, f"personaje:{name}", 2, details, fallback=character_background)
             continue
         if 471 <= origin <= 518:
             if re.match(r"^4\.\d+ · ", label):
                 family = label.partition(" · ")[2]
-                append_glossary_page(story, family, f"familia:{family}", 1, fallback=illustrations[origin])
+                family_key = f"familia:{family}"
+                family_background = glossary_art.get(family_key, illustrations[origin])
+                append_glossary_page(story, family, family_key, 1, fallback=family_background)
             for name, details in profile_blocks(content):
-                append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details)
+                append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details, fallback=family_background)
             continue
         boxes = decisions.get(str(origin), [])
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
         chapter = bool(re.match(r"^\d+ · ", label))
-        section_art = glossary_art.get(f"seccion:{origin}")
-        illustration = section_art or illustrations.get(origin)
+        illustration = section_background(origin)
+        use_background = not is_atlas(origin) and illustration is not None
         if not content and not boxes and not chapter and illustration is None:
             continue
-        if section_art or origin in background_origins or mission or chapter or origin in {2, 117, 142, 470}:
+        if use_background or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
-        if section_art:
+        if use_background:
             section_style = illustrated_title if chapter else illustrated_heading
         else:
             section_style = title if chapter else heading
         section_heading = Paragraph(escape(label), section_style)
-        section_heading.guide_background = illustration if section_art or origin in background_origins else None
+        section_heading.guide_background = illustration if use_background else None
         if chapter or origin == 2:
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 0)
         elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
@@ -207,7 +206,7 @@ def build_story(pdf):
         story.append(section_heading)
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
-                story.append(Paragraph(escape(block).replace("\n", "<br/>"), illustrated_body if section_art else body))
+                story.append(Paragraph(escape(block).replace("\n", "<br/>"), illustrated_body if use_background else body))
         for group in boxes:
             elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
@@ -259,7 +258,7 @@ def paint_page(canvas, doc):
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
-    furniture(canvas, doc, has_backing=path in registered_backgrounds)
+    furniture(canvas, doc, has_backing=path is not None)
 
 pdf = document(str(output))
 pdf.build(build_story(pdf), onFirstPage=paint_page, onLaterPages=paint_page)
