@@ -4,7 +4,7 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 
 ## Descargar la guía ilustrada
 
-- [Edición ilustrada actualizada, con marcadores](https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/actions/runs/45406178691/artifacts/14926316297). Descarga disponible hasta el 22 de febrero de 2027.
+- [Edición ilustrada actualizada, con marcadores](https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/actions/runs/45406948394/artifacts/14924854966). Descarga disponible hasta el 22 de febrero de 2027.
 - [Compilaciones de la guía ilustrada](https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/actions/workflows/guia-ilustrada.yml). Abre la ejecución correcta más reciente y descarga `guia-the-witcher-3-ilustrada` en **Artifacts**. El ZIP contiene el PDF.
 
 ## Archivos de la guía
