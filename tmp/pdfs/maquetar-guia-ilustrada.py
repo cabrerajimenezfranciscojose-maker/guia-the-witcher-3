@@ -5,11 +5,10 @@ import sys
 import unicodedata
 from functools import lru_cache
 from io import BytesIO
-from math import ceil
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageOps
+from PIL import Image, ImageEnhance, ImageOps
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -90,27 +89,12 @@ def background_image(path):
 class GuideDocument(SimpleDocTemplate):
     section_background = None
     page_backgrounds = None
-    text_top = None
-    text_bottom = None
-    text_width = 0
 
     def afterPage(self):
         if self.page_backgrounds is not None:
-            self.page_backgrounds.append((self.section_background, self.text_top, self.text_bottom, self.text_width))
-        self.text_top = None
-        self.text_bottom = None
-        self.text_width = 0
+            self.page_backgrounds.append(self.section_background)
 
     def afterFlowable(self, flowable):
-        if self.page_backgrounds is not None and isinstance(flowable, (Paragraph, Table)):
-            # El marco de ReportLab ya ha avanzado hasta el borde inferior del bloque.
-            self.text_bottom = self.frame._y
-            width = self.width
-            if isinstance(flowable, Paragraph):
-                if self.text_top is None:
-                    self.text_top = self.text_bottom + flowable.height
-                width = max(flowable.getActualLineWidths0(), default=0)
-            self.text_width = max(self.text_width, width)
         if hasattr(flowable, "guide_background"):
             self.section_background = flowable.guide_background
         bookmark = getattr(flowable, "guide_bookmark", None)
@@ -248,23 +232,8 @@ layout = document(BytesIO())
 layout.page_backgrounds = page_backgrounds
 layout.build(build_story(layout))
 
-@lru_cache(maxsize=32)
-def text_backdrop(width, height):
-    mask = Image.new("L", (width + 32, height + 32))
-    ImageDraw.Draw(mask).rectangle((16, 16, width + 15, height + 15), fill=226)
-    backdrop = Image.new("RGBA", mask.size, (255, 250, 240))
-    backdrop.putalpha(mask.filter(ImageFilter.GaussianBlur(5)))
-    return ImageReader(backdrop)
-
-
-def paint_backdrop(canvas, x, y, width, height):
-    raster_width, raster_height = ceil(width), ceil(height)
-    canvas.drawImage(text_backdrop(raster_width, raster_height), x - 16, y - 16,
-                     width=raster_width + 32, height=raster_height + 32, mask="auto")
-
-
 def paint_page(canvas, doc):
-    path, text_top, text_bottom, text_width = page_backgrounds[doc.page - 1]
+    path = page_backgrounds[doc.page - 1]
     if path is not None:
         width, height = A4
         image, image_width, image_height = background_image(path)
@@ -272,18 +241,6 @@ def paint_page(canvas, doc):
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
-        header_width = canvas.stringWidth(running_header, "Times-Roman", 9)
-        if text_top is not None and text_top > height - 120:
-            bottom = text_bottom - 10
-            paint_backdrop(canvas, doc.leftMargin - 10, bottom, max(text_width, header_width) + 26,
-                           height - 25 - bottom)
-        else:
-            paint_backdrop(canvas, doc.leftMargin - 10, height - 47, header_width + 20, 28)
-            if text_bottom is not None:
-                bottom = text_bottom - 10
-                top = text_top or height - doc.topMargin
-                paint_backdrop(canvas, doc.leftMargin - 10, bottom, text_width + 26, top + 10 - bottom)
-        paint_backdrop(canvas, width - doc.rightMargin - 36, 21, 46, 26)
     furniture(canvas, doc)
 
 pdf = document(str(output))
