@@ -13,7 +13,7 @@ from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.utils import ImageReader
-from reportlab.platypus import Image as PDFImage, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 parser = argparse.ArgumentParser(description="Maqueta la guía con el texto y las ilustraciones de la edición blanca.")
 parser.add_argument("--raiz", type=Path, default=Path(__file__).resolve().parents[2])
@@ -36,17 +36,6 @@ portrait = root / read("retrato-validado.json")["imagen"]
 glossary_art = {
     key: edition / path for key, path in read("ilustraciones-glosario.json").items()
 }
-
-def artwork(path, width, height):
-    with Image.open(path) as source:
-        raster = ImageOps.exif_transpose(source).convert("RGB")
-        scale = min(width / raster.width, height / raster.height)
-        image = BytesIO()
-        ImageEnhance.Color(raster).enhance(0.70).save(
-            image, format="JPEG", quality=92, optimize=True
-        )
-    image.seek(0)
-    return PDFImage(image, width=raster.width * scale, height=raster.height * scale)
 
 def spanish_sort(name):
     text = unicodedata.normalize("NFD", name.casefold().replace("ñ", "n~"))
@@ -153,8 +142,11 @@ def append_glossary_page(story, label, key, level, content="", fallback=None):
 
 
 def build_story(pdf):
-    available = pdf.width - 12
-    story = [artwork(cover, available, pdf.height - 14), PageBreak(), artwork(portrait, available, pdf.height - 14)]
+    cover_page = Spacer(1, 1)
+    cover_page.guide_background = cover
+    portrait_page = Spacer(1, 1)
+    portrait_page.guide_background = portrait
+    story = [cover_page, PageBreak(), portrait_page]
     for entry in order:
         origin = entry["origen"]
         if origin not in texts or origin == 1:
