@@ -1,7 +1,7 @@
 {
   "pagina": 2,
-  "imagen": "edicion-blanca/color/retrato-trilogia-fichas.jpg",
-  "personas": 8,
+  "imagen": "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg",
+  "personas": 19,
   "personajes": [
     "Geralt de Rivia",
     "Ciri",
@@ -10,11 +10,22 @@
     "Lambert",
     "Letho de Guleta",
     "Gaetan",
-    "Reinald"
+    "Reinald",
+    "Yennefer de Vengerberg",
+    "Triss Merigold",
+    "Keira Metz",
+    "Avallac’h",
+    "Vernon Roche",
+    "Ves",
+    "Armiño",
+    "Hjalmar an Craite",
+    "Folan",
+    "Vigi el Loco",
+    "Zoltan Chivay"
   ],
   "metodo": "Composición en alta definición con retratos identificados del glosario",
   "correcciones": [
     "Ciri figura como aprendiz, con una sola espada envainada y sin medallón de escuela"
   ],
-  "alcance": "Selección de retratos disponibles. La composición conserva el equipo visible en las fichas originales."
+  "alcance": "Retratos de la trilogía identificados en el glosario y aliados presentes en Kaer Morhen durante la batalla, incluidos los opcionales. La composición conserva el equipo visible en las fichas originales."
 }
