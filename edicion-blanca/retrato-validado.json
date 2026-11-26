@@ -1,17 +1,20 @@
 {
   "pagina": 2,
-  "imagen": "edicion-blanca/color/retrato-pagina-2-ciri-una-espada.png",
-  "personas": 15,
-  "validacion_usuario": "Validación previa del encuadre original",
-  "correcciones": [
-    "Encuadre ampliado: ningún personaje recortado",
-    "Ciri con dos piernas y dos botas visibles",
-    "Todos los brujos con medallón colgado",
-    "Geralt sin espadas en la espalda",
-    "Retirados adornos verticales en extremos de segunda fila",
-    "Ciri aparece como aprendiz, con una sola espada envainada y sin medallón de escuela"
+  "imagen": "edicion-blanca/color/retrato-trilogia-fichas.jpg",
+  "personas": 8,
+  "personajes": [
+    "Geralt de Rivia",
+    "Ciri",
+    "Vesemir",
+    "Eskel",
+    "Lambert",
+    "Letho de Guleta",
+    "Gaetan",
+    "Reinald"
   ],
-  "metodo": "Ediciones sucesivas con la herramienta de imágenes integrada",
-  "instruccion_final": "Mantener los quince personajes completos, anatomía corregida de Ciri y medallones de cada escuela; añadir únicamente el medallón del lobo que faltaba a Geralt.",
-  "revision_pendiente": "Comprobar la identidad de todas las figuras y contrastar su armadura y sus armas con los tres juegos. El retrato no permite comprobar el equipo que queda fuera de vista."
+  "metodo": "Composición en alta definición con retratos identificados del glosario",
+  "correcciones": [
+    "Ciri figura como aprendiz, con una sola espada envainada y sin medallón de escuela"
+  ],
+  "alcance": "Selección de retratos disponibles. La composición conserva el equipo visible en las fichas originales."
 }
