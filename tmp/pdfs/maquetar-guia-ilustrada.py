@@ -31,7 +31,8 @@ order = read("paginacion.json")
 decisions = read("recuadros-decisiones.json")
 illustrations = {int(key): edition / path for key, path in read("ilustraciones.json").items()}
 illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
-cover = edition / "portada-escritorio-vela-apagada-final.png"
+cover = edition / "color/portada-escritorio-vela-apagada.png"
+cover_logo = edition / "color/logotipo-remastered-oficial.png"
 portrait = root / read("retrato-validado.json")["imagen"]
 glossary_art = {
     key: edition / path for key, path in read("ilustraciones-glosario.json").items()
@@ -110,7 +111,7 @@ unmapped = sorted(origin for origin in illustrated_origins if section_background
 if unmapped:
     parser.exit(1, "Faltan fondos asociados a las entradas: " + ", ".join(map(str, unmapped)) + "\n")
 required = (
-    {cover, portrait}
+    {cover, cover_logo, portrait}
     | {section_background(origin) for origin in illustrated_origins}
     | set(glossary_art.values())
 )
@@ -233,6 +234,14 @@ def paint_page(canvas, doc):
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
+    if doc.page == 1:
+        width, height = A4
+        logo = ImageReader(str(cover_logo))
+        logo_width, logo_height = logo.getSize()
+        draw_width = width * 0.68
+        draw_height = draw_width * logo_height / logo_width
+        canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
+                         width=draw_width, height=draw_height, mask="auto")
     furniture(canvas, doc)
 
 pdf = document(str(output))
