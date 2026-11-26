@@ -14,7 +14,7 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 - Aplicar en el maquetador una saturación del 70 % respecto a la imagen original.
 - En las ilustraciones de las Escuelas del Brujo, Geralt debe aparecer de frente, con la armadura de mayor nivel disponible de la escuela que se describe en la página y las dos espadas características de esa escuela envainadas en la espalda. Si la escuela cuenta con ballesta, Geralt debe sostenerla en la mano derecha. Si la escuela carece de ballesta, Geralt debe aparecer con las manos vacías y únicamente las dos espadas como armas.
 - En el glosario, cada personaje y cada criatura del bestiario tiene su propia página y debe aparecer de frente, con una pose libre y una apariencia fiel al juego. La ilustración debe ser fotorrealista y en alta definición.
-
+- En el retrato de la página 2, los brujos de la trilogía deben llevar las armaduras y armas canónicas que les correspondan. Ciri aparece como aprendiz, con una sola espada y sin medallón de ninguna Escuela del Brujo.
 
 ## Archivos de la guía
 
