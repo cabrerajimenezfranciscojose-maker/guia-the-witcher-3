@@ -8,7 +8,10 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 
 ## Criterio para las ilustraciones
 
-La ilustración se muestra a toda página. El texto y el número de página se colocan directamente sobre la imagen, sin difuminados, aclarados, velos ni recuadros de fondo. Al crear o sustituir una ilustración, conserva la escena completa sin aclarar ni desvanecer las zonas donde irá el texto.
+- Usar ilustraciones fotorrealistas, fieles a la escena, el lugar, los personajes o el tema que describe cada página.
+- Mostrar la ilustración a toda página. Colocar el texto y el número de página directamente sobre la imagen, sin difuminados, aclarados, velos ni recuadros de fondo.
+- Aplicar en el maquetador una saturación del 70 % respecto a la imagen original.
+
 
 ## Archivos de la guía
 
