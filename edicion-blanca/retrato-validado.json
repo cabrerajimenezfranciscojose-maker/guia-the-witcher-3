@@ -1,7 +1,7 @@
 {
   "pagina": 2,
   "imagen": "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg",
-  "personas": 19,
+  "personas": 17,
   "personajes": [
     "Geralt de Rivia",
     "Ciri",
@@ -9,8 +9,6 @@
     "Eskel",
     "Lambert",
     "Letho de Guleta",
-    "Gaetan",
-    "Reinald",
     "Yennefer de Vengerberg",
     "Triss Merigold",
     "Keira Metz",
@@ -27,38 +25,9 @@
   "correcciones": [
     "Ciri figura como aprendiz, con una sola espada envainada y sin medallón de escuela"
   ],
-  "alcance": "Brujos que aparecen en The Witcher 3: Wild Hunt y sus expansiones, y aliados que participan en la defensa de Kaer Morhen, incluidos los opcionales. Ciri aparece como aprendiz.",
+  "alcance": "Participantes en la defensa de Kaer Morhen, incluidos los opcionales. Ciri aparece como aprendiz.",
   "revision": {
     "estado": "pendiente",
-    "faltantes_confirmados": [
-      "Kiyan",
-      "Jad Karadin"
-    ],
-    "referencias": [
-      "https://witcher.fandom.com/wiki/Kiyan",
-      "https://witcher.fandom.com/wiki/Jad_Karadin"
-    ],
-    "pendiente_de_verificar": [
-      "Fidelidad de las armas, armaduras y proporciones del equipo",
-      "Rótulos sin recuadros de fondo"
-    ],
-    "boceto": {
-      "formato": "A4 vertical. Una composición a sangre con los retratos a escala uniforme y espacio para el título y el folio.",
-      "rotulos": "Colocar cada nombre sobre una zona despejada de la imagen, sin franjas, velos ni recuadros. Aplicar la saturación del 70 % en el maquetador.",
-      "encuadre": "Reservar espacio suficiente para mostrar el equipo visible a su escala. Mantener a Ciri como aprendiz, con una sola espada y sin medallón de escuela.",
-      "puestos_pendientes": [
-        {
-          "nombre": "Kiyan",
-          "posicion": "Junto a Gaetan, en el grupo de la Escuela del Gato",
-          "referencia": "https://witcher.fandom.com/wiki/Kiyan"
-        },
-        {
-          "nombre": "Jad Karadin",
-          "posicion": "Junto a Kiyan, en el grupo de la Escuela del Gato",
-          "referencia": "https://witcher.fandom.com/wiki/Jad_Karadin"
-        }
-      ]
-    },
     "defensa_kaer_morhen": {
       "presentes": [
         "Geralt de Rivia",
@@ -88,47 +57,19 @@
         "https://guides4gamers.com/witcher-3-wild-hunt/quests/the-battle-of-kaer-morhen/"
       ]
     },
-    "referencias_visuales": {
-      "Kiyan": {
-        "fuente": "https://wiki.eso-ui.com/index.php/Witcher_3:Mad_Kiyan",
-        "nota": "Ficha visual del encuentro bajo la Isla del Templo."
-      },
-      "Jad Karadin": {
-        "fuente": "https://witcher.fandom.com/wiki/Category:The_Witcher_3_images_-_Characters",
-        "nota": "La galería indexa el archivo Jad Karadin.jpg."
-      },
-      "criterios_reutilizacion": "https://www.cdprojektred.com/en/fan-content"
-    },
-    "brujos_the_witcher_3": {
-      "reparto": [
-        "Geralt de Rivia",
-        "Vesemir",
-        "Eskel",
-        "Lambert",
-        "Letho de Guleta",
-        "Gaetan",
-        "Reinald",
-        "Kiyan",
-        "Jad Karadin"
-      ],
-      "criterio": "Personajes con una escena o encuentro en The Witcher 3. Reinald y Kiyan se incluyen por sus encuentros en el juego. Ciri aparece como aprendiz y defensora.",
-      "casos_documentales": [
-        {
-          "nombre": "Kolgrim",
-          "nota": "En Huerto Blanco se encuentran sus restos y su carta.",
-          "fuente": "https://primagames.com/eguides/the-witcher-3-wild-hunt-eguide/treasure-hunts/scavenger-hunt-viper-school-gear/cryptic-notes"
-        },
-        {
-          "nombre": "Aiden",
-          "nota": "Lambert relata su historia, sin un encuentro con Aiden.",
-          "fuente": "https://www.witcher.tools/quests/following-the-thread"
-        }
-      ],
-      "referencias": [
-        "https://witcher.fandom.com/wiki/Witcher",
-        "https://witcher.fandom.com/wiki/Kiyan",
-        "https://witcher.fandom.com/wiki/Jad_Karadin"
-      ]
-    }
+    "pendiente_de_verificar": [
+      "Fidelidad de las armas, armaduras y proporciones del equipo",
+      "Rótulos sin recuadros de fondo"
+    ]
+  },
+  "recorte_composicion": {
+    "ancho": 1584,
+    "alto": 2240,
+    "franja_inferior": 1720,
+    "limites_retrato_central": [
+      664,
+      920
+    ],
+    "color_fondo": "#25221B"
   }
 }
