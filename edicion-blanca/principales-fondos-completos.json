@@ -91,14 +91,25 @@
     "titulo": "La historia de Ciri: El Rey de los Lobos · Velen",
     "pagina": 21,
     "ilustracion": "edicion-blanca/color/pagina-030-corregida.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Ciri y Gretka junto a un arroyo con lobos. La misión incluye lobos y un encuentro posterior con el Rey de los Lobos, que es un hombre lobo.",
+      "pendiente": "Si se ilustra el combate del título, mostrar al hombre lobo en lugar de la manada como protagonista de la escena.",
+      "fuente": "https://www.witcher.tools/quests/ciris-story-the-king-of-the-wolves"
+    }
   },
   {
     "origen": 31,
     "titulo": "Asuntos familiares — La investigación · Velen",
     "pagina": 23,
     "ilustracion": "edicion-blanca/color/renovada-mision-031.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "La habitación muestra signos del altercado. El juego distingue el candelabro roto del dormitorio y el talismán de madera hallado durante el rastreo.",
+      "ajuste_aplicado": "Encabezado claro sobre las vigas oscuras.",
+      "pendiente": "Comprobar el encabezado en el PDF y cotejar el aspecto y la ubicación del talismán.",
+      "fuente": "https://www.witcher.tools/quests/family-matters"
+    }
   },
   {
     "origen": 32,
