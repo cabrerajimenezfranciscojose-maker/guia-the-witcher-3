@@ -123,6 +123,7 @@ if missing:
 red = colors.HexColor("#7A2728")
 stone = colors.HexColor("#63554F")
 title = ParagraphStyle("Título", fontName="Times-Bold", fontSize=28, leading=32, textColor=red, spaceAfter=20)
+mission_opening_title = ParagraphStyle("Título de Misiones principales", parent=title, textColor=colors.HexColor("#FFF4DF"))
 heading = ParagraphStyle("Encabezado", fontName="Times-Bold", fontSize=19, leading=23, textColor=red, spaceBefore=9, spaceAfter=10, keepWithNext=True)
 body = ParagraphStyle("Texto", fontName="Times-Roman", fontSize=12, leading=17, spaceAfter=9, textColor=colors.HexColor("#231C18"))
 choice = ParagraphStyle("Decisión", parent=body, fontSize=11, leading=15, spaceAfter=5)
@@ -185,6 +186,8 @@ def build_story(pdf):
         if use_background or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
         section_style = title if chapter else heading
+        if origin == 17 and use_background:
+            section_style = mission_opening_title
         section_heading = Paragraph(escape(label), section_style)
         section_heading.guide_background = illustration if use_background else None
         if chapter or origin == 2:
