@@ -168,7 +168,11 @@
     "titulo": "Deambulando en la oscuridad — Los símbolos del mago · Velen",
     "pagina": 35,
     "ilustracion": "edicion-blanca/color/renovada-mision-037.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "ajuste_aplicado": "La golondrina y la cabeza de caballo sustituyen los signos geométricos para representar Zireael y la pista de Kelpie.",
+      "fuente": "https://www.witcher.tools/quests/wandering-in-the-dark"
+    }
   },
   {
     "origen": 38,
