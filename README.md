@@ -25,8 +25,8 @@ Las 146 fichas de personajes y las 131 de criaturas tienen una página individua
 | --- | --- |
 | Geralt de Rivia | Girar el rostro hacia el lector. El encuadre tampoco permite comprobar la longitud completa de las espadas. |
 | Cirilla «Ciri» | La mirada va hacia el lector, pero el cuerpo está girado. Ajustar el encuadre frontal y revisar el equipo. |
-| Katakan | Sustituir la vista lateral agachada por una vista frontal. |
-| Basilisco | Orientar la cabeza hacia el lector y revisar el encuadre de las alas. |
+| Katakan | Sustituir la vista lateral agachada por una vista frontal. Cotejar la silueta y los rasgos de murciélago con el diseño del juego. [Entrada del bestiario](https://witcher.fandom.com/wiki/Katakan) |
+| Basilisco | Orientar la cabeza hacia el lector y revisar el encuadre de las alas. Usar la entrada del basilisco de la tercera entrega como referencia para distinguirlo del gallotriz. [Entrada del bestiario](https://witcher-games.fandom.com/wiki/Basilisk_%28creature%29#In_The_Witcher_3:_Wild_Hunt) |
 
 ## Archivos de la guía
 
