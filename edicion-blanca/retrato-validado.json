@@ -39,7 +39,6 @@
       "https://witcher.fandom.com/wiki/Jad_Karadin"
     ],
     "pendiente_de_verificar": [
-      "Lista completa de brujos que aparecen en The Witcher 3: Wild Hunt y sus expansiones",
       "Fidelidad de las armas, armaduras y proporciones del equipo",
       "Rótulos sin recuadros de fondo"
     ],
@@ -99,6 +98,37 @@
         "nota": "La galería indexa el archivo Jad Karadin.jpg."
       },
       "criterios_reutilizacion": "https://www.cdprojektred.com/en/fan-content"
+    },
+    "brujos_the_witcher_3": {
+      "reparto": [
+        "Geralt de Rivia",
+        "Vesemir",
+        "Eskel",
+        "Lambert",
+        "Letho de Guleta",
+        "Gaetan",
+        "Reinald",
+        "Kiyan",
+        "Jad Karadin"
+      ],
+      "criterio": "Personajes con una escena o encuentro en The Witcher 3. Reinald y Kiyan se incluyen por sus encuentros en el juego. Ciri aparece como aprendiz y defensora.",
+      "casos_documentales": [
+        {
+          "nombre": "Kolgrim",
+          "nota": "En Huerto Blanco se encuentran sus restos y su carta.",
+          "fuente": "https://primagames.com/eguides/the-witcher-3-wild-hunt-eguide/treasure-hunts/scavenger-hunt-viper-school-gear/cryptic-notes"
+        },
+        {
+          "nombre": "Aiden",
+          "nota": "Lambert relata su historia, sin un encuentro con Aiden.",
+          "fuente": "https://www.witcher.tools/quests/following-the-thread"
+        }
+      ],
+      "referencias": [
+        "https://witcher.fandom.com/wiki/Witcher",
+        "https://witcher.fandom.com/wiki/Kiyan",
+        "https://witcher.fandom.com/wiki/Jad_Karadin"
+      ]
     }
   }
 }
