@@ -50,12 +50,12 @@
     "origen": 23,
     "titulo": "El incidente de Huerto Blanco · Huerto Blanco",
     "pagina": 11,
-    "ilustracion": "edicion-blanca/color/renovada-mision-023-taberna.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-023-geralt-vesemir.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "La taberna vacía muestra el rastro del altercado. La pared de iluminación uniforme deja espacio para el texto de la página.",
+      "escena": "Geralt y Vesemir se enfrentan a los hombres dentro de la taberna. La composición sitúa la escena antes de que los brujos salgan al encuentro de Yennefer.",
       "fuente": "https://www.youtube.com/watch?v=wX2yKx9AV90",
-      "pendiente": "Sustituir el interior vacío por el encuentro de Geralt y Vesemir dentro de la taberna antes del altercado. Cotejar su indumentaria y la distribución del interior con la secuencia del videojuego. Comprobar la legibilidad en el PDF."
+      "pendiente": "Cotejar los detalles del equipo y del interior con la secuencia del videojuego y comprobar la legibilidad en el PDF."
     }
   },
   {
