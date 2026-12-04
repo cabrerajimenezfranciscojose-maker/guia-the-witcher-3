@@ -234,6 +234,21 @@ def paint_page(canvas, doc):
         width, height = A4
         image, image_width, image_height = background_image(path)
         canvas.saveState()
+        crop = portrait_entry.get("recorte_composicion") if doc.page == 2 else None
+        if crop:
+            image_x = (width - image_width) / 2
+            image_y = (height - image_height) / 2
+            lower_height = image_y + image_height * (1 - crop["franja_inferior"] / crop["alto"])
+            left, right = [
+                image_x + image_width * edge / crop["ancho"]
+                for edge in crop["limites_retrato_central"]
+            ]
+            canvas.setFillColor(colors.HexColor(crop["color_fondo"]))
+            canvas.rect(0, 0, width, lower_height, fill=1, stroke=0)
+            clip = canvas.beginPath()
+            clip.rect(0, lower_height, width, height - lower_height)
+            clip.rect(left, 0, right - left, lower_height)
+            canvas.clipPath(clip, stroke=0)
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
@@ -245,21 +260,6 @@ def paint_page(canvas, doc):
         draw_height = draw_width * logo_height / logo_width
         canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
                          width=draw_width, height=draw_height, mask="auto")
-    if doc.page == 2:
-        pending = portrait_entry.get("revision", {})
-        names = pending.get("faltantes_confirmados", [])
-        if names:
-            width, _ = A4
-            canvas.setFont("Times-Roman", 10)
-            canvas.setFillColor(colors.HexColor("#EEE3D2"))
-            prefix = "Retratos pendientes · "
-            label = prefix + " · ".join(names)
-            canvas.drawCentredString(width / 2, 45, label)
-            x = (width - canvas.stringWidth(label)) / 2 + canvas.stringWidth(prefix)
-            for name, reference in zip(names, pending.get("referencias", [])):
-                name_width = canvas.stringWidth(name)
-                canvas.linkURL(reference, (x, 43, x + name_width, 55), relative=0, thickness=0)
-                x += canvas.stringWidth(name + " · ")
     furniture(canvas, doc)
 
 pdf = document(str(output))
