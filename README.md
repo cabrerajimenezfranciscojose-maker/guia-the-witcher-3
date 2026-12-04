@@ -15,7 +15,7 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 - Aplicar en el maquetador una saturación del 70 % respecto a la imagen original.
 - En las ilustraciones de las Escuelas del Brujo, Geralt debe aparecer de frente, con la armadura de mayor nivel disponible de la escuela que se describe en la página y las dos espadas características de esa escuela envainadas en la espalda. Si la escuela cuenta con ballesta, Geralt debe sostenerla en la mano derecha. Si la escuela carece de ballesta, Geralt debe aparecer con las manos vacías y únicamente las dos espadas como armas.
 - En el glosario, cada personaje y cada criatura del bestiario tiene su propia página y debe aparecer de frente, con una pose libre y una apariencia fiel al juego. La ilustración debe ser fotorrealista y en alta definición.
-- El retrato de la página 2 debe reunir a todos los brujos que aparecen en *The Witcher 3: Wild Hunt* y sus expansiones, con las armaduras y armas canónicas que les correspondan. El retrato también incluye a los aliados que pueden ayudar en la defensa de Kaer Morhen, incluidos los que se incorporan según las decisiones del jugador. Ciri aparece como aprendiz, con una sola espada y sin medallón de ninguna Escuela del Brujo.
+- El retrato de la página 2 reúne únicamente a quienes participan en la defensa de Kaer Morhen, incluidos los aliados que se incorporan según las decisiones del jugador. Las armas y armaduras visibles deben ser canónicas. Ciri aparece como aprendiz, con una sola espada y sin medallón de ninguna Escuela del Brujo.
 
 ## Revisión visual del glosario y el bestiario
 
