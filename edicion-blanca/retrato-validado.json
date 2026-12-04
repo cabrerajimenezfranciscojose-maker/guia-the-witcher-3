@@ -48,6 +48,38 @@
       "Lista completa de brujos que aparecen en la trilogía",
       "Fidelidad de las armas, armaduras y proporciones del equipo",
       "Rótulos sin recuadros de fondo"
-    ]
+    ],
+    "boceto": {
+      "formato": "A4 vertical. Una composición a sangre con los retratos a escala uniforme y espacio para el título y el folio.",
+      "rotulos": "Colocar cada nombre sobre una zona despejada de la imagen, sin franjas, velos ni recuadros. Aplicar la saturación del 70 % en el maquetador.",
+      "encuadre": "Reservar espacio suficiente para mostrar el equipo visible a su escala. Mantener a Ciri como aprendiz, con una sola espada y sin medallón de escuela.",
+      "puestos_pendientes": [
+        {
+          "nombre": "Berengar",
+          "posicion": "Junto al grupo de la Escuela del Lobo",
+          "referencia": "https://witcher.fandom.com/wiki/Berengar"
+        },
+        {
+          "nombre": "Auckes",
+          "posicion": "Junto a Letho, en el grupo de la Escuela de la Víbora",
+          "referencia": "https://witcher.fandom.com/wiki/Auckes"
+        },
+        {
+          "nombre": "Serrit",
+          "posicion": "Junto a Auckes, en el grupo de la Escuela de la Víbora",
+          "referencia": "https://witcher.fandom.com/wiki/Serrit"
+        },
+        {
+          "nombre": "Kiyan",
+          "posicion": "Junto a Gaetan, en el grupo de la Escuela del Gato",
+          "referencia": "https://witcher.fandom.com/wiki/Kiyan"
+        },
+        {
+          "nombre": "Jad Karadin",
+          "posicion": "Junto a Kiyan, en el grupo de la Escuela del Gato",
+          "referencia": "https://witcher.fandom.com/wiki/Jad_Karadin"
+        }
+      ]
+    }
   }
 }
