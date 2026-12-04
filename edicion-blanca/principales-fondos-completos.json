@@ -106,8 +106,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "La habitación muestra signos del altercado. El juego distingue el candelabro roto del dormitorio y el talismán de madera hallado durante el rastreo.",
-      "ajuste_aplicado": "Encabezado claro sobre las vigas oscuras.",
-      "pendiente": "Comprobar el encabezado en el PDF y cotejar el aspecto y la ubicación del talismán.",
+      "pendiente": "Comprobar el encabezado con su color base en el PDF y cotejar el aspecto y la ubicación del talismán.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
@@ -116,28 +115,46 @@
     "titulo": "Una princesa en apuros · Velen",
     "pagina": 25,
     "ilustracion": "edicion-blanca/color/renovada-mision-032.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt llama con la campana a la cabra del hechicero, tal como sucede en la misión.",
+      "fuente": "https://www.witcher.tools/quests/family-matters"
+    }
   },
   {
     "origen": 33,
     "titulo": "Asuntos familiares — La maldición y la doméstica · Velen",
     "pagina": 27,
     "ilustracion": "edicion-blanca/color/renovada-mision-033.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "El incendio del establo forma parte de la misión. La puerta abierta y el caballo fuera son compatibles con un momento posterior al rescate.",
+      "fuente": "https://www.witcher.tools/quests/family-matters"
+    }
   },
   {
     "origen": 34,
     "titulo": "Asuntos familiares — El ritual y los testigos · Velen",
     "pagina": 29,
     "ilustracion": "edicion-blanca/color/renovada-mision-034.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "El ritual del hechicero con la sangre del monstruo corresponde a una de las rutas. La otra ruta sigue al espíritu protector hasta el pescador.",
+      "fuente": "https://www.witcher.tools/quests/family-matters",
+      "pendiente": "Cotejar los participantes y los elementos visibles con la escena concreta del ritual antes de darla por válida."
+    }
   },
   {
     "origen": 35,
     "titulo": "La historia de Ciri: La carrera · Velen",
     "pagina": 31,
     "ilustracion": "edicion-blanca/color/renovada-mision-035.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "La carrera a caballo de Ciri contra el Barón coincide con el episodio.",
+      "fuente": "https://witcher.fandom.com/wiki/Ciri%27s_Story%3A_The_Race",
+      "pendiente": "Cotejar la espada, la vestimenta y los arreos con la escena del juego."
+    }
   },
   {
     "origen": 36,
