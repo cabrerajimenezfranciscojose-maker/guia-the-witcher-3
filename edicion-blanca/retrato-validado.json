@@ -27,25 +27,19 @@
   "correcciones": [
     "Ciri figura como aprendiz, con una sola espada envainada y sin medallón de escuela"
   ],
-  "alcance": "Retratos de la trilogía identificados en el glosario y aliados presentes en Kaer Morhen durante la batalla, incluidos los opcionales. La composición conserva el equipo visible en las fichas originales.",
+  "alcance": "Brujos que aparecen en The Witcher 3: Wild Hunt y sus expansiones, y aliados que participan en la defensa de Kaer Morhen, incluidos los opcionales. Ciri aparece como aprendiz.",
   "revision": {
     "estado": "pendiente",
     "faltantes_confirmados": [
-      "Berengar",
-      "Auckes",
-      "Serrit",
       "Kiyan",
       "Jad Karadin"
     ],
     "referencias": [
-      "https://witcher.fandom.com/wiki/Berengar",
-      "https://witcher.fandom.com/wiki/Auckes",
-      "https://witcher.fandom.com/wiki/Serrit",
       "https://witcher.fandom.com/wiki/Kiyan",
       "https://witcher.fandom.com/wiki/Jad_Karadin"
     ],
     "pendiente_de_verificar": [
-      "Lista completa de brujos que aparecen en la trilogía",
+      "Lista completa de brujos que aparecen en The Witcher 3: Wild Hunt y sus expansiones",
       "Fidelidad de las armas, armaduras y proporciones del equipo",
       "Rótulos sin recuadros de fondo"
     ],
@@ -54,21 +48,6 @@
       "rotulos": "Colocar cada nombre sobre una zona despejada de la imagen, sin franjas, velos ni recuadros. Aplicar la saturación del 70 % en el maquetador.",
       "encuadre": "Reservar espacio suficiente para mostrar el equipo visible a su escala. Mantener a Ciri como aprendiz, con una sola espada y sin medallón de escuela.",
       "puestos_pendientes": [
-        {
-          "nombre": "Berengar",
-          "posicion": "Junto al grupo de la Escuela del Lobo",
-          "referencia": "https://witcher.fandom.com/wiki/Berengar"
-        },
-        {
-          "nombre": "Auckes",
-          "posicion": "Junto a Letho, en el grupo de la Escuela de la Víbora",
-          "referencia": "https://witcher.fandom.com/wiki/Auckes"
-        },
-        {
-          "nombre": "Serrit",
-          "posicion": "Junto a Auckes, en el grupo de la Escuela de la Víbora",
-          "referencia": "https://witcher.fandom.com/wiki/Serrit"
-        },
         {
           "nombre": "Kiyan",
           "posicion": "Junto a Gaetan, en el grupo de la Escuela del Gato",
@@ -111,14 +90,6 @@
       ]
     },
     "referencias_visuales": {
-      "Berengar": {
-        "fuente": "https://witcher-games.fandom.com/wiki/Category:The_Witcher_images_—_Major_characters",
-        "nota": "Captura de cuerpo entero de 298 × 767 píxeles."
-      },
-      "Auckes_y_Serrit": {
-        "fuente": "https://witcher-games.fandom.com/wiki/Category:The_Witcher_2_images_—_Screenshots",
-        "nota": "Captura compartida de 1280 × 720, sin encuadres individuales."
-      },
       "Kiyan": {
         "fuente": "https://wiki.eso-ui.com/index.php/Witcher_3:Mad_Kiyan",
         "nota": "Ficha visual del encuentro bajo la Isla del Templo."
