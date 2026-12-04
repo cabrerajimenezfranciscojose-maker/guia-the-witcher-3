@@ -252,7 +252,14 @@ def paint_page(canvas, doc):
             width, _ = A4
             canvas.setFont("Times-Roman", 10)
             canvas.setFillColor(colors.HexColor("#EEE3D2"))
-            canvas.drawCentredString(width / 2, 45, "Retratos pendientes · " + " · ".join(names))
+            prefix = "Retratos pendientes · "
+            label = prefix + " · ".join(names)
+            canvas.drawCentredString(width / 2, 45, label)
+            x = (width - canvas.stringWidth(label)) / 2 + canvas.stringWidth(prefix)
+            for name, reference in zip(names, pending.get("referencias", [])):
+                name_width = canvas.stringWidth(name)
+                canvas.linkURL(reference, (x, 43, x + name_width, 55), relative=0, thickness=0)
+                x += canvas.stringWidth(name + " · ")
     furniture(canvas, doc)
 
 pdf = document(str(output))
