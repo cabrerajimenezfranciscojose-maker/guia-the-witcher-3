@@ -216,7 +216,7 @@ def furniture(canvas, document):
     width, height = A4
     canvas.setFont("Times-Roman", 9)
     folio = str(document.page)
-    canvas.setFillColor(stone)
+    canvas.setFillColor(colors.HexColor("#EEE3D2") if document.page == 2 else stone)
     if document.page > 1:
         canvas.drawString(document.leftMargin, height - 37, running_header)
     canvas.drawRightString(width - document.rightMargin, 31, folio)
