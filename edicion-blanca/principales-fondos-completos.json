@@ -54,8 +54,8 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "La taberna vacía muestra el rastro del altercado. La pared de iluminación uniforme deja espacio para el texto de la página.",
-      "fuente": "https://www.neoseeker.com/the-witcher-3-wild-hunt/The_Incident_at_White_Orchard",
-      "pendiente": "Comprobar la legibilidad del texto y el folio sobre el nuevo fondo en el PDF."
+      "fuente": "https://www.youtube.com/watch?v=wX2yKx9AV90",
+      "pendiente": "Sustituir el interior vacío por el encuentro de Geralt y Vesemir dentro de la taberna antes del altercado. Cotejar su indumentaria y la distribución del interior con la secuencia del videojuego. Comprobar la legibilidad en el PDF."
     }
   },
   {
@@ -106,7 +106,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "La habitación muestra signos del altercado. El juego distingue el candelabro roto del dormitorio y el talismán de madera hallado durante el rastreo.",
-      "pendiente": "Comprobar el encabezado con su color base en el PDF y cotejar el aspecto y la ubicación del talismán.",
+      "pendiente": "Representar a Geralt examinando el candelabro roto y el mueble dañado en el dormitorio. Reservar el talismán para el momento posterior del rastreo. Comprobar el encabezado en el PDF.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
