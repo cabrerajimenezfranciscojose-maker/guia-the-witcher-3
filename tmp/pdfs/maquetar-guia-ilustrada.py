@@ -131,14 +131,16 @@ illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent
 def append_glossary_page(story, label, key, level, content="", fallback=None):
     story.append(PageBreak())
     background = glossary_art.get(key, fallback)
-    if key.startswith("personaje:") and key in glossary_art:
+    if level == 2 and key not in glossary_art:
+        parser.exit(1, f"Falta la ilustración individual de la ficha: {key}\n")
+    if key.startswith("personaje:"):
         story.append(Spacer(1, 250))
     section_heading = Paragraph(escape(label), title)
     section_heading.guide_background = background
     section_heading.guide_bookmark = (label, key, level)
     story.append(section_heading)
     if content:
-        style = illustrated_profile if level == 2 and key in glossary_art else body
+        style = illustrated_profile if level == 2 else body
         story.append(Paragraph(escape(content).replace("\n", "<br/>"), style))
 
 
@@ -161,7 +163,7 @@ def build_story(pdf):
                 character_background = glossary_art.get("personajes", illustrations[origin])
                 append_glossary_page(story, "Personajes", "personajes", 1, fallback=character_background)
                 for name, details in sorted(profile_blocks(characters), key=lambda profile: spanish_sort(profile[0])):
-                    append_glossary_page(story, name, f"personaje:{name}", 2, details, fallback=character_background)
+                    append_glossary_page(story, name, f"personaje:{name}", 2, details)
             continue
         if 471 <= origin <= 518:
             if re.match(r"^4\.\d+ · ", label):
@@ -170,7 +172,7 @@ def build_story(pdf):
                 family_background = glossary_art.get(family_key, illustrations[origin])
                 append_glossary_page(story, family, family_key, 1, fallback=family_background)
             for name, details in profile_blocks(content):
-                append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details, fallback=family_background)
+                append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details)
             continue
         boxes = decisions.get(str(origin), [])
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
