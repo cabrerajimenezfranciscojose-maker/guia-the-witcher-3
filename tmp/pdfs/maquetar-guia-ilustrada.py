@@ -189,7 +189,7 @@ def build_story(pdf):
         section_style = title if chapter else heading
         if origin == 17 and use_background:
             section_style = mission_opening_title
-        elif origin == 31 and use_background:
+        elif origin in {31, 33} and use_background:
             section_style = light_mission_heading
         section_heading = Paragraph(escape(label), section_style)
         section_heading.guide_background = illustration if use_background else None
