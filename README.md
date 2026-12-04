@@ -17,6 +17,17 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 - En el glosario, cada personaje y cada criatura del bestiario tiene su propia página y debe aparecer de frente, con una pose libre y una apariencia fiel al juego. La ilustración debe ser fotorrealista y en alta definición.
 - El retrato de la página 2 debe reunir a todos los brujos que aparecen en los tres juegos de la trilogía, con las armaduras y armas canónicas que les correspondan. El retrato también incluye a los aliados que pueden ayudar en la defensa de Kaer Morhen, incluidos los que se incorporan según las decisiones del jugador. Ciri aparece como aprendiz, con una sola espada y sin medallón de ninguna Escuela del Brujo.
 
+## Revisión visual del glosario y el bestiario
+
+Las 146 fichas de personajes y las 131 de criaturas tienen una página individual y un archivo de ilustración distinto. La revisión de la pose frontal y de la fidelidad al juego sigue en curso.
+
+| Ficha revisada | Comprobación pendiente o corrección necesaria |
+| --- | --- |
+| Geralt de Rivia | Girar el rostro hacia el lector. El encuadre tampoco permite comprobar la longitud completa de las espadas. |
+| Cirilla «Ciri» | La mirada va hacia el lector, pero el cuerpo está girado. Ajustar el encuadre frontal y revisar el equipo. |
+| Katakan | Sustituir la vista lateral agachada por una vista frontal. |
+| Basilisco | Orientar la cabeza hacia el lector y revisar el encuadre de las alas. |
+
 ## Archivos de la guía
 
 - [Texto de las misiones y fichas](edicion-blanca/contenido-maquetado.json)
