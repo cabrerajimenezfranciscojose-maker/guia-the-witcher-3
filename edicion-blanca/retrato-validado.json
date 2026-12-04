@@ -27,5 +27,23 @@
   "correcciones": [
     "Ciri figura como aprendiz, con una sola espada envainada y sin medallón de escuela"
   ],
-  "alcance": "Retratos de la trilogía identificados en el glosario y aliados presentes en Kaer Morhen durante la batalla, incluidos los opcionales. La composición conserva el equipo visible en las fichas originales."
+  "alcance": "Retratos de la trilogía identificados en el glosario y aliados presentes en Kaer Morhen durante la batalla, incluidos los opcionales. La composición conserva el equipo visible en las fichas originales.",
+  "revision": {
+    "estado": "pendiente",
+    "faltantes_confirmados": [
+      "Berengar",
+      "Auckes",
+      "Serrit"
+    ],
+    "referencias": [
+      "https://witcher.fandom.com/wiki/Berengar",
+      "https://witcher.fandom.com/wiki/Auckes",
+      "https://witcher.fandom.com/wiki/Serrit"
+    ],
+    "pendiente_de_verificar": [
+      "Lista completa de brujos que aparecen en la trilogía",
+      "Fidelidad de las armas, armaduras y proporciones del equipo",
+      "Rótulos sin recuadros de fondo"
+    ]
+  }
 }
