@@ -4,35 +4,59 @@
     "titulo": "1 · Misiones principales",
     "pagina": 5,
     "ilustracion": "edicion-blanca/color/apertura-misiones-principales-completa.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Apertura de capítulo con mapa decorativo, brújula y correspondencia.",
+      "pendiente": "Comprobar el contraste del encabezado sobre el fondo en el PDF."
+    }
   },
   {
     "origen": 18,
     "titulo": "Prólogo · Kaer Morhen",
     "pagina": 6,
     "ilustracion": "edicion-blanca/color/prologo-kaer-morhen-nuevo.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "El entrenamiento de Ciri en el sueño del prólogo está representado.",
+      "fuente": "https://www.witcher.tools/quests/kaer-morhen",
+      "pendiente": "Comprobar la fidelidad y las proporciones del equipo visible."
+    }
   },
   {
     "origen": 21,
     "titulo": "Lila y grosellas · Huerto Blanco",
     "pagina": 7,
     "ilustracion": "edicion-blanca/color/renovada-mision-021.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "La llegada a caballo de Geralt y Vesemir a Huerto Blanco coincide con la misión.",
+      "fuente": "https://www.witcher.tools/quests/lilac-and-gooseberries",
+      "pendiente": "Comprobar el equipo visible con una referencia del juego."
+    }
   },
   {
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
     "pagina": 9,
     "ilustracion": "edicion-blanca/color/renovada-mision-022.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "La imagen muestra al grifo descendiendo ante Geralt y Vesemir con un carro. La emboscada del juego usa un señuelo de oveja y Vesemir entrega una ballesta a Geralt justo antes del ataque.",
+      "fuente": "https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/now-its-time-to-chec",
+      "pendiente": "Si la escena representa la emboscada inicial, mostrar el señuelo y la ballesta."
+    }
   },
   {
     "origen": 23,
     "titulo": "El incidente de Huerto Blanco · Huerto Blanco",
     "pagina": 11,
     "ilustracion": "edicion-blanca/color/renovada-mision-023.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "La imagen muestra la taberna vacía con huellas del altercado. El choque en la taberna forma parte de la misión.",
+      "fuente": "https://www.neoseeker.com/the-witcher-3-wild-hunt/The_Incident_at_White_Orchard",
+      "pendiente": "Comprobar la legibilidad del texto sobre las vigas oscuras y la puerta iluminada."
+    }
   },
   {
     "origen": 25,
