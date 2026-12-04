@@ -33,7 +33,8 @@ illustrations = {int(key): edition / path for key, path in read("ilustraciones.j
 illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
 cover = edition / "color/portada-escritorio-vela-apagada.png"
 cover_logo = edition / "color/logotipo-remastered-oficial.png"
-portrait = root / read("retrato-validado.json")["imagen"]
+portrait_entry = read("retrato-validado.json")
+portrait = root / portrait_entry["imagen"]
 glossary_art = {
     key: edition / path for key, path in read("ilustraciones-glosario.json").items()
 }
@@ -244,6 +245,14 @@ def paint_page(canvas, doc):
         draw_height = draw_width * logo_height / logo_width
         canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
                          width=draw_width, height=draw_height, mask="auto")
+    if doc.page == 2:
+        pending = portrait_entry.get("revision", {})
+        names = pending.get("faltantes_confirmados", [])
+        if names:
+            width, _ = A4
+            canvas.setFont("Times-Roman", 10)
+            canvas.setFillColor(colors.HexColor("#EEE3D2"))
+            canvas.drawCentredString(width / 2, 45, "Retratos pendientes · " + " · ".join(names))
     furniture(canvas, doc)
 
 pdf = document(str(output))
