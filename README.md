@@ -8,6 +8,7 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 
 ## Criterio para las ilustraciones
 
+- Cotejar cada ilustración de misión con una referencia visual de la escena correspondiente en The Witcher 3. Representar el momento descrito en la página, con el escenario, los personajes, el equipo y los objetos relevantes tal como aparecen en el juego. Incluir a Geralt de Rivia o a Ciri cuando participen en ese momento.
 - Todas las páginas de la guía, salvo las del atlas, deben llevar una ilustración fotorrealista en alta definición y fiel al contenido de la página.
 - En todas las ilustraciones, las armaduras y armas de Geralt y de cualquier otro personaje deben ser canónicas del juego.
 - Las armas deben conservar el tamaño y las proporciones que tienen en el juego, en relación con el personaje que las usa y con la escala y perspectiva de la escena. Las espadas deben representarse a su tamaño real, sin acortar sus hojas ni reducirlas a miniaturas.
