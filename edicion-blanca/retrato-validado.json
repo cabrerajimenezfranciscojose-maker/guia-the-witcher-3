@@ -80,6 +80,35 @@
           "referencia": "https://witcher.fandom.com/wiki/Jad_Karadin"
         }
       ]
+    },
+    "defensa_kaer_morhen": {
+      "presentes": [
+        "Geralt de Rivia",
+        "Ciri",
+        "Vesemir",
+        "Eskel",
+        "Lambert",
+        "Yennefer de Vengerberg",
+        "Triss Merigold",
+        "Avallac’h"
+      ],
+      "opcionales": [
+        "Letho de Guleta",
+        "Keira Metz",
+        "Vernon Roche",
+        "Ves",
+        "Armiño",
+        "Hjalmar an Craite",
+        "Folan",
+        "Vigi el Loco",
+        "Zoltan Chivay"
+      ],
+      "nota": "Avallac’h está presente y ayuda a Ciri al final de la defensa. Folan y Vigi acompañan a Hjalmar si sobreviven a la misión de Undvik. Letho figura una sola vez, como brujo y defensor opcional.",
+      "referencias": [
+        "https://primagames.com/eguides/the-witcher-3-wild-hunt-eguide/quest-walkthrough-act-ii/main-quest-the-battle-of-kaer-morhen/old-friends",
+        "https://witcher.fandom.com/wiki/The_Battle_of_Kaer_Morhen",
+        "https://guides4gamers.com/witcher-3-wild-hunt/quests/the-battle-of-kaer-morhen/"
+      ]
     }
   }
 }
