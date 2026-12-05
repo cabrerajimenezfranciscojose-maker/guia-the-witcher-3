@@ -27,12 +27,12 @@
     "origen": 21,
     "titulo": "Lila y grosellas · Huerto Blanco",
     "pagina": 7,
-    "ilustracion": "edicion-blanca/color/renovada-mision-021.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-021-sardinilla.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "La llegada a caballo de Geralt y Vesemir a Huerto Blanco coincide con la misión.",
-      "fuente": "https://www.witcher.tools/quests/lilac-and-gooseberries",
-      "pendiente": "Comprobar el equipo visible con una referencia del juego."
+      "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
+      "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
+      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y comprobar la legibilidad en el PDF."
     }
   },
   {

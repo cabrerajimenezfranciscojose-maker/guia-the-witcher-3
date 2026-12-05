@@ -41,7 +41,7 @@ jobs:
           secciones = json.loads(Path("edicion-blanca/paginacion.json").read_text(encoding="utf-8"))
           for seccion in secciones:
               origen = seccion["origen"]
-              if origen not in {17, 22, 23, 30, 31}:
+              if origen not in {17, 21, 22, 23, 30, 31}:
                   continue
               titulo = " ".join(seccion["titulo"].split())
               coincidencias = [
