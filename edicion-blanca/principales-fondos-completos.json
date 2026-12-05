@@ -164,7 +164,12 @@
     "titulo": "La persecución de la bruja · Velen",
     "pagina": 33,
     "ilustracion": "edicion-blanca/color/renovada-mision-036.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt encuentra el cráneo que abre el portal en la cabaña antes de reunirse con Keira.",
+      "pendiente": "Representar el hallazgo del cráneo con Geralt en la cabaña. El generador bloqueó la primera edición.",
+      "fuente": "https://www.youtube.com/watch?v=PrREluJShUM"
+    }
   },
   {
     "origen": 37,
@@ -181,8 +186,13 @@
     "origen": 38,
     "titulo": "Deambulando en la oscuridad — La Cacería y la salida · Velen",
     "pagina": 37,
-    "ilustracion": "edicion-blanca/color/renovada-mision-038.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": "edicion-blanca/color/renovada-mision-038-nithral.png",
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt y Keira se enfrentan a Nithral en las ruinas subterráneas. La imagen muestra a Nithral con un hacha y retira la cúpula del combate.",
+      "pendiente": "Cotejar la arquitectura, la armadura y el hacha de Nithral y verificar la legibilidad en el PDF.",
+      "fuente": "https://www.youtube.com/watch?v=W62TX8-03tI"
+    }
   },
   {
     "origen": 39,
