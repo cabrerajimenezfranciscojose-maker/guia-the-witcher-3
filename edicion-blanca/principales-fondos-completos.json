@@ -102,11 +102,11 @@
     "origen": 31,
     "titulo": "Asuntos familiares — La investigación · Velen",
     "pagina": 23,
-    "ilustracion": "edicion-blanca/color/renovada-mision-031.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-031-candelabro.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "La habitación muestra signos del altercado. El juego distingue el candelabro roto del dormitorio y el talismán de madera hallado durante el rastreo.",
-      "pendiente": "Representar a Geralt examinando el candelabro roto y el mueble dañado en el dormitorio. Reservar el talismán para el momento posterior del rastreo. Comprobar el encabezado en el PDF.",
+      "escena": "Geralt examina el candelabro roto junto al armario dañado. Se ven el vino derramado y el retrato del barón y Anna.",
+      "pendiente": "Cotejar la posición de las pistas y el equipo visible con el videojuego. Comprobar el encabezado y la legibilidad en el PDF.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
