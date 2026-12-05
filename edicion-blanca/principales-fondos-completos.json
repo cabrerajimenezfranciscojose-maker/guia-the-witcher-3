@@ -222,15 +222,25 @@
     "origen": 41,
     "titulo": "La Loma de los Susurros · Velen",
     "pagina": 43,
-    "ilustracion": "edicion-blanca/color/renovada-mision-041.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": "edicion-blanca/color/renovada-mision-041-arbol.png",
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt se acerca a la gruta bajo el árbol, con el guardián al fondo.",
+      "pendiente": "Cotejar el equipo y las criaturas con el videojuego y verificar la legibilidad en el PDF.",
+      "fuente": "https://www.youtube.com/watch?v=i4dvcr2y1eQ"
+    }
   },
   {
     "origen": 42,
     "titulo": "La historia de Ciri: La huida de la ciénaga · Velen",
     "pagina": 45,
-    "ilustracion": "edicion-blanca/color/renovada-mision-042.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": "edicion-blanca/color/renovada-mision-042-sabuesos.png",
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Ciri huye por la ciénaga con dos sabuesos de la Cacería Salvaje al fondo.",
+      "pendiente": "Cotejar el equipo y las criaturas con el videojuego y verificar la legibilidad en el PDF.",
+      "fuente": "https://www.youtube.com/watch?v=STFlC66JniU"
+    }
   },
   {
     "origen": 43,
