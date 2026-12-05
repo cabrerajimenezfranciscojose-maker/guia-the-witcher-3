@@ -7,7 +7,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Apertura de capítulo con mapa decorativo, brújula y correspondencia.",
-      "pendiente": "Comprobar el contraste del encabezado sobre el fondo en el PDF."
+      "pendiente": "Comprobado en la página física 4 del PDF: el título rojo pierde contraste sobre la ventana y la piedra. Recomponer el fondo para que el encabezado quede sobre una superficie uniforme del propio escenario."
     }
   },
   {
@@ -43,7 +43,7 @@
     "revision_visual": {
       "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
       "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
-      "pendiente": "Cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego y comprobar la legibilidad en el PDF."
+      "pendiente": "El título y el cuerpo se leen en la página física 7 del PDF. Revisar el contraste del folio en la esquina inferior derecha y cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego."
     }
   },
   {
@@ -55,7 +55,7 @@
     "revision_visual": {
       "escena": "Geralt y Vesemir se enfrentan a los hombres dentro de la taberna. La composición sitúa la escena antes de que los brujos salgan al encuentro de Yennefer.",
       "fuente": "https://www.youtube.com/watch?v=wX2yKx9AV90",
-      "pendiente": "Cotejar los detalles del equipo y del interior con la secuencia del videojuego y comprobar la legibilidad en el PDF."
+      "pendiente": "En la página física 8 del PDF, la estructura de madera dificulta la lectura del título y el cuerpo. Recomponer el interior para dejar una superficie uniforme detrás del texto. Cotejar también el equipo y los detalles interiores con la secuencia del juego."
     }
   },
   {
@@ -106,7 +106,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt examina el candelabro roto junto al armario dañado. Se ven el vino derramado y el retrato del barón y Anna.",
-      "pendiente": "El candelabro roto, el armario dañado y el vino derramado corresponden al registro del dormitorio. Cotejar la posición de los fragmentos y del retrato y comprobar el equipo visible, el encabezado y la legibilidad en el PDF.",
+      "pendiente": "El título y el cuerpo se leen en la página física 14 del PDF. Revisar el contraste del folio sobre el mueble y cotejar el equipo y la posición de los fragmentos y el retrato.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
