@@ -106,7 +106,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt examina el candelabro roto junto al armario dañado. Se ven el vino derramado y el retrato del barón y Anna.",
-      "pendiente": "Cotejar la posición de las pistas y el equipo visible con el videojuego. Comprobar el encabezado y la legibilidad en el PDF.",
+      "pendiente": "El candelabro roto, el armario dañado y el vino derramado corresponden al registro del dormitorio. Cotejar la posición de los fragmentos y del retrato y comprobar el equipo visible, el encabezado y la legibilidad en el PDF.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
@@ -141,7 +141,7 @@
     "revision_visual": {
       "escena": "El ritual del hechicero con la sangre del monstruo corresponde a una de las rutas. La otra ruta sigue al espíritu protector hasta el pescador.",
       "fuente": "https://www.witcher.tools/quests/family-matters",
-      "pendiente": "Cotejar los participantes y los elementos visibles con la escena concreta del ritual antes de darla por válida."
+      "pendiente": "La imagen corresponde a la rama del ritual de sangre: Geralt protege al hechicero y mantiene encendidos tres braseros mientras aparecen espectros. Cotejar con la grabación la forma de los braseros, el paraje y los adornos rituales. Referencia de juego: https://www.youtube.com/watch?v=dqC285NLbuU"
     }
   },
   {
