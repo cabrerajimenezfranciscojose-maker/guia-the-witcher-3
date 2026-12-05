@@ -38,12 +38,12 @@
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
     "pagina": 9,
-    "ilustracion": "edicion-blanca/color/renovada-mision-022.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-022-senuelo.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "La imagen muestra al grifo descendiendo ante Geralt y Vesemir con un carro. La emboscada del juego usa un señuelo de oveja y Vesemir entrega una ballesta a Geralt justo antes del ataque.",
-      "fuente": "https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/now-its-time-to-chec",
-      "pendiente": "Si la escena representa la emboscada inicial, mostrar el señuelo y la ballesta."
+      "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
+      "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
+      "pendiente": "Cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego y comprobar la legibilidad en el PDF."
     }
   },
   {
