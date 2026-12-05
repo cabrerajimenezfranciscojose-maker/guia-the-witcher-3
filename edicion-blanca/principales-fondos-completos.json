@@ -95,7 +95,8 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Ciri acompaña a Gretka por el cauce arbolado, antes del encuentro posterior con el Rey de los Lobos.",
-      "pendiente": "El render de la página física 13 confirmó que la imagen se aplica. Se despejó el cielo donde las ramas dificultaban la lectura. Verificar el contraste en la nueva compilación y cotejar la indumentaria y la espada de Ciri.",
+      "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 13 de la compilación 143.",
+      "pendiente": "Revisar el contraste del folio en la esquina inferior y cotejar con el juego la indumentaria y la espada de Ciri.",
       "fuente": "https://www.youtube.com/watch?v=R4Uv-8KZHQc"
     }
   },
