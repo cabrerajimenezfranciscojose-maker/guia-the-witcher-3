@@ -27,25 +27,25 @@
     "origen": 21,
     "titulo": "Lila y grosellas · Huerto Blanco",
     "pagina": 7,
-    "ilustracion": "edicion-blanca/color/renovada-mision-021-sardinilla.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-021-sardinilla-folio.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
       "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
       "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 6 de la compilación 145.",
-      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y revisar el contraste del folio en la esquina inferior derecha."
+      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y verificar en el PDF el contraste del folio sobre el camino despejado."
     }
   },
   {
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
     "pagina": 9,
-    "ilustracion": "edicion-blanca/color/renovada-mision-022-senuelo.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-022-senuelo-folio.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
       "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
-      "pendiente": "El título y el cuerpo se leen en la página física 7 del PDF. Revisar el contraste del folio en la esquina inferior derecha y cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego."
+      "pendiente": "El título y el cuerpo se leen en la página física 7 del PDF. Verificar en el PDF el contraste del folio sobre el camino despejado y cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego."
     }
   },
   {
