@@ -20,7 +20,7 @@
     "revision_visual": {
       "escena": "Ciri practica el equilibrio con los ojos vendados, junto al péndulo de entrenamiento, en el sueño de Geralt.",
       "fuente": "https://www.youtube.com/watch?v=v_3OCNJS4S0",
-      "pendiente": "Cotejar la estructura del péndulo, la posición de los personajes y el equipo. Comprobar la legibilidad en el PDF."
+      "pendiente": "Cotejar la estructura del péndulo, la posición de los personajes y el equipo. En la página física 5 de la compilación 147, el castillo y los árboles dificultan la lectura: bajar su silueta para dejar cielo abierto detrás del texto."
     }
   },
   {
@@ -144,19 +144,19 @@
     "revision_visual": {
       "escena": "El ritual del hechicero con la sangre del monstruo corresponde a una de las rutas. La otra ruta sigue al espíritu protector hasta el pescador.",
       "fuente": "https://www.witcher.tools/quests/family-matters",
-      "pendiente": "La imagen corresponde a la rama del ritual de sangre: Geralt protege al hechicero y mantiene encendidos tres braseros mientras aparecen espectros. Se retiraron el tótem y las alfombras y se simplificaron los tres braseros. Cotejar su forma y el paraje con la grabación. Comprobar la legibilidad en el PDF. Referencia de juego: https://www.youtube.com/watch?v=dqC285NLbuU"
+      "pendiente": "La imagen corresponde a la rama del ritual de sangre: Geralt protege al hechicero y mantiene encendidos tres braseros mientras aparecen espectros. Se retiraron el tótem y las alfombras y se simplificaron los tres braseros. Cotejar la forma de los braseros y el paraje con la grabación. En la página física 17 de la compilación 147, las ramas y el cielo oscuro reducen el contraste; despejar la parte superior de la composición. Referencia de juego: https://www.youtube.com/watch?v=dqC285NLbuU"
     }
   },
   {
     "origen": 35,
     "titulo": "La historia de Ciri: La carrera · Velen",
     "pagina": 31,
-    "ilustracion": "edicion-blanca/color/renovada-mision-035-sendero.png",
+    "ilustracion": "edicion-blanca/color/renovada-mision-035-sendero-cielo.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "La carrera a caballo de Ciri contra el Barón coincide con el episodio.",
       "fuente": "https://witcher.fandom.com/wiki/Ciri%27s_Story%3A_The_Race",
-      "pendiente": "La carrera de Ciri y el barón discurre por un sendero arbolado hacia una torre en ruinas. La versión revisada muestra el sendero, la torre en ruinas y una sola espada envainada en la espalda de Ciri. Cotejar la indumentaria y los arreos y comprobar la legibilidad en el PDF. Referencia de juego: https://www.youtube.com/watch?v=cwQs5KXzPoI"
+      "pendiente": "La carrera de Ciri y el barón discurre por un sendero arbolado hacia una torre en ruinas. La versión revisada muestra el sendero, la torre en ruinas y una sola espada envainada en la espalda de Ciri. Cotejar la indumentaria y los arreos. Se despejó el cielo donde las ramas dificultaban la lectura en la página física 18 de la compilación 147. Verificar el nuevo render. Referencia de juego: https://www.youtube.com/watch?v=cwQs5KXzPoI"
     }
   },
   {
