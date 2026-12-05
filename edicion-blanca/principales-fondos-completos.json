@@ -198,15 +198,25 @@
     "origen": 39,
     "titulo": "Las Damas del Bosque — El rastro de dulces · Velen",
     "pagina": 39,
-    "ilustracion": "edicion-blanca/color/renovada-mision-039.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": "edicion-blanca/color/renovada-mision-039-camino.png",
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt sigue el rastro de dulces por la ciénaga hasta el asentamiento.",
+      "pendiente": "Cotejar el equipo y los detalles del escenario con el videojuego y verificar la legibilidad en el PDF.",
+      "fuente": "https://www.youtube.com/watch?v=7G6J55wvvMA"
+    }
   },
   {
     "origen": 40,
     "titulo": "Las Damas del Bosque — El encargo de las Damas · Velen",
     "pagina": 41,
-    "ilustracion": "edicion-blanca/color/renovada-mision-040.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": "edicion-blanca/color/renovada-mision-040-tapiz.png",
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Geralt y la anciana aparecen ante el tapiz en la escena del encargo.",
+      "pendiente": "Cotejar el equipo y los detalles del escenario con el videojuego y verificar la legibilidad en el PDF.",
+      "fuente": "https://www.youtube.com/watch?v=7G6J55wvvMA"
+    }
   },
   {
     "origen": 41,
