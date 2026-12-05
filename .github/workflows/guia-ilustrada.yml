@@ -31,11 +31,34 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils
           mkdir -p output/pdf/revision
-          for pagina in 5 9 11 23; do
-            pdftoppm -f "$pagina" -l "$pagina" -r 120 -png -singlefile \
-              output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf \
-              "output/pdf/revision/pagina-$pagina"
-          done
+          python - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          pdf = "output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf"
+          texto = subprocess.check_output(["pdftotext", "-layout", pdf, "-"], text=True)
+          secciones = json.loads(Path("edicion-blanca/paginacion.json").read_text(encoding="utf-8"))
+          for seccion in secciones:
+              origen = seccion["origen"]
+              if origen not in {17, 22, 23, 31}:
+                  continue
+              titulo = " ".join(seccion["titulo"].split())
+              coincidencias = [
+                  numero for numero, pagina in enumerate(texto.split("\f"), start=1)
+                  if titulo in " ".join(pagina.split())
+              ]
+              if not coincidencias:
+                  print(f"No se localizó el encabezado: {titulo}", flush=True)
+                  continue
+              numero = str(coincidencias[-1])
+              print(f"{titulo}: página física {numero}", flush=True)
+              subprocess.run(
+                  ["pdftoppm", "-f", numero, "-l", numero, "-r", "120",
+                   "-png", "-singlefile", pdf, f"output/pdf/revision/origen-{origen}-pagina-{numero}"],
+                  check=True,
+              )
+          PY
       - uses: actions/upload-artifact@v4
         with:
           name: paginas-de-revision
