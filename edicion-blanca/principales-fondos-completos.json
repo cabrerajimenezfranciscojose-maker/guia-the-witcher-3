@@ -3,11 +3,11 @@
     "origen": 17,
     "titulo": "1 · Misiones principales",
     "pagina": 5,
-    "ilustracion": "edicion-blanca/color/apertura-misiones-principales-completa.png",
+    "ilustracion": "edicion-blanca/color/apertura-misiones-principales-mapa.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Apertura de capítulo con mapa decorativo, brújula y correspondencia.",
-      "pendiente": "Comprobado en la página física 4 del PDF: el título rojo pierde contraste sobre la ventana y la piedra. Recomponer el fondo para que el encabezado quede sobre una superficie uniforme del propio escenario."
+      "pendiente": "El nuevo fondo sitúa el título sobre una pared de cal iluminada y el folio sobre madera clara. Comprobar ambos en el PDF de la nueva compilación."
     }
   },
   {
