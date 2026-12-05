@@ -32,7 +32,8 @@
     "revision_visual": {
       "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
       "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
-      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y comprobar la legibilidad en el PDF."
+      "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 6 de la compilación 145.",
+      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y revisar el contraste del folio en la esquina inferior derecha."
     }
   },
   {
