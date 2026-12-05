@@ -7,7 +7,8 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Apertura de capítulo con mapa decorativo, brújula y correspondencia.",
-      "pendiente": "El nuevo fondo sitúa el título sobre una pared de cal iluminada y el folio sobre madera clara. Comprobar ambos en el PDF de la nueva compilación."
+      "comprobacion_pdf": "Encabezado, título y folio legibles en la página física 4 de la compilación 139.",
+      "fuente": "https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/actions/runs/47478403024"
     }
   },
   {
