@@ -33,7 +33,7 @@
       "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
       "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
       "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 6 de la compilación 145.",
-      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y verificar en el PDF el contraste del folio sobre el camino despejado."
+      "pendiente": "Cotejar los arreos y el equipo visible con la secuencia del juego y desplazar el borde del camino hacia la derecha: en la prueba local, el folio 6 sigue sobre vegetación oscura."
     }
   },
   {
@@ -45,7 +45,7 @@
     "revision_visual": {
       "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
       "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
-      "pendiente": "El título y el cuerpo se leen en la página física 7 del PDF. Verificar en el PDF el contraste del folio sobre el camino despejado y cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego."
+      "pendiente": "El título y el cuerpo se leen en la página física 7 del PDF. El folio 7 se lee en una prueba local con la tipografía, el color y la posición del maquetador. Cotejar la forma del señuelo y de la ballesta con la secuencia del videojuego."
     }
   },
   {
@@ -97,7 +97,7 @@
     "revision_visual": {
       "escena": "Ciri acompaña a Gretka por el cauce arbolado, antes del encuentro posterior con el Rey de los Lobos.",
       "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 13 de la compilación 143.",
-      "pendiente": "Verificar en PDF el contraste del folio sobre la piedra del cauce y cotejar con el juego la indumentaria y la espada de Ciri.",
+      "pendiente": "El folio 13 se lee sobre la piedra del cauce en una prueba local del maquetador. Cotejar con el juego la indumentaria y la espada de Ciri.",
       "fuente": "https://www.youtube.com/watch?v=R4Uv-8KZHQc"
     }
   },
@@ -109,7 +109,7 @@
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt examina el candelabro roto junto al armario dañado. Se ven el vino derramado y el retrato del barón y Anna.",
-      "pendiente": "El título y el cuerpo se leen en la página física 14 del PDF. Revisar el contraste del folio sobre el nuevo suelo de piedra y cotejar el equipo y la posición de los fragmentos y el retrato.",
+      "pendiente": "El título y el cuerpo se leen en la página física 14 del PDF. El folio 14 se lee sobre el suelo de piedra en una prueba local del maquetador. Cotejar el equipo y la posición de los fragmentos y el retrato.",
       "fuente": "https://www.witcher.tools/quests/family-matters"
     }
   },
@@ -156,7 +156,7 @@
     "revision_visual": {
       "escena": "La carrera a caballo de Ciri contra el Barón coincide con el episodio.",
       "fuente": "https://witcher.fandom.com/wiki/Ciri%27s_Story%3A_The_Race",
-      "pendiente": "La carrera de Ciri y el barón discurre por un sendero arbolado hacia una torre en ruinas. La versión revisada muestra el sendero, la torre en ruinas y una sola espada envainada en la espalda de Ciri. El encabezado, el título y el cuerpo se leen en la página física 18 de la compilación 148. Cotejar la indumentaria y los arreos con la grabación y verificar en PDF el contraste del folio sobre el sendero despejado. Referencia de juego: https://www.youtube.com/watch?v=cwQs5KXzPoI"
+      "pendiente": "La carrera de Ciri y el barón discurre por un sendero arbolado hacia una torre en ruinas. La versión revisada muestra el sendero, la torre en ruinas y una sola espada envainada en la espalda de Ciri. El encabezado, el título y el cuerpo se leen en la página física 18 de la compilación 148. Cotejar la indumentaria y los arreos con la grabación y ensanchar el sendero hacia la derecha: en la prueba local, el folio 18 todavía se cruza con vegetación y sombras. Referencia de juego: https://www.youtube.com/watch?v=cwQs5KXzPoI"
     }
   },
   {
