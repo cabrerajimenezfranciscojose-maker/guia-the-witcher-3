@@ -26,3 +26,18 @@ jobs:
           name: guia-the-witcher-3-ilustrada
           path: output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf
           if-no-files-found: error
+      - name: Renderizar páginas con ilustraciones en revisión
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends poppler-utils
+          mkdir -p output/pdf/revision
+          for pagina in 5 9 11 23; do
+            pdftoppm -f "$pagina" -l "$pagina" -r 120 -png -singlefile \
+              output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf \
+              "output/pdf/revision/pagina-$pagina"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paginas-de-revision
+          path: output/pdf/revision/*.png
+          if-no-files-found: error
