@@ -44,6 +44,7 @@ El generador bloqueó las siguientes propuestas durante la revisión de la image
 | Bestiario · Katakan | Ejemplar frontal y de cuerpo entero, con orejas puntiagudas, hocico de murciélago, melena y garras alargadas. | [Modelo del bestiario](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/enemy/vampires/katakans) |
 | Bestiario · Alghul | Ejemplar frontal de cuerpo entero, agazapado sobre las cuatro extremidades, con cabeza humanoide y espinas dorsales conservadas. | [Captura del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) |
 | Gwynt · Balista | Balista de madera de los Reinos del Norte, completa y a toda página. El generador rechazó la solicitud. | [Carta del videojuego](https://br.millenium.gg/guias/13224.html?page=3) |
+| Gwynt · Fuerza de defensa bovina | Chort de cuerpo entero, con cornamenta y anatomía cotejadas con la carta. El generador bloqueó la imagen. | [Carta del videojuego](https://witcher.fandom.com/wiki/Bovine_Defense_Force) |
 
 ## Archivos de la guía
 
