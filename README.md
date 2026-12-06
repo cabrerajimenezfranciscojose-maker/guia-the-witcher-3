@@ -28,6 +28,7 @@ Las 146 fichas de personajes y las 131 de criaturas tienen una página individua
 | Geralt de Rivia | Girar el rostro hacia el lector. El encuadre tampoco permite comprobar la longitud completa de las espadas. |
 | Cirilla «Ciri» | La mirada va hacia el lector, pero el cuerpo está girado. Ajustar el encuadre frontal y revisar el equipo. |
 | Katakan | Sustituir la vista lateral agachada por una vista frontal. Cotejar la silueta y los rasgos de murciélago con el diseño del juego. [Entrada del bestiario](https://witcher.fandom.com/wiki/Katakan) |
+| Alghul | Sustituir el hocico y la silueta caninos por la anatomía humanoide del modelo del juego y conservar las espinas dorsales. El generador bloqueó la propuesta de sustitución. [Entrada del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) |
 
 ## Archivos de la guía
 
