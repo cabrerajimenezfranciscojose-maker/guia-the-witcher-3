@@ -30,6 +30,20 @@ Las 146 fichas de personajes y las 131 de criaturas tienen una página individua
 | Katakan | Sustituir la vista lateral agachada por una vista frontal. Cotejar la silueta y los rasgos de murciélago con el diseño del juego. [Entrada del bestiario](https://witcher.fandom.com/wiki/Katakan) |
 | Alghul | Sustituir el hocico y la silueta caninos por la anatomía humanoide del modelo del juego y conservar las espinas dorsales. El generador bloqueó la propuesta de sustitución. [Entrada del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) |
 
+## Propuestas pendientes de revisión por Soporte
+
+El generador bloqueó las siguientes propuestas durante la revisión de la imagen. Se conserva la descripción para retomar la generación cuando se aclare el bloqueo. Los fondos provisionales siguen asignados en la guía.
+
+| Entrada | Composición pendiente | Referencia del videojuego |
+| --- | --- | --- |
+| 383 · Guerras del Vino | Geralt examina la carta del sabotaje junto a los plantones de arquespora en el almacén oculto. | [Secuencia de la misión](https://www.youtube.com/watch?v=_IpF6AaEe6c) |
+| 397 · Ventajas de ser un recluso | Geralt, con camisa y pantalones de preso y sin armas, guarda el martillo y el cincel detrás del ladrillo suelto. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/the-perks-of-being-a-jailbird/) |
+| 766 · El anfiteatro | Geralt enciende una de las velas del recorrido en el anfiteatro en ruinas, de cuerpo entero y con las espadas envainadas. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/but-other-than-that-how-did-you-enjoy-the-play/) |
+| 767 · Un jardinero infiel | Geralt se agacha junto al cofre recién descubierto entre los barriles y la leña de la tonelería. | [Secuencia de la misión](https://www.youtube.com/watch?v=EUVY2EpctZE) |
+| 768 · Escapismo aplicado | Geralt bucea hacia el cofre dentro de la cámara élfica sumergida, con el equipo del juego. | [Secuencia de la misión](https://www.youtube.com/watch?v=PZcabvSYjSo) |
+| Bestiario · Katakan | Ejemplar frontal y de cuerpo entero, con orejas puntiagudas, hocico de murciélago, melena y garras alargadas. | [Modelo del bestiario](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/enemy/vampires/katakans) |
+| Bestiario · Alghul | Ejemplar frontal de cuerpo entero, agazapado sobre las cuatro extremidades, con cabeza humanoide y espinas dorsales conservadas. | [Captura del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) |
+
 ## Archivos de la guía
 
 - [Texto de las misiones y fichas](edicion-blanca/contenido-maquetado.json)
