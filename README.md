@@ -34,19 +34,20 @@ Las 146 fichas de personajes y las 131 de criaturas tienen una página individua
 
 El generador bloqueó las siguientes propuestas durante la revisión de la imagen. Se conserva la descripción para retomar la generación cuando se aclare el bloqueo. Los fondos provisionales siguen asignados en la guía.
 
-| Entrada | Composición pendiente | Referencia del videojuego |
-| --- | --- | --- |
-| 383 · Guerras del Vino | Geralt examina la carta del sabotaje junto a los plantones de arquespora en el almacén oculto. | [Secuencia de la misión](https://www.youtube.com/watch?v=_IpF6AaEe6c) |
-| 397 · Ventajas de ser un recluso | Geralt, con camisa y pantalones de preso y sin armas, guarda el martillo y el cincel detrás del ladrillo suelto. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/the-perks-of-being-a-jailbird/) |
-| 766 · El anfiteatro | Geralt enciende una de las velas del recorrido en el anfiteatro en ruinas, de cuerpo entero y con las espadas envainadas. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/but-other-than-that-how-did-you-enjoy-the-play/) |
-| 767 · Un jardinero infiel | Geralt se agacha junto al cofre recién descubierto entre los barriles y la leña de la tonelería. | [Secuencia de la misión](https://www.youtube.com/watch?v=EUVY2EpctZE) |
-| 768 · Escapismo aplicado | Geralt bucea hacia el cofre dentro de la cámara élfica sumergida, con el equipo del juego. | [Secuencia de la misión](https://www.youtube.com/watch?v=PZcabvSYjSo) |
-| 765 · Las cuitas del joven François | Geralt recupera las joyas enterradas al pie de la estatua en la finca Cutterin. | [Secuencia de la misión](https://www.rpguides.de/the-witcher-3/quests/die-leiden-des-jungen-francois-the-suffering-of-young-francois.htm) |
-| 770 · Esperando a Goe y Doh | Geralt se sumerge en el Sansretour para recuperar el cofre junto a la embarcación partida. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/waiting-for-goe-and-doh/) |
-| Bestiario · Katakan | Ejemplar frontal y de cuerpo entero, con orejas puntiagudas, hocico de murciélago, melena y garras alargadas. | [Modelo del bestiario](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/enemy/vampires/katakans) |
-| Bestiario · Alghul | Ejemplar frontal de cuerpo entero, agazapado sobre las cuatro extremidades, con cabeza humanoide y espinas dorsales conservadas. | [Captura del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) |
-| Gwynt · Balista | Balista de madera de los Reinos del Norte, completa y a toda página. El generador rechazó la solicitud. | [Carta del videojuego](https://br.millenium.gg/guias/13224.html?page=3) |
-| Gwynt · Fuerza de defensa bovina | Chort de cuerpo entero, con cornamenta y anatomía cotejadas con la carta. El generador bloqueó la imagen. | [Carta del videojuego](https://witcher.fandom.com/wiki/Bovine_Defense_Force) |
+| Entrada | Composición pendiente | Referencia del videojuego | ID de solicitud |
+| --- | --- | --- | --- |
+| 383 · Guerras del Vino | Geralt examina la carta del sabotaje junto a los plantones de arquespora en el almacén oculto. | [Secuencia de la misión](https://www.youtube.com/watch?v=_IpF6AaEe6c) | `b71557ea-6b16-402d-93cd-a767751851c9` |
+| 397 · Ventajas de ser un recluso | Geralt, con camisa y pantalones de preso y sin armas, guarda el martillo y el cincel detrás del ladrillo suelto. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/the-perks-of-being-a-jailbird/) | `1d845742-3aac-4be2-ab3a-baddf74568d2` |
+| 766 · El anfiteatro | Geralt enciende una de las velas del recorrido en el anfiteatro en ruinas, de cuerpo entero y con las espadas envainadas. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/but-other-than-that-how-did-you-enjoy-the-play/) | `b543af5f-d148-40af-99f6-9701944c56a3` |
+| 767 · Un jardinero infiel | Geralt se agacha junto al cofre recién descubierto entre los barriles y la leña de la tonelería. | [Secuencia de la misión](https://www.youtube.com/watch?v=EUVY2EpctZE) | `15ca99bb-76cc-434b-bc39-818d776a7edb` |
+| 768 · Escapismo aplicado | Geralt bucea hacia el cofre dentro de la cámara élfica sumergida, con el equipo del juego. | [Secuencia de la misión](https://www.youtube.com/watch?v=PZcabvSYjSo) | `80966b5a-d835-444a-a2af-867578c7916f` |
+| 765 · Las cuitas del joven François | Geralt recupera las joyas enterradas al pie de la estatua en la finca Cutterin. | [Secuencia de la misión](https://www.rpguides.de/the-witcher-3/quests/die-leiden-des-jungen-francois-the-suffering-of-young-francois.htm) | `7a1f14a3-62c2-4005-917c-33fa9db68185` |
+| 770 · Esperando a Goe y Doh | Geralt se sumerge en el Sansretour para recuperar el cofre junto a la embarcación partida. | [Capturas de la misión](https://mmo4ever.com/witcher/blood-and-wine/waiting-for-goe-and-doh/) | `efa1f13a-69fc-4ee2-93ca-27a493834ca8` |
+| Bestiario · Katakan | Ejemplar frontal y de cuerpo entero, con orejas puntiagudas, hocico de murciélago, melena y garras alargadas. | [Modelo del bestiario](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/enemy/vampires/katakans) | `4e314169-ba5d-4bcd-8105-3fe08cb9b433` |
+| Bestiario · Alghul | Ejemplar frontal de cuerpo entero, agazapado sobre las cuatro extremidades, con cabeza humanoide y espinas dorsales conservadas. | [Captura del bestiario](https://orcz.com/Witcher_3%3A_Alghoul) | `a8f99023-7e2c-41c0-843b-9874adc5237f` |
+| Gwynt · Balista | Balista de madera de los Reinos del Norte, completa y a toda página. El generador rechazó la solicitud. | [Carta del videojuego](https://br.millenium.gg/guias/13224.html?page=3) | `46579dab-ee6f-4721-8ee7-10ae332044da` |
+| Gwynt · Fuerza de defensa bovina | Chort de cuerpo entero, con cornamenta y anatomía cotejadas con la carta. El generador bloqueó la imagen. | [Carta del videojuego](https://witcher.fandom.com/wiki/Bovine_Defense_Force) | `d2e47760-5f5b-4d60-be40-b7a30c4521a1` |
+| Gwynt · Ingeniero de asedio | Ingeniero nilfgaardiano con capucha oscura y capas de cuero, junto a la estructura de madera del puesto de trabajo. | [Carta del videojuego](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/gwent/unit-cards-2/siege-engineer) | `fa7387ac-23ff-4cda-bb01-f76f75211033` |
 
 ## Archivos de la guía
 
