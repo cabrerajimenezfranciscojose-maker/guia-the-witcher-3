@@ -16,3 +16,13 @@ Fecha de revisión: 2026-12-08.
 2. Comprobar los mapeos de páginas y fondos principales, además del catálogo del glosario.
 3. Ejecutar el maquetador y revisar el PDF, en particular páginas con imágenes renovadas.
 4. Integrar únicamente las correcciones justificadas a main mediante revisión.
+
+## Comprobación adicional de diferencias y rutas
+
+- Comparación por SHA entre el árbol de main y el de la rama antigua: **326 imágenes con contenido distinto** (34 de glosario, 274 de páginas, 16 escenas renovadas y 2 imágenes adicionales). Las diferencias de tamaño o SHA no determinan por sí solas cuál versión es visualmente correcta.
+- Comprobadas las **822** rutas de `edicion-blanca/ilustraciones.json`: 0 ausentes.
+- Comprobadas las **139** rutas de `edicion-blanca/principales-fondos-completos.json`: 0 ausentes.
+- Comprobada la ruta de `edicion-blanca/retrato-validado.json`: existe.
+- Total de referencias comprobadas en estos catálogos y el glosario: **1.469**, todas con archivos existentes (no implica 1.469 archivos distintos).
+- Inspección estática del maquetador: `ImageEnhance.Color(raster).enhance(0.70)` aplica saturación 70 % al renderizado; no equivale a ejecutar ni validar visualmente el PDF.
+- **Decisión provisional:** conservar las imágenes actuales de main y no fusionar a ciegas la rama antigua.
