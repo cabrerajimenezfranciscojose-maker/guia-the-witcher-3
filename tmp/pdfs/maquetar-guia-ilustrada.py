@@ -62,11 +62,21 @@ def is_atlas(origin):
     return 814 <= origin <= 824
 
 
-@lru_cache(maxsize=2)
-def background_image(path):
+@lru_cache(maxsize=42)
+def background_image(path, page_number=None):
     with Image.open(path) as source:
         raster = ImageOps.exif_transpose(source).convert("RGB")
         width, height = raster.size
+        if page_number is not None and 21 <= page_number <= 40:
+            # Velo crema degradado para mantener legible el texto sobre la ilustración.
+            overlay = Image.new("RGBA", raster.size, (255, 246, 225, 0))
+            alpha = Image.new("L", raster.size, 0)
+            fade_height = int(height * 0.38)
+            fade = Image.linear_gradient("L").resize((1, fade_height))
+            fade = Image.eval(fade, lambda value: int(205 * (255 - value) / 255))
+            alpha.paste(fade, (0, 0))
+            overlay.putalpha(alpha)
+            raster = Image.alpha_composite(raster.convert("RGBA"), overlay).convert("RGB")
         page_width, page_height = A4
         scale = max(page_width / width, page_height / height)
         if min(width, height) < 720 or max(width, height) < 1280:
@@ -232,7 +242,7 @@ def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
     if path is not None:
         width, height = A4
-        image, image_width, image_height = background_image(path)
+        image, image_width, image_height = background_image(path, doc.page)
         canvas.saveState()
         crop = portrait_entry.get("recorte_composicion") if doc.page == 2 else None
         if crop:
