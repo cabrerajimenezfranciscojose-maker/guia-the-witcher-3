@@ -72,7 +72,7 @@ def background_image(path, page_number=None):
             overlay = Image.new("RGBA", raster.size, (255, 246, 225, 0))
             alpha = Image.new("L", raster.size, 0)
             fade_height = int(height * 0.38)
-            fade = Image.linear_gradient("L").resize((1, fade_height))
+            fade = Image.linear_gradient("L").resize((width, fade_height))
             fade = Image.eval(fade, lambda value: int(205 * (255 - value) / 255))
             alpha.paste(fade, (0, 0))
             overlay.putalpha(alpha)
