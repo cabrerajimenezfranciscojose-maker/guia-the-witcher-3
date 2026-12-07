@@ -64,3 +64,21 @@ jobs:
           name: paginas-de-revision
           path: output/pdf/revision/*.png
           if-no-files-found: error
+
+      - name: Preparar vista ligera de las páginas 21 a 40
+        run: |
+          mkdir -p output/pdf/vista-21-40
+          pdftoppm -f 21 -l 40 -r 90 -jpeg -jpegopt quality=78,optimize=y \
+            output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf \
+            output/pdf/vista-21-40/pagina
+          python - <<'PY'
+          from pathlib import Path
+          for archivo in sorted(Path("output/pdf/vista-21-40").glob("pagina-*.jpg")):
+              numero = int(archivo.stem.split("-")[-1])
+              archivo.rename(archivo.with_name(f"pagina-{numero:03d}.jpg"))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vista-ilustrada-paginas-21-a-40
+          path: output/pdf/vista-21-40/*.jpg
+          if-no-files-found: error
