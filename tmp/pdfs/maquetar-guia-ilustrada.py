@@ -211,16 +211,15 @@ def build_story(pdf):
     return story
 
 
-running_header = "THE WITCHER 3   /   EL DIARIO DE GERALT"
+running_header = ""  # Modelo de página 9: sin encabezado
 
 
 def furniture(canvas, document):
     width, height = A4
-    canvas.setFont("Times-Roman", 9)
+    canvas.setFont("Times-Bold", 9)
     folio = str(document.page)
-    canvas.setFillColor(stone)
-    if document.page > 1:
-        canvas.drawString(document.leftMargin, height - 37, running_header)
+    canvas.setFillColor(colors.HexColor("#D71920"))
+    # Sin cabecera ni línea de pie, como en la página 9 aprobada.
     canvas.drawRightString(width - document.rightMargin, 31, folio)
 
 # Lay out the text first so the section selected for each actual page can
