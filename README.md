@@ -6,6 +6,10 @@ Guía ilustrada en español para el juego base, *Hearts of Stone* y *Blood and W
 
 - [Compilaciones de la guía ilustrada](https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/actions/workflows/guia-ilustrada.yml). Abre la ejecución correcta más reciente y descarga `guia-the-witcher-3-ilustrada` en **Artifacts**. El ZIP contiene el PDF.
 
+## Criterios editoriales y visuales vigentes
+
+La especificación consolidada y prevalente está en [criterio-ilustraciones-guia.md](criterio-ilustraciones-guia.md), que también establece las reglas de texto, tipografías, ornamentación y página 9 aprobada. En caso de contradicción, prevalece ese documento. El texto se narra en primera persona por Geralt y se mantiene la estructura editorial aprobada de 9 partes y 72 capítulos.
+
 ## Criterio para las ilustraciones
 
 - Cotejar cada ilustración de misión con una referencia visual de la escena correspondiente en The Witcher 3. Representar el momento descrito en la página, con el escenario, los personajes, el equipo y los objetos relevantes tal como aparecen en el juego. Incluir a Geralt de Rivia siempre que su presencia sea posible y coherente con el momento del juego. Si la página describe una acción de Geralt, mostrarlo realizándola junto a los objetos o las pistas relevantes. Incluir también a Ciri cuando participe en la escena.
