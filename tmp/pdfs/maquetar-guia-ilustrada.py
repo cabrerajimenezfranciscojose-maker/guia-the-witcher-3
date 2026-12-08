@@ -73,6 +73,7 @@ def background_image(path, page_number=None):
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
         opacity = 0.80
+        raster = ImageEnhance.Color(raster).enhance(0.50)
         raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
