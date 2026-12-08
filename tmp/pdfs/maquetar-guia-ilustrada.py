@@ -67,22 +67,12 @@ def background_image(path, page_number=None):
     with Image.open(path) as source:
         raster = ImageOps.exif_transpose(source).convert("RGB")
         width, height = raster.size
-        if page_number is not None and 21 <= page_number <= 40:
-            # Velo crema degradado para mantener legible el texto sobre la ilustración.
-            overlay = Image.new("RGBA", raster.size, (255, 246, 225, 0))
-            alpha = Image.new("L", raster.size, 0)
-            fade_height = int(height * 0.38)
-            fade = Image.linear_gradient("L").resize((width, fade_height))
-            fade = Image.eval(fade, lambda value: int(205 * (255 - value) / 255))
-            alpha.paste(fade, (0, 0))
-            overlay.putalpha(alpha)
-            raster = Image.alpha_composite(raster.convert("RGBA"), overlay).convert("RGB")
         page_width, page_height = A4
         scale = max(page_width / width, page_height / height)
         if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
-        ImageEnhance.Color(raster).enhance(0.70).save(jpeg, format="JPEG", quality=95)
+        ImageEnhance.Color(raster).enhance(0.50).save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
     return ImageReader(jpeg), width * scale, height * scale
 
