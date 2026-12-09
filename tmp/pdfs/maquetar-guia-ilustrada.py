@@ -6,9 +6,15 @@ import unicodedata
 from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from xml.sax.saxutils import escape
 
-from PIL import Image, ImageEnhance, ImageOps
+from PIL import Image, ImageOps
+from fontTools.ttLib import TTFont as VariableFont
+from fontTools.varLib.instancer import instantiateVariableFont
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.enums import TA_CENTER
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -61,9 +67,24 @@ def section_background(origin):
 def is_atlas(origin):
     return 814 <= origin <= 824
 
+def unillustrated_origins():
+    result = set()
+    in_systems = False
+    has_parts = any(re.match(r"^PARTE\s+[IVXLCDM]+\b", e["titulo"].strip(), re.I) for e in order)
+    for entry in order:
+        label = entry["titulo"].strip()
+        section_boundary = re.match(r"^PARTE\s+[IVXLCDM]+\b" if has_parts else r"^\d+ · ", label, re.I)
+        if section_boundary:
+            in_systems = bool(re.search(r"sistemas y mec[aá]nicas", label, re.I))
+        if in_systems or (isinstance(entry["origen"], int) and is_atlas(entry["origen"])):
+            result.add(entry["origen"])
+    return result
+
+no_background = unillustrated_origins()
+
 
 @lru_cache(maxsize=42)
-def background_image(path, page_number=None):
+def background_image(path, is_cover=False):
     with Image.open(path) as source:
         raster = ImageOps.exif_transpose(source).convert("RGB")
         width, height = raster.size
@@ -72,10 +93,8 @@ def background_image(path, page_number=None):
         if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
-        opacity = 1.0 if page_number == 1 else 0.80
-        # Páginas revisadas: conservar todo el color original (100 %).
-        saturation = 1.0 if 1 <= (page_number or 0) <= 10 else 0.50
-        raster = ImageEnhance.Color(raster).enhance(saturation)
+        opacity = 1.0 if is_cover else 0.80
+        # Saturación original al 100 % en toda la guía, sin velo crema.
         raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
@@ -111,7 +130,7 @@ def document(destination):
 
 illustrated_origins = {
     entry["origen"] for entry in order
-    if entry["origen"] in texts and entry["origen"] != 1 and not is_atlas(entry["origen"])
+    if entry["origen"] in texts and entry["origen"] != 1 and entry["origen"] not in no_background
 }
 unmapped = sorted(origin for origin in illustrated_origins if section_background(origin) is None)
 if unmapped:
@@ -125,13 +144,122 @@ missing = sorted(path for path in required if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
 
-red = colors.HexColor("#7A2728")
-stone = colors.HexColor("#63554F")
-title = ParagraphStyle("Título", fontName="Times-Bold", fontSize=28, leading=32, textColor=red, spaceAfter=20)
-heading = ParagraphStyle("Encabezado", fontName="Times-Bold", fontSize=19, leading=23, textColor=red, spaceBefore=9, spaceAfter=10, keepWithNext=True)
-body = ParagraphStyle("Texto", fontName="Times-Roman", fontSize=12, leading=17, spaceAfter=9, textColor=colors.HexColor("#231C18"))
-choice = ParagraphStyle("Decisión", parent=body, fontSize=11, leading=15, spaceAfter=5)
+# Criterios editoriales vigentes: utilizar las fuentes originales incluidas
+# en el repositorio, sin sustituirlas por fuentes del sistema.
+resources = edition / "maquetacion"
+typography = read("tipografia-unificada.json")
+sizes = typography["tamanos_pt"]
+FONT_SPECS = (
+    ("Cinzel", "Cinzel-variable.ttf", 700),
+    ("LibreBaskerville", "LibreBaskerville-variable.ttf", 400),
+    ("LibreBaskerville-Bold", "LibreBaskerville-variable.ttf", 700),
+    ("LibreBaskerville-Italic", "LibreBaskerville-Italic-variable.ttf", 400),
+    ("LibreBaskerville-BoldItalic", "LibreBaskerville-Italic-variable.ttf", 700),
+)
+
+def register_fonts():
+    # ReportLab incrusta instancias estáticas TTF; los originales OFL se
+    # conservan intactos en el repositorio junto con sus licencias.
+    with TemporaryDirectory(prefix="diario-fuentes-") as directory:
+        for name, filename, weight in FONT_SPECS:
+            source = resources / filename
+            with VariableFont(source) as variable:
+                static = instantiateVariableFont(variable, {"wght": weight}, updateFontNames=True)
+                target = Path(directory) / (name + ".ttf")
+                static.save(target)
+                static.close()
+                pdfmetrics.registerFont(TTFont(name, str(target)))
+    pdfmetrics.registerFontFamily(
+        "LibreBaskerville", normal="LibreBaskerville", bold="LibreBaskerville-Bold",
+        italic="LibreBaskerville-Italic", boldItalic="LibreBaskerville-BoldItalic",
+    )
+    pdfmetrics.registerFontFamily("Cinzel", normal="Cinzel", bold="Cinzel",
+                                  italic="Cinzel", boldItalic="Cinzel")
+
+register_fonts()
+
+red = colors.HexColor(typography["relleno"])
+white = colors.HexColor(typography["contorno"])
+title = ParagraphStyle("Título", fontName="Cinzel", fontSize=sizes["titulo_principal"], leading=29,
+                       textColor=red, alignment=TA_CENTER, spaceAfter=12, keepWithNext=True)
+heading = ParagraphStyle("Misión", parent=title, fontSize=sizes["mision"], leading=23, spaceBefore=5)
+subtitle = ParagraphStyle("Subtítulo", parent=title, fontSize=sizes["subtitulo"], leading=19, spaceBefore=5)
+body = ParagraphStyle("Texto", fontName="LibreBaskerville", fontSize=sizes["cuerpo"], leading=17,
+                      spaceAfter=9, textColor=red)
+choice = ParagraphStyle("Nota y decisión", parent=body, fontSize=sizes["notas"], leading=15, spaceAfter=5)
 illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent=185)
+
+class OutlinedParagraph(Paragraph):
+    """Texto rojo vivo, con un contorno blanco que no tape el relleno."""
+    def beginText(self, x, y):
+        self.canv.setStrokeColor(white)
+        self.canv.setLineJoin(1)
+        self.canv.setLineWidth(0.30 if self.style.fontSize <= 14 else 0.45)
+        text = super().beginText(x, y)
+        text.setTextRenderMode(2)  # Relleno rojo y trazo blanco
+        return text
+
+# Se usa el gráfico EXACTO aprobado por el autor, no un lobo esquemático
+# ni espadas dibujadas. El PNG conserva el detalle y la transparencia.
+ornament_path = resources / "ornamento-cabecera.png"
+with Image.open(ornament_path) as source:
+    ornament = source.convert("RGBA")
+ORN_W, ORN_H = ornament.size
+# Cortes sobre los segmentos horizontales lisos; medallón y adornos
+# próximos al círculo conservan siempre sus proporciones.
+cut_left, cut_right = round(ORN_W * 0.24), round(ORN_W * 0.76)
+ORNAMENT_SLICES = tuple(
+    ImageReader(ornament.crop((a, 0, b, ORN_H)))
+    for a, b in ((0, cut_left), (cut_left, cut_right), (cut_right, ORN_W))
+)
+
+class OrnamentalHeading(OutlinedParagraph):
+    """Centra título y medallón, extiende los extremos al ancho real del título."""
+    def wrap(self, availWidth, availHeight):
+        width, text_height = super().wrap(availWidth, availHeight)
+        # ReportLab sabe el ancho exacto de cada línea tras ajustarla.
+        lines = self.blPara.lines
+        if self.blPara.kind == 0:
+            line_widths = [self._wrapWidths[min(i, len(self._wrapWidths)-1)] - line[0]
+                           for i, line in enumerate(lines)]
+        else:
+            line_widths = [self._wrapWidths[min(i, len(self._wrapWidths)-1)] - line.extraSpace
+                           for i, line in enumerate(lines)]
+        self.orn_width = min(width, max(line_widths, default=0))
+        # Reducción del medallón al 60 % del tamaño original proporcional;
+        # los dos extremos se extienden sin deformar la pieza circular.
+        self.orn_scale = typography["ornamento"]["escala_medallon"] * self.orn_width / ORN_W
+        self.orn_height = ORN_H * self.orn_scale
+        self.text_height = text_height
+        self.orn_gap = 3
+        self.height = text_height + self.orn_height + self.orn_gap
+        return width, self.height
+
+    def split(self, availWidth, availHeight):
+        # El título y su adorno nunca pasan separados a otra página.
+        return []
+
+    def draw(self):
+        canvas = self.canv
+        full_height = self.height
+        canvas.saveState()
+        try:
+            self.height = self.text_height
+            canvas.translate(0, self.orn_height + self.orn_gap)
+            super().draw()
+        finally:
+            self.height = full_height
+            canvas.restoreState()
+        center_width = (cut_right - cut_left) * self.orn_scale
+        wing_width = (self.orn_width - center_width) / 2
+        x = (self.width - self.orn_width) / 2
+        # Cada lado ocupa la mitad del espacio restante; el medallón se
+        # mantiene centrado y los extremos coinciden con el título.
+        for image, draw_width in zip(ORNAMENT_SLICES, (wing_width, center_width, wing_width)):
+            if draw_width > 0:
+                canvas.drawImage(image, x, 0, width=draw_width, height=self.orn_height, mask="auto")
+            x += draw_width
+
 
 
 def append_glossary_page(story, label, key, level, content="", fallback=None):
@@ -141,13 +269,13 @@ def append_glossary_page(story, label, key, level, content="", fallback=None):
         parser.exit(1, f"Falta la ilustración individual de la ficha: {key}\n")
     if key.startswith("personaje:"):
         story.append(Spacer(1, 250))
-    section_heading = Paragraph(escape(label), title)
+    section_heading = OrnamentalHeading(escape(label), title if level == 0 else subtitle)
     section_heading.guide_background = background
     section_heading.guide_bookmark = (label, key, level)
     story.append(section_heading)
     if content:
         style = illustrated_profile if level == 2 else body
-        story.append(Paragraph(escape(content).replace("\n", "<br/>"), style))
+        story.append(OutlinedParagraph(escape(content).replace("\n", "<br/>"), style))
 
 
 def build_story(pdf):
@@ -184,13 +312,16 @@ def build_story(pdf):
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
         chapter = bool(re.match(r"^\d+ · ", label))
         illustration = section_background(origin)
-        use_background = not is_atlas(origin) and illustration is not None
+        use_background = origin not in no_background and illustration is not None
         if not content and not boxes and not chapter and illustration is None:
             continue
         if use_background or mission or chapter or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
-        section_style = title if chapter else heading
-        section_heading = Paragraph(escape(label), section_style)
+        region_heading = bool(re.match(r"^\d+\.\d+ · ", label))
+        section_style = title if chapter or origin == 3 else subtitle if region_heading or not mission else heading
+        # La página del relato inicial no lleva título.
+        section_heading = (Spacer(1, 1) if origin == 2
+                           else OrnamentalHeading(escape(label), section_style))
         section_heading.guide_background = illustration if use_background else None
         if chapter or origin == 2:
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 0)
@@ -199,11 +330,11 @@ def build_story(pdf):
         story.append(section_heading)
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
-                story.append(Paragraph(escape(block).replace("\n", "<br/>"), body))
+                story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
         for group in boxes:
-            elements = [Paragraph("<b>" + escape(group["tema"]) + "</b>", choice)]
+            elements = [OutlinedParagraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
-                elements.append(Paragraph("<b>" + escape(option["respuesta"]) + "</b><br/>" + escape(option["consecuencia"]), choice))
+                elements.append(OutlinedParagraph("<b>" + escape(option["respuesta"]) + "</b><br/>" + escape(option["consecuencia"]), choice))
             table = Table([[element] for element in elements], colWidths=[pdf.width], splitByRow=1)
             table.setStyle(TableStyle([
                 ("LEFTPADDING", (0, 0), (-1, -1), 11),
@@ -219,23 +350,19 @@ running_header = ""  # Modelo de página 9: sin encabezado
 
 def furniture(canvas, document):
     width, height = A4
-    canvas.setFont("Times-Bold", 9)
     folio = str(document.page)
-    canvas.setFillColor(colors.HexColor("#D71920"))
-    # Sin cabecera ni línea de pie, como en la página 9 aprobada.
-    if 2 <= document.page <= 10:
-        canvas.saveState()
-        canvas.setFillColor(colors.red)
-        canvas.setStrokeColor(colors.white)
-        canvas.setLineWidth(0.45)
-        text = canvas.beginText(width - document.rightMargin - canvas.stringWidth(folio, "Times-Bold", 9), 31)
-        text.setFont("Times-Bold", 9)
-        text.setTextRenderMode(2)
-        text.textOut(folio)
-        canvas.drawText(text)
-        canvas.restoreState()
-    else:
-        canvas.drawRightString(width - document.rightMargin, 31, folio)
+    # Únicamente el folio, sin cabecera repetida, línea ni nombre de la guía.
+    canvas.saveState()
+    canvas.setFillColor(red)
+    canvas.setStrokeColor(white)
+    canvas.setLineJoin(1)
+    canvas.setLineWidth(0.28)
+    text = canvas.beginText(width - document.rightMargin - canvas.stringWidth(folio, "Cinzel", sizes["folio"]), 31)
+    text.setFont("Cinzel", sizes["folio"])
+    text.setTextRenderMode(2)
+    text.textOut(folio)
+    canvas.drawText(text)
+    canvas.restoreState()
 
 # Lay out the text first so the section selected for each actual page can
 # be painted before any text or folio is drawn in the final PDF.
@@ -248,7 +375,7 @@ def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
     if path is not None:
         width, height = A4
-        image, image_width, image_height = background_image(path, doc.page)
+        image, image_width, image_height = background_image(path, doc.page == 1)
         canvas.saveState()
         crop = portrait_entry.get("recorte_composicion") if doc.page == 2 else None
         if crop:
@@ -281,3 +408,4 @@ def paint_page(canvas, doc):
 pdf = document(str(output))
 pdf.build(build_story(pdf), onFirstPage=paint_page, onLaterPages=paint_page)
 print(output)
+

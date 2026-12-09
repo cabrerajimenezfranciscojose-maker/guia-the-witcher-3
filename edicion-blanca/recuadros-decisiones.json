@@ -5,11 +5,11 @@
       "opciones": [
         {
           "respuesta": "Correr por las murallas.",
-          "consecuencia": "Practicas el desplazamiento con Ciri."
+          "consecuencia": "Practico el desplazamiento con Ciri."
         },
         {
           "respuesta": "Omitir la carrera.",
-          "consecuencia": "Pasas al patio."
+          "consecuencia": "Paso al patio."
         }
       ]
     },
@@ -18,11 +18,11 @@
       "opciones": [
         {
           "respuesta": "Repasar el combate.",
-          "consecuencia": "Practicas ataques, defensas, señales y bombas."
+          "consecuencia": "Practico ataques, defensas, señales y bombas."
         },
         {
           "respuesta": "Pasar a la práctica libre.",
-          "consecuencia": "Entrenas sin las lecciones guiadas."
+          "consecuencia": "Entreno sin las lecciones guiadas."
         }
       ]
     }
@@ -61,11 +61,11 @@
       "opciones": [
         {
           "respuesta": "Inclinarse ante Emhyr.",
-          "consecuencia": "Geralt sigue el protocolo de la audiencia."
+          "consecuencia": "Sigo el protocolo de la audiencia."
         },
         {
           "respuesta": "Permanecer de pie.",
-          "consecuencia": "La audiencia se celebra igualmente."
+          "consecuencia": "Comparezco igualmente ante el emperador."
         }
       ]
     }

@@ -1,12 +1,28 @@
 {
-  "familia": "Pristina",
-  "alcance": "Todo el texto, incluidos portada, títulos, subtítulos, índices y numeración. El logo se sustituye por texto en Pristina.",
-  "cuerpo_pt": 16,
-  "subtitulos_pt": 32,
-  "titulos_pt": 48,
-  "enfasis": "Trazo reforzado en todo el texto; encabezados subrayados.",
-  "sustituye": "El requisito anterior de encabezados rectos y logo con tipografía original queda sustituido por la tipografía única solicitada.",
-  "fuentes_pdf": [
-    "/AAAAAA+Pristina-Regular"
-  ]
+  "familias": {
+    "titulos": "Cinzel",
+    "cuerpo": "Libre Baskerville",
+    "folio": "Cinzel"
+  },
+  "tamanos_pt": {
+    "titulo_principal": 24,
+    "mision": 18,
+    "subtitulo": 14,
+    "cuerpo": 11.5,
+    "notas": 10,
+    "folio": 9
+  },
+  "relleno": "#FF0000",
+  "contorno": "#FFFFFF",
+  "alineacion_titulos": "centrada",
+  "ornamento": {
+    "archivo": "maquetacion/ornamento-cabecera.png",
+    "escala_medallon": 0.6,
+    "alineacion": "centrado bajo el título",
+    "ancho": "ancho real de la línea más larga del título",
+    "descripcion": "Medallón circular original de cabeza de lobo rojo y blanco, con líneas ornamentales simétricas puntiagudas; sin espadas."
+  },
+  "folio": "Únicamente el número de página; sin línea ni nombre de la guía.",
+  "portada": "Preservar logotipo y composición aprobados, saturación y opacidad completas.",
+  "narracion": "Primera persona de Geralt de Rivia; evitar duplicidades, preservar exactitud y decisiones."
 }

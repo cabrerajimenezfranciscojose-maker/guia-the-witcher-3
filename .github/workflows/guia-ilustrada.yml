@@ -6,6 +6,7 @@ on:
       - 'edicion-blanca/**'
       - 'tmp/pdfs/maquetar-guia-ilustrada.py'
       - '.github/workflows/guia-ilustrada.yml'
+      - 'requirements.txt'
   workflow_dispatch:
 
 permissions:
@@ -19,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install reportlab pillow
+      - run: python -m pip install -r requirements.txt
       - run: python tmp/pdfs/maquetar-guia-ilustrada.py
       - uses: actions/upload-artifact@v4
         with:
@@ -30,6 +31,9 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends poppler-utils
+          pdffonts output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf | tee /tmp/fuentes-guia.txt
+          grep -q 'Cinzel' /tmp/fuentes-guia.txt
+          grep -q 'LibreBaskerville' /tmp/fuentes-guia.txt
           mkdir -p output/pdf/revision
           python - <<'PY'
           import json
@@ -63,6 +67,18 @@ jobs:
         with:
           name: paginas-de-revision
           path: output/pdf/revision/*.png
+          if-no-files-found: error
+
+      - name: Preparar revisión de las 10 primeras páginas, incluida la portada
+        run: |
+          mkdir -p output/pdf/revision-1-10
+          pdftoppm -f 1 -l 10 -r 120 -png \
+            output/pdf/guia-the-witcher-3-ilustrada-reescrita.pdf \
+            output/pdf/revision-1-10/pagina
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-portada-y-paginas-1-a-10
+          path: output/pdf/revision-1-10/*.png
           if-no-files-found: error
 
       - name: Preparar vista ligera de las páginas 21 a 40
