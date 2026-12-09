@@ -26,3 +26,20 @@ El generador integrado rechazó las propuestas de las páginas 1, 2, 6, 7, 8 y 9
 - Revisión de las instrucciones de las primeras misiones y de las condiciones de la simulación de decisiones. No se inventan capítulos o destinos que aún no estén incorporados a la edición.
 
 Fuentes de contraste: [Kaer Morhen](https://witcher.tools/witcher-3/quests/kaer-morhen), [guía de The Witcher 3 en Gamepressure](https://www.gamepressure.com/thewitcher3/), [guía de The Witcher 3 en Gamer Guides](https://www.gamerguides.com/the-witcher-3-wild-hunt).
+
+## Plan de corrección y criterios de aceptación (revisión activa)
+
+La revisión documental no equivale a aprobar las imágenes ni a dar por corregido el PDF. Aplicar los cambios sobre los archivos fuente y recompilar para comprobar cada página física, incluida la portada.
+
+1. **Página 1:** conservar logotipo y composición; reemplazar solo cuando exista una portada de realismo fotográfico estricto, sin cambiar el subtítulo «El diario de Geralt» ni el tratamiento uniforme de fondo.
+2. **Página 2:** reemplazar la cuadrícula de retratos por **una sola escena fotográfica colectiva** de los 17 personajes registrados en `retrato-validado.json`, posando juntos y mirando a cámara en una zona reconocible de Kaer Morhen. Verificar uno a uno rostro, atuendo, armas, vainas y accesorios; Ciri con una espada y sin medallón. No ocultar personajes ni añadir rótulos.
+3. **Página 3:** conservar el pergamino fotográfico marrón y el relato sin título; comprobar legibilidad y bordes completos.
+4. **Página 4:** contrastar el índice impreso con el índice editorial de nueve partes y 72 capítulos. No inventar destinos ni alterar solo los rótulos: la corrección exige ajustar estructura y paginación real del documento completo.
+5. **Página 5:** comprobar que la mesa cartográfica de piedra ocupa todo el A4 sin franjas ni áreas artificialmente vacías.
+6. **Página 6:** sustituir la imagen del entrenamiento por una escena fiel a Kaer Morhen, con equipo y accesorios correctos; mantener el relato en primera persona.
+7. **Página 7:** sustituir la composición con exceso de cielo por una escena fotográfica equilibrada y geográficamente coherente con el trayecto de «Lila y grosellas».
+8. **Página 8:** corregir el señuelo de oveja y el resto de elementos del encuentro con el grifo, respetando el orden narrativo y el equipo del juego.
+9. **Página 9:** sustituir la escena de la taberna solo por una versión fotográfica canónica; conservar el folio «9» como único elemento del pie, sin línea ni leyenda.
+10. **Página 10:** conservar la escena de audiencia mientras supere la inspección de fidelidad y legibilidad; verificar decisiones y continuidad narrativa.
+
+**Validación obligatoria antes de cerrar:** A4 vertical a sangre, saturación 100 %, opacidad uniforme de fondos 80 % (portada incluida), Cinzel y Libre Baskerville con tamaños configurados, rojo #FF0000 y contorno blanco, ornamento original reducido al 60 % y líneas hasta los extremos del título, pie solo con folio; examen visual del PDF compilado y contraste del contenido de las misiones. Registrar expresamente cualquier imagen provisional como **pendiente**, nunca como aprobada.
