@@ -5,9 +5,13 @@
   "logotipo": "edicion-blanca/color/logotipo-remastered-oficial.png",
   "fuente_logotipo": "https://public.cdn.cdpr.app/thewitcher/website/build/3027846432-537a5ede/_next/static/media/en.254u0z4kjq010.png",
   "referencia_oficial": "https://www.thewitcher.com/us/en/witcher3",
-  "titulo_inferior": "El diario de Geralt — El Carnicero de Blaviken",
-  "caligrafia_inferior": "Pristina roja reforzada, negrilla y cursiva, igual al cuerpo. Dos líneas de 48 y 32 pt",
+  "titulo_inferior": "El diario de Geralt",
+  "caligrafia_inferior": "Cinzel 24 pt, rojo #FF0000 con contorno blanco #FFFFFF fino, centrado bajo el logotipo original",
   "espadas": "Las dos espadas descansan junto a la mesa. Geralt lleva la espalda libre de espadas y vainas. Guarda de plata inclinada hacia la hoja. Guarda de acero recta.",
-  "revision_visual": "Ilustración y primera página renderizada del volumen final revisadas",
-  "validacion_usuario": "Aprobada por el usuario: 2026-11-07"
+  "revision_visual": "Composición original aprobada conservada; revisión de la compilación 201 confirma subtítulo y fondo a página completa. Sigue pendiente elevar el acabado fotográfico sin alterar la composición.",
+  "validacion_usuario": "Aprobada por el usuario: 2026-11-07",
+  "tratamiento_fondo": {
+    "saturacion": 1,
+    "opacidad": 0.8
+  }
 }

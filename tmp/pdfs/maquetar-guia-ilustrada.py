@@ -378,7 +378,11 @@ def paint_page(canvas, doc):
         width, height = A4
         image, image_width, image_height = background_image(path)
         canvas.saveState()
-        crop = portrait_entry.get("recorte_composicion") if doc.page == 2 else None
+        # El recorte de emergencia solo pertenece al montaje provisional.
+        # Una nueva fotografía colectiva debe ocupar el A4 completo, sin máscara.
+        crop = (portrait_entry.get("recorte_composicion")
+                if doc.page == 2 and portrait_entry["imagen"] == portrait_entry.get("imagen_provisional")
+                else None)
         if crop:
             image_x = (width - image_width) / 2
             image_y = (height - image_height) / 2
@@ -405,7 +409,7 @@ def paint_page(canvas, doc):
         canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
                          width=draw_width, height=draw_height, mask="auto")
         # El título de la guía completa la portada, sin alterar el logotipo original.
-        cover_subtitle = "El diario de Geralt"
+        cover_subtitle = cover_specs["titulo_inferior"]
         canvas.saveState()
         canvas.setFillColor(red)
         canvas.setStrokeColor(white)

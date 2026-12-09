@@ -28,19 +28,21 @@
     "origen": 21,
     "titulo": "Lila y grosellas · Huerto Blanco",
     "pagina": 7,
-    "ilustracion": "edicion-blanca/color/renovada-mision-021-sardinilla-camino.png",
+    "ilustracion": "edicion-blanca/color/mision-021-camino-paisaje-corregido-20261209.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
       "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
-      "pendiente": "El fondo anterior reserva gran parte del encuadre al cielo. Revisar composición y equipo canónico; nueva propuesta rechazada por el generador.",
-      "fecha_revision": "2026-12-09"
+      "pendiente": "Fidelidad individual de las dos espadas, vainas y equipo de Vesemir y Geralt; confirmar acabado fotográfico estricto y encuadre del PDF. No declarada aprobada.",
+      "fecha_revision": "2026-12-09",
+      "revision": "Nueva composición inspeccionada: cielo limitado a la parte superior, camino, huertos, arquitectura rural y terreno detallados de borde a borde; se conserva la escena de viaje a caballo.",
+      "anterior": "edicion-blanca/color/renovada-mision-021-sardinilla-camino.png"
     }
   },
   {
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
-    "pagina": 9,
+    "pagina": 8,
     "ilustracion": "edicion-blanca/color/renovada-mision-022-senuelo-folio.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
@@ -53,7 +55,7 @@
   {
     "origen": 23,
     "titulo": "El incidente de Huerto Blanco · Huerto Blanco",
-    "pagina": 11,
+    "pagina": 9,
     "ilustracion": "edicion-blanca/color/renovada-mision-023-geralt-vesemir.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
@@ -66,9 +68,14 @@
   {
     "origen": 25,
     "titulo": "Una audiencia con el emperador · Wyzima",
-    "pagina": 13,
+    "pagina": 10,
     "ilustracion": "edicion-blanca/color/renovada-mision-025.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "escena": "Audiencia imperial; se conserva el fondo de la sala del trono.",
+      "pendiente": "Contrastar atuendo, posición del emperador y arquitectura con referencias del juego.",
+      "fecha_revision": "2026-12-09"
+    }
   },
   {
     "origen": 26,

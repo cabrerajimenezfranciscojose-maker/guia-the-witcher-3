@@ -43,3 +43,24 @@ La revisión documental no equivale a aprobar las imágenes ni a dar por corregi
 10. **Página 10:** conservar la escena de audiencia mientras supere la inspección de fidelidad y legibilidad; verificar decisiones y continuidad narrativa.
 
 **Validación obligatoria antes de cerrar:** A4 vertical a sangre, saturación 100 %, opacidad uniforme de fondos 80 % (portada incluida), Cinzel y Libre Baskerville con tamaños configurados, rojo #FF0000 y contorno blanco, ornamento original reducido al 60 % y líneas hasta los extremos del título, pie solo con folio; examen visual del PDF compilado y contraste del contenido de las misiones. Registrar expresamente cualquier imagen provisional como **pendiente**, nunca como aprobada.
+
+## Segunda revisión — compilación 201 (680128f)
+
+Se inspeccionaron las diez páginas físicas de la salida real de GitHub Actions, confirmando el orden de páginas y la presencia de los fondos. Cambios del código fuente:
+
+| Página | Corrección o estado |
+| --- | --- |
+| 1 | Se unificaron los metadatos de portada y el subtítulo real de la maqueta; el maquetador lee el título inferior directamente de la especificación. Se conserva la portada original. Pendiente acabado fotográfico estricto. |
+| 2 | Montaje provisional conservado por acuerdo, pendiente de montaje manual. Se corrigió su título en el registro y se aisló el recorte de emergencia para que no se aplique a una futura fotografía colectiva. |
+| 3 | Pergamino marrón a sangre y relato sin título; se conserva. |
+| 4 | Índice actual de siete secciones: no equivale al índice editorial aprobado de nueve partes y 72 capítulos. Pendiente reestructuración global, fuera del alcance de estas diez páginas. |
+| 5 | Fondo cartográfico ya sustituido; inspección confirma composición llena de borde a borde. Se conserva. |
+| 6 | Tutorial ampliado: técnicas, cinco señales, bombas y fijación de objetivo. La ilustración del péndulo sigue provisional. |
+| 7 | Nuevo fondo de paisaje detallado, con cielo reducido y camino, huertos y aldea protagonistas. Imagen provisional mejorada; pendiente contrastar el equipo de ambos jinetes. Se precisan las interacciones con Bram y los viajeros. |
+| 8 | Se precisan las consecuencias de aceptar o rechazar el pago; la fotografía del señuelo de oveja sigue pendiente. |
+| 9 | Advertencia de encargos perdibles antes de partir; se conserva la composición y el folio. Pendiente mejora fotográfica de la escena. |
+| 10 | Se amplía la simulación con los cinco temas de las preguntas y la preparación del saludo. Fondo conservado; pendiente contraste individual de equipo y entorno. |
+
+Fuentes del contraste textual: [Prólogo](https://www.witcher.tools/quests/kaer-morhen), [Lila y grosellas](https://www.witcher.tools/quests/lilac-and-gooseberries), [La bestia de Huerto Blanco](https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/battling-the-beast), [En el lecho de muerte](https://www.witcher.tools/quests/on-deaths-bed), [Audiencia imperial](https://www.witcher.tools/quests/imperial-audience). Las fuentes discrepan en la cifra exacta de recompensa del capitán; no se agrega una cifra sin verificación en el juego.
+
+La nueva compilación ha de comprobarse para confirmar que los textos caben y que los folios físicos se mantienen; las imágenes pendientes no se declaran validadas.

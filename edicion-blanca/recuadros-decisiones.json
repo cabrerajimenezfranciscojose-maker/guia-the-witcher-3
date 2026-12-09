@@ -33,11 +33,11 @@
       "opciones": [
         {
           "respuesta": "Aceptar las coronas del capitán.",
-          "consecuencia": "Recibo el dinero y la pista de Yennefer."
+          "consecuencia": "Recibo coronas y experiencia, además de la pista de Yennefer."
         },
         {
           "respuesta": "Rechazar las monedas.",
-          "consecuencia": "Renuncio al pago, pero recibo igualmente la información para continuar."
+          "consecuencia": "Renuncio al dinero, obtengo más experiencia y recibo igualmente la información para continuar."
         }
       ]
     }
