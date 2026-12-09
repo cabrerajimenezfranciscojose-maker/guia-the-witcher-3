@@ -66,7 +66,9 @@
     "ultima_revision": {
       "fecha": "2026-12-09",
       "resultado": "El archivo actual contiene una cuadrícula rotulada de 19 retratos individuales. El maquetador oculta a Gaetan y Reinald, pero el montaje no cumple el requisito de fotografía colectiva de 17 personas en Kaer Morhen. No se ha aprobado la imagen.",
-      "sustitucion": "El generador integrado rechazó la propuesta de fotografía colectiva; se conserva el archivo provisional sin declarar conformidad."
+      "sustitucion": "El generador integrado rechazó la propuesta de fotografía colectiva; se conserva el archivo provisional sin declarar conformidad.",
+      "siguiente_accion": "Preparar una única escena colectiva fotorrealista con los 17 personajes de la lista, reunidos y posando en Kaer Morhen, usando la imagen existente solo como referencia de identidades. No reutilizar el montaje como imagen final ni marcarla aprobada sin inspección visual.",
+      "estado_produccion": "brief listo; nueva imagen pendiente de generación y validación"
     }
   },
   "recorte_composicion": {
@@ -80,5 +82,33 @@
     "color_fondo": "#25221B"
   },
   "criterio_composicion": "Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales.",
-  "criterio_equipo_individual": "Verificar individualmente a los 17 personajes con referencias de sus modelos en The Witcher 3: cada uno debe llevar su propio atuendo, armadura, armas y accesorios canónicos, correspondientes al momento de la defensa de Kaer Morhen. Respetar materiales, colores, diseños, número de armas, vainas, empuñaduras y proporciones; no intercambiar equipos, inventar piezas ni añadir armas a quienes no las portan en ese momento. Los brujos equipados llevan sus dos espadas de acero y plata y sus vainas; Ciri lleva una sola espada y ningún medallón de brujo."
+  "criterio_equipo_individual": "Verificar individualmente a los 17 personajes con referencias de sus modelos en The Witcher 3: cada uno debe llevar su propio atuendo, armadura, armas y accesorios canónicos, correspondientes al momento de la defensa de Kaer Morhen. Respetar materiales, colores, diseños, número de armas, vainas, empuñaduras y proporciones; no intercambiar equipos, inventar piezas ni añadir armas a quienes no las portan en ese momento. Los brujos equipados llevan sus dos espadas de acero y plata y sus vainas; Ciri lleva una sola espada y ningún medallón de brujo.",
+  "especificacion_generacion": {
+    "formato": "A4 vertical, composición completa de borde a borde",
+    "escena": "Fotografía de grupo única, cámara frontal a altura humana, los 17 personajes distribuidos en dos o tres filas naturales en el patio de piedra de Kaer Morhen, fortaleza reconocible detrás, sin collages ni paneles ni rótulos",
+    "entorno": "Muros de piedra envejecida, torres, madera, terreno montañoso, vegetación y luz ambiental de aspecto estrictamente fotográfico y detalle minucioso",
+    "personajes": [
+      "Geralt de Rivia",
+      "Ciri",
+      "Vesemir",
+      "Eskel",
+      "Lambert",
+      "Letho de Guleta",
+      "Yennefer de Vengerberg",
+      "Triss Merigold",
+      "Keira Metz",
+      "Avallac’h",
+      "Vernon Roche",
+      "Ves",
+      "Armiño",
+      "Hjalmar an Craite",
+      "Folan",
+      "Vigi el Loco",
+      "Zoltan Chivay"
+    ],
+    "vestuario": "Modelos, peinados, rasgos, proporciones, prendas, armaduras y accesorios propios de cada personaje en The Witcher 3; ningún duplicado",
+    "armas": "Brujos con sus dos espadas y vainas cuando corresponda; Ciri una espada y sin medallón; no inventar armas ni equipamiento",
+    "salida": "Imagen fuente a saturación 100%; opacidad 80% aplicada únicamente por el maquetador; sin texto incrustado; folio 2 superpuesto por PDF",
+    "aceptacion": "Verificar 17 identidades, atuendos, armas, continuidad espacial, nitidez y fotorrealismo del entorno; mantener pendiente hasta aprobación"
+  }
 }
