@@ -73,7 +73,9 @@ def background_image(path, page_number=None):
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
         opacity = 0.80
-        raster = ImageEnhance.Color(raster).enhance(0.50)
+        # Páginas revisadas: conservar todo el color original (100 %).
+        saturation = 1.0 if 2 <= (page_number or 0) <= 10 else 0.50
+        raster = ImageEnhance.Color(raster).enhance(saturation)
         raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
@@ -221,7 +223,19 @@ def furniture(canvas, document):
     folio = str(document.page)
     canvas.setFillColor(colors.HexColor("#D71920"))
     # Sin cabecera ni línea de pie, como en la página 9 aprobada.
-    canvas.drawRightString(width - document.rightMargin, 31, folio)
+    if 2 <= document.page <= 10:
+        canvas.saveState()
+        canvas.setFillColor(colors.red)
+        canvas.setStrokeColor(colors.white)
+        canvas.setLineWidth(0.45)
+        text = canvas.beginText(width - document.rightMargin - canvas.stringWidth(folio, "Times-Bold", 9), 31)
+        text.setFont("Times-Bold", 9)
+        text.setTextRenderMode(2)
+        text.textOut(folio)
+        canvas.drawText(text)
+        canvas.restoreState()
+    else:
+        canvas.drawRightString(width - document.rightMargin, 31, folio)
 
 # Lay out the text first so the section selected for each actual page can
 # be painted before any text or folio is drawn in the final PDF.
