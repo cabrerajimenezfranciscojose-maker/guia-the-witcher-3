@@ -72,9 +72,9 @@ def background_image(path, page_number=None):
         if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
-        opacity = 0.80
+        opacity = 1.0 if page_number == 1 else 0.80
         # Páginas revisadas: conservar todo el color original (100 %).
-        saturation = 1.0 if 2 <= (page_number or 0) <= 10 else 0.50
+        saturation = 1.0 if 1 <= (page_number or 0) <= 10 else 0.50
         raster = ImageEnhance.Color(raster).enhance(saturation)
         raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
