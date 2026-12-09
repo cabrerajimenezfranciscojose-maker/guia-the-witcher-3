@@ -59,7 +59,8 @@
     },
     "pendiente_de_verificar": [
       "Fidelidad de las armas, armaduras y proporciones del equipo",
-      "Rótulos sin recuadros de fondo"
+      "Rótulos sin recuadros de fondo",
+      "Pose colectiva natural mirando a cámara, en un entorno reconocible de Kaer Morhen, fotorrealista y detallado; sin montaje de retratos individuales."
     ]
   },
   "recorte_composicion": {
@@ -71,5 +72,6 @@
       920
     ],
     "color_fondo": "#25221B"
-  }
+  },
+  "criterio_composicion": "Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales."
 }

@@ -12,6 +12,10 @@
 - Ciri lleva una sola espada y aparece sin medallón de brujo, incluido el de la Escuela del Lobo.
 - Aplicar el mismo criterio a las ilustraciones nuevas y a las existentes. Revisar la fidelidad al juego y al texto de la guía, la nitidez, el encuadre y el tratamiento del color en el PDF.
 
+## Criterio específico de la página 2
+
+- Retrato colectivo de Geralt, Ciri y todos los aliados de la defensa de Kaer Morhen, incluidos los opcionales según las decisiones del jugador. Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales. Mantener vestuario y armamento canónicos, Ciri como aprendiz con una espada y sin medallón, saturación al 100 % y opacidad al 80 %.
+
 ## Criterios de texto, ornamentos y paginación
 
 - El texto de la guía se narra en primera persona por Geralt de Rivia, como diario personal, sin perder exactitud documental ni instrucciones prácticas.
