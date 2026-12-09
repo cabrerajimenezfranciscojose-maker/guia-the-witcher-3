@@ -84,7 +84,7 @@ no_background = unillustrated_origins()
 
 
 @lru_cache(maxsize=42)
-def background_image(path, is_cover=False):
+def background_image(path):
     with Image.open(path) as source:
         raster = ImageOps.exif_transpose(source).convert("RGB")
         width, height = raster.size
@@ -93,7 +93,7 @@ def background_image(path, is_cover=False):
         if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
-        opacity = 1.0 if is_cover else 0.80
+        opacity = 0.80  # Uniforme en todas las ilustraciones de fondo, incluida la portada.
         # Saturación original al 100 % en toda la guía, sin velo crema.
         raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
@@ -375,7 +375,7 @@ def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
     if path is not None:
         width, height = A4
-        image, image_width, image_height = background_image(path, doc.page == 1)
+        image, image_width, image_height = background_image(path)
         canvas.saveState()
         crop = portrait_entry.get("recorte_composicion") if doc.page == 2 else None
         if crop:
