@@ -27,3 +27,9 @@
 - En la página 9 aprobada, mantener la ilustración original al 80 % de opacidad y dejar al pie únicamente el número «9», rojo vivo con contorno blanco, sin línea inferior ni texto «El diario de Geralt». Usar esta página como referencia de diseño para las páginas interiores equivalentes, respetando las excepciones de secciones sin imágenes.
 - No incluir fotografías ni ilustraciones en la PARTE II «Sistemas y mecánicas», incluido el capítulo de Señales de brujo. Conservar la composición y el logotipo de la portada aprobada; incluirla en la revisión visual de las primeras diez páginas, con saturación al 100 % y opacidad al 80 %, como en todas las páginas ilustradas.
 - Estos criterios sustituyen cualquier instrucción anterior contradictoria sobre saturación, tipografías, ornamentación o pie de página. El maquetador activo aplica las reglas de fuentes, ornamentos, folios y tratamiento de fondos. La primera persona, la estructura editorial aprobada y la calidad fotorrealista exigen asimismo revisar el contenido y las ilustraciones; los PDF anteriores no se modifican hasta recompilarlos.
+
+## Aclaraciones aplicadas a las páginas iniciales
+
+- La portada deberá mostrar el subtítulo «El diario de Geralt» con Cinzel y los criterios de texto aprobados, sin alterar el logotipo principal ni la opacidad común del 80 %.
+- La página 3 constituye una excepción narrativa explícita: fondo de manuscrito en pergamino marrón, textura fotográfica a página completa, sin título y sin imágenes que obstaculicen el relato. No se trata de un espacio vacío reservado dentro de una escena ilustrada.
+- Una imagen provisional o una generación rechazada no equivale a una validación. Véase [la revisión de las primeras diez páginas](edicion-blanca/revision-primeras-10-paginas.md).

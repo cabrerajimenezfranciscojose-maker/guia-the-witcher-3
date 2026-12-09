@@ -403,6 +403,22 @@ def paint_page(canvas, doc):
         draw_height = draw_width * logo_height / logo_width
         canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
                          width=draw_width, height=draw_height, mask="auto")
+        # El título de la guía completa la portada, sin alterar el logotipo original.
+        cover_subtitle = "El diario de Geralt"
+        canvas.saveState()
+        canvas.setFillColor(red)
+        canvas.setStrokeColor(white)
+        canvas.setLineJoin(1)
+        canvas.setLineWidth(0.45)
+        size = sizes["titulo_principal"]
+        subtitle_y = height * 0.96 - draw_height - 25
+        subtitle_x = (width - canvas.stringWidth(cover_subtitle, "Cinzel", size)) / 2
+        text = canvas.beginText(subtitle_x, subtitle_y)
+        text.setFont("Cinzel", size)
+        text.setTextRenderMode(2)
+        text.textOut(cover_subtitle)
+        canvas.drawText(text)
+        canvas.restoreState()
     furniture(canvas, doc)
 
 pdf = document(str(output))

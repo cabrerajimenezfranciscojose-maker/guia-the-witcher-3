@@ -44,15 +44,15 @@
   ],
   "25": [
     {
-      "tema": "La simulación con Morvran Voorhis",
+      "tema": "La simulación con Morvran Voorhis (solo si elegí simular la partida anterior)",
       "opciones": [
         {
           "respuesta": "Indicar que Letho vive.",
-          "consecuencia": "La simulación incorpora a Letho como superviviente."
+          "consecuencia": "Letho sigue vivo y puedo encontrarlo en Fantasmas del pasado."
         },
         {
           "respuesta": "Indicar que Letho murió.",
-          "consecuencia": "La simulación incorpora la muerte de Letho."
+          "consecuencia": "Letho no aparece en Fantasmas del pasado ni puede acudir a Kaer Morhen."
         }
       ]
     },
@@ -61,11 +61,11 @@
       "opciones": [
         {
           "respuesta": "Inclinarse ante Emhyr.",
-          "consecuencia": "Sigo el protocolo de la audiencia."
+          "consecuencia": "Sigo el protocolo de la audiencia; solo cambia el diálogo."
         },
         {
           "respuesta": "Permanecer de pie.",
-          "consecuencia": "Comparezco igualmente ante el emperador."
+          "consecuencia": "Comparezco igualmente; no cambia el desarrollo de la misión."
         }
       ]
     }

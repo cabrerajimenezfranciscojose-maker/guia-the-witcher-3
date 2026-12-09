@@ -59,3 +59,5 @@ El generador bloqueó las siguientes propuestas durante la revisión de la image
 - [Texto de las misiones y fichas](edicion-blanca/contenido-maquetado.json)
 - [Decisiones y consecuencias](edicion-blanca/recuadros-decisiones.json)
 - [Maquetador ilustrado](tmp/pdfs/maquetar-guia-ilustrada.py)
+
+- [Revisión de las diez primeras páginas físicas (9 de diciembre de 2026)](edicion-blanca/revision-primeras-10-paginas.md)

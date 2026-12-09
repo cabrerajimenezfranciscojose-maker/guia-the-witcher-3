@@ -59,10 +59,15 @@
     },
     "pendiente_de_verificar": [
       "Fidelidad de las armas, armaduras y proporciones del equipo",
-      "Rótulos sin recuadros de fondo",
+      "Eliminar todos los rótulos incrustados; en la página 2 solo debe aparecer el folio 2 superpuesto por el maquetador.",
       "Pose colectiva natural mirando a cámara, en un entorno reconocible de Kaer Morhen, fotorrealista y detallado; sin montaje de retratos individuales.",
       "Contraste individual de atuendo, armadura, armas, vainas y accesorios canónicos de cada uno de los 17 personajes con referencias visuales del videojuego."
-    ]
+    ],
+    "ultima_revision": {
+      "fecha": "2026-12-09",
+      "resultado": "El archivo actual contiene una cuadrícula rotulada de 19 retratos individuales. El maquetador oculta a Gaetan y Reinald, pero el montaje no cumple el requisito de fotografía colectiva de 17 personas en Kaer Morhen. No se ha aprobado la imagen.",
+      "sustitucion": "El generador integrado rechazó la propuesta de fotografía colectiva; se conserva el archivo provisional sin declarar conformidad."
+    }
   },
   "recorte_composicion": {
     "ancho": 1584,
