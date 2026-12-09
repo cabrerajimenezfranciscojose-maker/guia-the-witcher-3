@@ -60,7 +60,8 @@
     "pendiente_de_verificar": [
       "Fidelidad de las armas, armaduras y proporciones del equipo",
       "Rótulos sin recuadros de fondo",
-      "Pose colectiva natural mirando a cámara, en un entorno reconocible de Kaer Morhen, fotorrealista y detallado; sin montaje de retratos individuales."
+      "Pose colectiva natural mirando a cámara, en un entorno reconocible de Kaer Morhen, fotorrealista y detallado; sin montaje de retratos individuales.",
+      "Contraste individual de atuendo, armadura, armas, vainas y accesorios canónicos de cada uno de los 17 personajes con referencias visuales del videojuego."
     ]
   },
   "recorte_composicion": {
@@ -73,5 +74,6 @@
     ],
     "color_fondo": "#25221B"
   },
-  "criterio_composicion": "Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales."
+  "criterio_composicion": "Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales.",
+  "criterio_equipo_individual": "Verificar individualmente a los 17 personajes con referencias de sus modelos en The Witcher 3: cada uno debe llevar su propio atuendo, armadura, armas y accesorios canónicos, correspondientes al momento de la defensa de Kaer Morhen. Respetar materiales, colores, diseños, número de armas, vainas, empuñaduras y proporciones; no intercambiar equipos, inventar piezas ni añadir armas a quienes no las portan en ese momento. Los brujos equipados llevan sus dos espadas de acero y plata y sus vainas; Ciri lleva una sola espada y ningún medallón de brujo."
 }

@@ -16,6 +16,8 @@
 
 - Retrato colectivo de Geralt, Ciri y todos los aliados de la defensa de Kaer Morhen, incluidos los opcionales según las decisiones del jugador. Todos los personajes deben estar reunidos y posar juntos en Kaer Morhen como si les estuvieran tomando una fotografía de grupo real: mirando a la cámara, con posturas naturales, una composición conjunta coherente y sin personajes ocultos ni duplicados. El entorno de la fortaleza debe ser reconocible y alcanzar el mismo fotorrealismo y nivel de detalle que los personajes; no es necesario situarlos junto a las puertas. No utilizar un montaje de retratos individuales. Mantener vestuario y armamento canónicos, Ciri como aprendiz con una espada y sin medallón, saturación al 100 % y opacidad al 80 %.
 
+- **Atuendos y armamento canónicos de cada personaje:** Verificar individualmente a los 17 personajes con referencias de sus modelos en The Witcher 3: cada uno debe llevar su propio atuendo, armadura, armas y accesorios canónicos, correspondientes al momento de la defensa de Kaer Morhen. Respetar materiales, colores, diseños, número de armas, vainas, empuñaduras y proporciones; no intercambiar equipos, inventar piezas ni añadir armas a quienes no las portan en ese momento. Los brujos equipados llevan sus dos espadas de acero y plata y sus vainas; Ciri lleva una sola espada y ningún medallón de brujo.
+
 ## Criterios de texto, ornamentos y paginación
 
 - El texto de la guía se narra en primera persona por Geralt de Rivia, como diario personal, sin perder exactitud documental ni instrucciones prácticas.
