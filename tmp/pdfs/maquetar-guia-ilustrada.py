@@ -37,8 +37,9 @@ order = read("paginacion.json")
 decisions = read("recuadros-decisiones.json")
 illustrations = {int(key): edition / path for key, path in read("ilustraciones.json").items()}
 illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
-cover = edition / "color/portada-escritorio-vela-apagada.png"
-cover_logo = edition / "color/logotipo-remastered-oficial.png"
+cover_specs = read("portada-especificaciones.json")
+cover = root / cover_specs["ilustracion"]
+cover_logo = root / cover_specs["logotipo"]
 portrait_entry = read("retrato-validado.json")
 portrait = root / portrait_entry["imagen"]
 glossary_art = {
