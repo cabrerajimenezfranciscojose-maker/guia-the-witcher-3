@@ -67,7 +67,7 @@
       "fecha": "2026-12-09",
       "resultado": "El archivo actual contiene una cuadrícula rotulada de 19 retratos individuales. El maquetador oculta a Gaetan y Reinald, pero el montaje no cumple el requisito de fotografía colectiva de 17 personas en Kaer Morhen. No se ha aprobado la imagen.",
       "sustitucion": "El generador integrado rechazó la propuesta de fotografía colectiva; se conserva el archivo provisional sin declarar conformidad.",
-      "siguiente_accion": "Preparar una única escena colectiva fotorrealista con los 17 personajes de la lista, reunidos y posando en Kaer Morhen, usando la imagen existente solo como referencia de identidades. No reutilizar el montaje como imagen final ni marcarla aprobada sin inspección visual.",
+      "siguiente_accion": "Comparar visualmente el archivo histórico con la composición deseada y producir nueva fotografía colectiva con los 17 defensores de Kaer Morhen. No confundir composición de fichas con una foto conjunta ni darla por validada.",
       "estado_produccion": "brief listo; nueva imagen pendiente de generación y validación"
     }
   },
@@ -110,5 +110,11 @@
     "armas": "Brujos con sus dos espadas y vainas cuando corresponda; Ciri una espada y sin medallón; no inventar armas ni equipamiento",
     "salida": "Imagen fuente a saturación 100%; opacidad 80% aplicada únicamente por el maquetador; sin texto incrustado; folio 2 superpuesto por PDF",
     "aceptacion": "Verificar 17 identidades, atuendos, armas, continuidad espacial, nitidez y fotorrealismo del entorno; mantener pendiente hasta aprobación"
+  },
+  "referencia_historica": {
+    "archivo": "edicion-blanca/color/retrato-trilogia-fichas.jpg",
+    "commit": "67ef93b3a652285f3d0245c0b91457f6c132c73c",
+    "uso": "Referencia de composición solamente; no usar reparto completo de brujos de trilogía ni sustituir imagen actual sin aprobación",
+    "url": "https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/blob/67ef93b3a652285f3d0245c0b91457f6c132c73c/edicion-blanca/color/retrato-trilogia-fichas.jpg"
   }
 }
