@@ -94,9 +94,6 @@ def background_image(path):
         if min(width, height) < 720 or max(width, height) < 1280:
             print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
         jpeg = BytesIO()
-        opacity = 0.80  # Uniforme en todas las ilustraciones de fondo, incluida la portada.
-        # Saturación original al 100 % en toda la guía, sin velo crema.
-        raster = Image.blend(Image.new("RGB", raster.size, "white"), raster, opacity)
         raster.save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
     return ImageReader(jpeg), width * scale, height * scale
@@ -202,7 +199,7 @@ class OutlinedParagraph(Paragraph):
 
 # Se usa el gráfico EXACTO aprobado por el autor, no un lobo esquemático
 # ni espadas dibujadas. El PNG conserva el detalle y la transparencia.
-ornament_path = resources / "ornamento-cabecera.png"
+ornament_path = edition / typography["ornamento"]["archivo"]
 with Image.open(ornament_path) as source:
     ornament = source.convert("RGBA")
 ORN_W, ORN_H = ornament.size
@@ -285,6 +282,10 @@ def build_story(pdf):
     portrait_page = Spacer(1, 1)
     portrait_page.guide_background = portrait
     story = [cover_page, PageBreak(), portrait_page]
+    index_entries = [
+        (entry["origen"], entry["titulo"]) for entry in order
+        if entry["origen"] in texts and re.match(r"^\d+ · ", entry["titulo"])
+    ]
     for entry in order:
         origin = entry["origen"]
         if origin not in texts or origin == 1:
@@ -329,6 +330,12 @@ def build_story(pdf):
         elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
         story.append(section_heading)
+        if origin == 3:
+            for destination, index_label in index_entries:
+                story.append(OutlinedParagraph(
+                    f'<link href="#seccion-{destination}">{escape(index_label)}</link>', body
+                ))
+            continue
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
                 story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
@@ -378,25 +385,8 @@ def paint_page(canvas, doc):
         width, height = A4
         image, image_width, image_height = background_image(path)
         canvas.saveState()
-        # El recorte de emergencia solo pertenece al montaje provisional.
-        # Una nueva fotografía colectiva debe ocupar el A4 completo, sin máscara.
-        crop = (portrait_entry.get("recorte_composicion")
-                if doc.page == 2 and portrait_entry["imagen"] == portrait_entry.get("imagen_provisional")
-                else None)
-        if crop:
-            image_x = (width - image_width) / 2
-            image_y = (height - image_height) / 2
-            lower_height = image_y + image_height * (1 - crop["franja_inferior"] / crop["alto"])
-            left, right = [
-                image_x + image_width * edge / crop["ancho"]
-                for edge in crop["limites_retrato_central"]
-            ]
-            canvas.setFillColor(colors.HexColor(crop["color_fondo"]))
-            canvas.rect(0, 0, width, lower_height, fill=1, stroke=0)
-            clip = canvas.beginPath()
-            clip.rect(0, lower_height, width, height - lower_height)
-            clip.rect(left, 0, right - left, lower_height)
-            canvas.clipPath(clip, stroke=0)
+        # Solo el fondo recibe opacidad; el texto y el logotipo se dibujan después.
+        canvas.setFillAlpha(0.80)
         canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                          width=image_width, height=image_height)
         canvas.restoreState()
