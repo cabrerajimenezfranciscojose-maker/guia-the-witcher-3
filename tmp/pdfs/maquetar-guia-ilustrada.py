@@ -14,7 +14,7 @@ from fontTools.ttLib import TTFont as VariableFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.enums import TA_CENTER
+from reportlab.lib.enums import TA_CENTER, TA_RIGHT
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle
@@ -102,6 +102,7 @@ def background_image(path):
 class GuideDocument(SimpleDocTemplate):
     section_background = None
     page_backgrounds = None
+    bookmark_pages = None
 
     def afterPage(self):
         if self.page_backgrounds is not None:
@@ -113,6 +114,8 @@ class GuideDocument(SimpleDocTemplate):
         bookmark = getattr(flowable, "guide_bookmark", None)
         if bookmark is not None:
             title, key, level = bookmark
+            if self.bookmark_pages is not None:
+                self.bookmark_pages[key] = self.page
             self.canv.bookmarkPage(key)
             self.canv.addOutlineEntry(title, key, level=level, closed=level == 0)
 
@@ -184,6 +187,8 @@ heading = ParagraphStyle("Misión", parent=title, fontSize=sizes["mision"], lead
 subtitle = ParagraphStyle("Subtítulo", parent=title, fontSize=sizes["subtitulo"], leading=19, spaceBefore=5)
 body = ParagraphStyle("Texto", fontName="LibreBaskerville", fontSize=sizes["cuerpo"], leading=17,
                       spaceAfter=9, textColor=red)
+index_folio = ParagraphStyle("Folio del índice", parent=body, fontName="Cinzel",
+                             fontSize=sizes["folio"], alignment=TA_RIGHT)
 choice = ParagraphStyle("Nota y decisión", parent=body, fontSize=sizes["notas"], leading=15, spaceAfter=5)
 illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent=185)
 
@@ -276,7 +281,7 @@ def append_glossary_page(story, label, key, level, content="", fallback=None):
         story.append(OutlinedParagraph(escape(content).replace("\n", "<br/>"), style))
 
 
-def build_story(pdf):
+def build_story(pdf, index_pages=None):
     cover_page = Spacer(1, 1)
     cover_page.guide_background = cover
     portrait_page = Spacer(1, 1)
@@ -331,10 +336,21 @@ def build_story(pdf):
             section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
         story.append(section_heading)
         if origin == 3:
+            rows = []
             for destination, index_label in index_entries:
-                story.append(OutlinedParagraph(
-                    f'<link href="#seccion-{destination}">{escape(index_label)}</link>', body
-                ))
+                key = f"seccion-{destination}"
+                folio = index_pages[key] if index_pages is not None else "0"
+                rows.append([
+                    OutlinedParagraph(f'<link href="#{key}">{escape(index_label)}</link>', body),
+                    OutlinedParagraph(f'<link href="#{key}">{folio}</link>', index_folio),
+                ])
+            if rows:
+                story.append(Table(rows, colWidths=[pdf.width - 44, 32], hAlign="CENTER",
+                                   style=TableStyle([
+                                       ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                                       ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                                       ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                                   ])))
             continue
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
@@ -377,6 +393,7 @@ def furniture(canvas, document):
 page_backgrounds = []
 layout = document(BytesIO())
 layout.page_backgrounds = page_backgrounds
+layout.bookmark_pages = {}
 layout.build(build_story(layout))
 
 def paint_page(canvas, doc):
@@ -437,6 +454,6 @@ def paint_page(canvas, doc):
     furniture(canvas, doc)
 
 pdf = document(str(output))
-pdf.build(build_story(pdf), onFirstPage=paint_page, onLaterPages=paint_page)
+pdf.build(build_story(pdf, layout.bookmark_pages), onFirstPage=paint_page, onLaterPages=paint_page)
 print(output)
 
