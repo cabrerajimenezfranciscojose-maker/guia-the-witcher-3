@@ -54,6 +54,20 @@ El generador bloqueó las siguientes propuestas durante la revisión de la image
 | Gwynt · Fuerza de defensa bovina | Chort de cuerpo entero, con cornamenta y anatomía cotejadas con la carta. El generador bloqueó la imagen. | [Carta del videojuego](https://witcher.fandom.com/wiki/Bovine_Defense_Force) | `d2e47760-5f5b-4d60-be40-b7a30c4521a1` |
 | Gwynt · Ingeniero de asedio | Ingeniero nilfgaardiano con capucha oscura y capas de cuero, junto a la estructura de madera del puesto de trabajo. | [Carta del videojuego](https://www.gamerguides.com/the-witcher-3-wild-hunt/database/gwent/unit-cards-2/siege-engineer) | `fa7387ac-23ff-4cda-bb01-f76f75211033` |
 
+
+### Ilustraciones nuevas de Toussaint pendientes
+
+Estas seis páginas conservan el fondo publicado mientras se prepara una escena nueva con Geralt realizando la acción que narra. Las propuestas desde cero tampoco produjeron archivos. El 10 de diciembre de 2026, Codex devolvió `moderation_blocked` durante la revisión de la imagen de salida en los dos intentos por escena.
+
+| Entrada | Acción que debe mostrar la escena | Edición de prueba | Generación desde cero |
+| --- | --- | --- | --- |
+| 759 · Las últimas fechorías de la banda de Selina | Abrir con la llave el cofre del nicho nordeste en las catacumbas de Beauclair. | `cb9aafe9-ca7a-4ab2-91d4-c8f4d5234dc3` | `a897ae08-c0f7-4a17-b15c-026d519a37be` |
+| 760 · What Was This About Again? | Abrir el cofre al final del pasadizo elevado de la cueva inundada. | `f6d2e535-0dd7-4182-8e38-ad21f03030ae` | `f692bd1b-22b9-4054-abc9-5711280dd1a9` |
+| 762 · La vuelta al mundo en… ocho días | Recuperar el cofre sumergido detrás del carro encallado al este de Coronata. | `e4f23062-a44a-47f0-8606-46a48e31256b` | `a7bc398a-d3f5-4513-b4a1-809441114fa3` |
+| 764 · El experimento de la prisión de Toussaint | Abrir el cofre entre cajas y escombros en el sector sudeste de Bastoy. | `13ea6be3-8895-465c-a2c4-a1d8ef4e3540` | `acd4e1f0-d8bc-4eaf-92f6-8c6084092916` |
+| 765 · Las cuitas del joven François | Desenterrar las joyas al pie de la estatua de la finca Cutterin. | `3968558e-e513-456d-97b1-83d91310ffa1` | `9755953c-3875-45e6-9f1b-a819f52700e5` |
+| 770 · Esperando a Goe y Doh | Abrir el cofre junto al barco partido bajo el agua. | `fa4186d5-1e98-48a4-8818-d49a1fe748e6` | `dbaab726-05d9-44b1-98a7-29ba4c26dcbb` |
+
 ## Archivos de la guía
 
 - [Texto de las misiones y fichas](edicion-blanca/contenido-maquetado.json)
