@@ -3,6 +3,7 @@ import json
 import re
 import sys
 import unicodedata
+from collections import defaultdict
 from functools import lru_cache
 from io import BytesIO
 from pathlib import Path
@@ -82,17 +83,28 @@ def unillustrated_origins():
     return result
 
 no_background = unillustrated_origins()
+background_folios = defaultdict(list)
 
 
 @lru_cache(maxsize=42)
 def background_image(path):
     with Image.open(path) as source:
-        raster = ImageOps.exif_transpose(source).convert("RGB")
+        native_jpeg = (
+            source.format == "JPEG"
+            and source.mode == "RGB"
+            and source.getexif().get(274, 1) == 1
+        )
+        raster = source if native_jpeg else ImageOps.exif_transpose(source).convert("RGB")
         width, height = raster.size
         page_width, page_height = A4
         scale = max(page_width / width, page_height / height)
         if min(width, height) < 720 or max(width, height) < 1280:
-            print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})", file=sys.stderr)
+            folios = ", ".join(map(str, background_folios[path]))
+            print(f"Ilustración por debajo de HD: {path.relative_to(root)} ({width} × {height})"
+                  f" · folios {folios}", file=sys.stderr)
+        if native_jpeg:
+            # ReportLab incrusta el flujo JPEG original sin volver a comprimirlo.
+            return ImageReader(str(path)), width * scale, height * scale
         jpeg = BytesIO()
         raster.save(jpeg, format="JPEG", quality=95)
     jpeg.seek(0)
@@ -395,6 +407,9 @@ layout = document(BytesIO())
 layout.page_backgrounds = page_backgrounds
 layout.bookmark_pages = {}
 layout.build(build_story(layout))
+for folio, background in enumerate(page_backgrounds, start=1):
+    if background is not None:
+        background_folios[background].append(folio)
 
 def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
