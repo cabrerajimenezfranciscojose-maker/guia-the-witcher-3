@@ -385,10 +385,30 @@ def paint_page(canvas, doc):
         width, height = A4
         image, image_width, image_height = background_image(path)
         canvas.saveState()
+        x = (width - image_width) / 2
+        y = (height - image_height) / 2
+        crop = None
+        if doc.page == 2 and portrait_entry["imagen"] == portrait_entry.get("imagen_provisional"):
+            crop = portrait_entry.get("recorte_composicion")
+        if crop:
+            canvas.setFillColor(colors.HexColor(crop["color_fondo"]))
         # Solo el fondo recibe opacidad; el texto y el logotipo se dibujan después.
         canvas.setFillAlpha(0.80)
-        canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
-                         width=image_width, height=image_height)
+        if crop:
+            lower_band = y + image_height * (1 - crop["franja_inferior"] / crop["alto"])
+            left, right = [
+                x + image_width * edge / crop["ancho"]
+                for edge in crop["limites_retrato_central"]
+            ]
+            # La fila inferior del montaje contiene dos retratos ajenos a la lista.
+            # Pintar solo los laterales evita superponer dos capas al 80 %.
+            canvas.rect(0, 0, left, lower_band, fill=1, stroke=0)
+            canvas.rect(right, 0, width - right, lower_band, fill=1, stroke=0)
+            clip = canvas.beginPath()
+            clip.rect(0, lower_band, width, height - lower_band)
+            clip.rect(left, 0, right - left, lower_band)
+            canvas.clipPath(clip, stroke=0)
+        canvas.drawImage(image, x, y, width=image_width, height=image_height)
         canvas.restoreState()
     if doc.page == 1:
         width, height = A4
