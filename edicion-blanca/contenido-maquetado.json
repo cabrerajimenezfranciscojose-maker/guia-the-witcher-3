@@ -1641,11 +1641,11 @@
   },
   {
     "origen": 759,
-    "texto": "Geralt recoge la carta empapada y la llave de un cadáver junto al cementerio de Beauclair. Baja a las catacumbas, gira a la izquierda en la cámara grande y, tras vencer a los ladrones, abre el cofre del hueco nordeste."
+    "texto": "En la orilla junto al cementerio de Beauclair recogí una carta empapada y una llave ornamentada. También podía dar con la primera pista en el saco de los ladrones de las catacumbas.\n\nBajé por el corredor curvo hasta la cámara grande y giré a la izquierda. Tras vencer a los ladrones, busqué el cofre en el nicho nordeste y lo abrí con la llave de la orilla."
   },
   {
     "origen": 760,
-    "texto": "Geralt recoge un diario y una llave de los restos del capitán de un pecio. Bucea hasta una cueva, derrota al shaelmaar y abre el cofre al fondo de un pasadizo elevado."
+    "texto": "Al sur de la posada de la Salamandra de Plata registré los restos del capitán junto al pecio. Recogí su diario y una llave, y leí el documento antes de sumergirme por la entrada de la cueva.\n\nSalí a respirar en la cámara interior y derroté al shaelmaar. Trepé a la repisa del sudeste, seguí el túnel elevado y abrí con la llave el cofre del fondo."
   },
   {
     "origen": 761,
@@ -1653,7 +1653,7 @@
   },
   {
     "origen": 762,
-    "texto": "Geralt encuentra una pista en un campamento de bandidos cerca de Coronata. Baja hasta la orilla y recupera el botín que buscan otros bandidos junto a un carro encallado."
+    "texto": "Al nordeste del viñedo Coronata registré el cofre del campamento de bandidos, junto al carro y los barriles. Allí encontré un informe sin terminar y la llave de un cofre de viaje.\n\nSeguí la pista hasta la orilla, hacia el este. Tras vencer a los bandidos que registraban un carro encallado, busqué el cofre bajo el agua, detrás del vehículo, y lo abrí con la llave."
   },
   {
     "origen": 763,
@@ -1661,11 +1661,11 @@
   },
   {
     "origen": 764,
-    "texto": "Geralt derrota a un alp en la prisión en ruinas y encuentra un diario. La pista lo lleva a un pequeño cofre entre los escombros del sector sudeste."
+    "texto": "En las ruinas de la prisión de Bastoy vi a una mujer encapuchada que resultó ser una alpa. Tras derrotarla, registré el cuerpo que vigilaba y recogí el diario de un empleado y una llave vieja.\n\nSeguí la pista hasta el sector sudeste de las ruinas. Entre cajas y escombros encontré el pequeño cofre y lo abrí con la llave."
   },
   {
     "origen": 765,
-    "texto": "El diario de François guía a Geralt a la finca Cutterin. Tras derrotar a las apariciones, desentierra las joyas frente a la estatua del viñedo."
+    "texto": "Al sur de las ruinas de Astre, junto a una casa del bosque, derroté a la aparición que rondaba el jardín. Encontré el diario de François al registrar sus restos en el árbol.\n\nEl diario me llevó hacia el nordeste, a la finca Cutterin. Tras despejar el viñedo de apariciones, busqué la estatua del extremo sudoeste y desenterré las joyas a sus pies."
   },
   {
     "origen": 766,
@@ -1685,7 +1685,7 @@
   },
   {
     "origen": 770,
-    "texto": "Un documento hallado cerca de Casteldaccia señala un barco partido bajo el agua. Geralt se sumerge al oeste del campamento y recupera el botín."
+    "texto": "Al sudeste de Casteldaccia, al este de la prisión de Toussaint, encontré un campamento. Allí recogí unas órdenes manchadas y una llave.\n\nMe dirigí al agua, hacia el oeste. Bajo la superficie encontré el barco partido entre la vegetación. Localicé el cofre con mis sentidos de brujo y lo abrí con la llave."
   },
   {
     "origen": 771,
