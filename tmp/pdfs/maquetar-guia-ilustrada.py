@@ -35,6 +35,20 @@ def read(name):
 
 texts = {item["origen"]: item["texto"] for item in read("contenido-maquetado.json")}
 order = read("paginacion.json")
+parts = read("estructura-editorial.json")
+part_entries = []
+chapter_entries = []
+for number, part in enumerate(parts, 1):
+    part_entries.append((part["clave"], f"{number} · {part['titulo']}"))
+    for chapter_number, chapter in enumerate(part["capitulos"], 1):
+        chapter_entries.append((chapter["clave"], f"{number}.{chapter_number} · {chapter['titulo']}"))
+editorial_entries = {
+    key: (label, level)
+    for level, entries in enumerate((part_entries, chapter_entries))
+    for key, label in entries
+}
+if len(part_entries) != 9 or len(chapter_entries) != 72 or len(editorial_entries) != 81:
+    raise ValueError("La estructura editorial requiere 9 partes y 72 capítulos con destinos únicos.")
 decisions = read("recuadros-decisiones.json")
 illustrations = {int(key): edition / path for key, path in read("ilustraciones.json").items()}
 illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
@@ -277,6 +291,11 @@ class OrnamentalHeading(OutlinedParagraph):
 
 
 
+def editorial_bookmark(key, label, level):
+    label, level = editorial_entries.get(key, (label, level))
+    return label, key, level
+
+
 def append_glossary_page(story, label, key, level, content="", fallback=None):
     story.append(PageBreak())
     background = glossary_art.get(key, fallback)
@@ -286,11 +305,27 @@ def append_glossary_page(story, label, key, level, content="", fallback=None):
         story.append(Spacer(1, 250))
     section_heading = OrnamentalHeading(escape(label), title if level == 0 else subtitle)
     section_heading.guide_background = background
-    section_heading.guide_bookmark = (label, key, level)
+    section_heading.guide_bookmark = editorial_bookmark(key, label, level)
     story.append(section_heading)
     if content:
         style = illustrated_profile if level == 2 else body
         story.append(OutlinedParagraph(escape(content).replace("\n", "<br/>"), style))
+
+
+def index_table(pdf, entries, index_pages):
+    rows = []
+    for key, label in entries:
+        folio = index_pages[key] if index_pages is not None else "0"
+        rows.append([
+            OutlinedParagraph(f'<link href="#{key}">{escape(label)}</link>', body),
+            OutlinedParagraph(f'<link href="#{key}">{folio}</link>', index_folio),
+        ])
+    return Table(rows, colWidths=[pdf.width - 44, 32], hAlign="CENTER",
+                 style=TableStyle([
+                     ("LEFTPADDING", (0, 0), (-1, -1), 0),
+                     ("RIGHTPADDING", (0, 0), (-1, -1), 0),
+                     ("VALIGN", (0, 0), (-1, -1), "TOP"),
+                 ]))
 
 
 def build_story(pdf, index_pages=None):
@@ -299,10 +334,6 @@ def build_story(pdf, index_pages=None):
     portrait_page = Spacer(1, 1)
     portrait_page.guide_background = portrait
     story = [cover_page, PageBreak(), portrait_page]
-    index_entries = [
-        (entry["origen"], entry["titulo"]) for entry in order
-        if entry["origen"] in texts and re.match(r"^\d+ · ", entry["titulo"])
-    ]
     for entry in order:
         origin = entry["origen"]
         if origin not in texts or origin == 1:
@@ -311,58 +342,54 @@ def build_story(pdf, index_pages=None):
         content = texts[origin].strip()
         if origin == 470:
             introduction, _, characters = content.partition("\n\nPersonajes\n\n")
-            append_glossary_page(story, "Glosario", "seccion-470", 0, introduction, illustrations[origin])
+            append_glossary_page(story, editorial_entries["seccion-470"][0], "seccion-470", 0,
+                                 introduction, illustrations[origin])
             if characters:
                 character_background = glossary_art.get("personajes", illustrations[origin])
-                append_glossary_page(story, "Personajes", "personajes", 1, fallback=character_background)
+                append_glossary_page(story, "Fichas de personajes", "personajes", 1, fallback=character_background)
                 for name, details in sorted(profile_blocks(characters), key=lambda profile: spanish_sort(profile[0])):
                     append_glossary_page(story, name, f"personaje:{name}", 2, details)
             continue
         if 471 <= origin <= 518:
+            if origin == 471:
+                append_glossary_page(story, editorial_entries["bestiario"][0], "bestiario", 0,
+                                     fallback=illustrations[origin])
             if re.match(r"^4\.\d+ · ", label):
                 family = label.partition(" · ")[2]
-                family_key = f"familia:{family}"
-                family_background = glossary_art.get(family_key, illustrations[origin])
-                append_glossary_page(story, family, family_key, 1, fallback=family_background)
+                family_background = glossary_art.get(f"familia:{family}", illustrations[origin])
+                family_label = editorial_entries[f"seccion-{origin}"][0]
+                append_glossary_page(story, family_label, f"seccion-{origin}", 1, fallback=family_background)
             for name, details in profile_blocks(content):
                 append_glossary_page(story, name, f"criatura:{origin}:{name}", 2, details)
             continue
         boxes = decisions.get(str(origin), [])
         mission = 17 <= origin <= 457 or 712 <= origin <= 771
-        chapter = bool(re.match(r"^\d+ · ", label))
+        key = f"seccion-{origin}"
+        editorial_entry = editorial_entries.get(key)
+        part_opening = editorial_entry is not None and editorial_entry[1] == 0
+        if part_opening or (editorial_entry and re.match(r"^\d+\.\d+ · ", label)):
+            label = editorial_entry[0]
+        elif re.match(r"^[567]\.\d", label):
+            number, dot, rest = label.partition(".")
+            label = f"{int(number) + 1}{dot}{rest}"
         illustration = section_background(origin)
         use_background = origin not in no_background and illustration is not None
-        if not content and not boxes and not chapter and illustration is None:
+        if not content and not boxes and not editorial_entry and illustration is None:
             continue
-        if use_background or mission or chapter or origin in {2, 117, 142, 470}:
+        if use_background or mission or part_opening or origin in {2, 117, 142, 470}:
             story.append(PageBreak())
         region_heading = bool(re.match(r"^\d+\.\d+ · ", label))
-        section_style = title if chapter or origin == 3 else subtitle if region_heading or not mission else heading
+        section_style = title if part_opening or origin == 3 else subtitle if region_heading or not mission else heading
         # La página del relato inicial no lleva título.
         section_heading = (Spacer(1, 1) if origin == 2
                            else OrnamentalHeading(escape(label), section_style))
         section_heading.guide_background = illustration if use_background else None
-        if chapter or origin == 2:
-            section_heading.guide_bookmark = (label, f"seccion-{origin}", 0)
-        elif re.match(r"^\d+\.\d+ · ", label) or origin in {117, 142}:
-            section_heading.guide_bookmark = (label, f"seccion-{origin}", 1)
+        if editorial_entry or origin == 2:
+            section_heading.guide_bookmark = editorial_bookmark(key, label, 0)
         story.append(section_heading)
         if origin == 3:
-            rows = []
-            for destination, index_label in index_entries:
-                key = f"seccion-{destination}"
-                folio = index_pages[key] if index_pages is not None else "0"
-                rows.append([
-                    OutlinedParagraph(f'<link href="#{key}">{escape(index_label)}</link>', body),
-                    OutlinedParagraph(f'<link href="#{key}">{folio}</link>', index_folio),
-                ])
-            if rows:
-                story.append(Table(rows, colWidths=[pdf.width - 44, 32], hAlign="CENTER",
-                                   style=TableStyle([
-                                       ("LEFTPADDING", (0, 0), (-1, -1), 0),
-                                       ("RIGHTPADDING", (0, 0), (-1, -1), 0),
-                                       ("VALIGN", (0, 0), (-1, -1), "TOP"),
-                                   ])))
+            entries = part_entries + [("indice-capitulos", "Índice de capítulos")]
+            story.append(index_table(pdf, entries, index_pages))
             continue
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
@@ -378,6 +405,21 @@ def build_story(pdf, index_pages=None):
                 ("VALIGN", (0, 0), (-1, -1), "TOP"),
             ]))
             story.append(KeepTogether([table, Spacer(1, 9)]))
+    systems = parts[-1]
+    append_glossary_page(story, editorial_entries[systems["clave"]][0], systems["clave"], 0)
+    for chapter in systems["capitulos"]:
+        key = chapter["clave"]
+        append_glossary_page(story, editorial_entries[key][0], key, 1, chapter["texto"])
+
+    append_glossary_page(story, "Índice de capítulos", "indice-capitulos", 0,
+                         fallback=section_background(3))
+    for part, entry in zip(parts, part_entries):
+        entries = [entry]
+        for chapter in part["capitulos"]:
+            key = chapter["clave"]
+            entries.append((key, editorial_entries[key][0]))
+        story.append(index_table(pdf, entries, index_pages))
+        story.append(Spacer(1, 9))
     return story
 
 
@@ -407,6 +449,17 @@ layout = document(BytesIO())
 layout.page_backgrounds = page_backgrounds
 layout.bookmark_pages = {}
 layout.build(build_story(layout))
+expected_destinations = [
+    key
+    for part in parts
+    for key in [part["clave"], *(chapter["clave"] for chapter in part["capitulos"])]
+]
+missing_destinations = set(expected_destinations) - layout.bookmark_pages.keys()
+if missing_destinations:
+    raise ValueError(f"Faltan destinos del índice: {', '.join(sorted(missing_destinations))}")
+editorial_folios = [layout.bookmark_pages[key] for key in expected_destinations]
+if editorial_folios != sorted(editorial_folios):
+    raise ValueError("El orden de destinos del índice difiere del orden del PDF.")
 for folio, background in enumerate(page_backgrounds, start=1):
     if background is not None:
         background_folios[background].append(folio)
@@ -471,4 +524,3 @@ def paint_page(canvas, doc):
 pdf = document(str(output))
 pdf.build(build_story(pdf, layout.bookmark_pages), onFirstPage=paint_page, onLaterPages=paint_page)
 print(output)
-
