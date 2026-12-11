@@ -209,7 +209,9 @@ class OutlinedParagraph(Paragraph):
     def beginText(self, x, y):
         self.canv.setStrokeColor(white)
         self.canv.setLineJoin(1)
-        self.canv.setLineWidth(0.30 if self.style.fontSize <= 14 else 0.45)
+        # El trazo PDF queda centrado en el borde del glifo: un contorno
+        # ancho invade los trazos finos y apaga el rojo del texto pequeño.
+        self.canv.setLineWidth(0.14 if self.style.fontSize <= 14 else 0.32)
         text = super().beginText(x, y)
         text.setTextRenderMode(2)  # Relleno rojo y trazo blanco
         return text
@@ -392,7 +394,7 @@ def furniture(canvas, document):
     canvas.setFillColor(red)
     canvas.setStrokeColor(white)
     canvas.setLineJoin(1)
-    canvas.setLineWidth(0.28)
+    canvas.setLineWidth(0.14)
     text = canvas.beginText(width - document.rightMargin - canvas.stringWidth(folio, "Cinzel", sizes["folio"]), 31)
     text.setFont("Cinzel", sizes["folio"])
     text.setTextRenderMode(2)
@@ -456,7 +458,7 @@ def paint_page(canvas, doc):
         canvas.setFillColor(red)
         canvas.setStrokeColor(white)
         canvas.setLineJoin(1)
-        canvas.setLineWidth(0.45)
+        canvas.setLineWidth(0.32)
         size = sizes["titulo_principal"]
         subtitle_y = height * 0.96 - draw_height - 25
         subtitle_x = (width - canvas.stringWidth(cover_subtitle, "Cinzel", size)) / 2
