@@ -64,3 +64,10 @@ Se inspeccionaron las diez páginas físicas de la salida real de GitHub Actions
 Fuentes del contraste textual: [Prólogo](https://www.witcher.tools/quests/kaer-morhen), [Lila y grosellas](https://www.witcher.tools/quests/lilac-and-gooseberries), [La bestia de Huerto Blanco](https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/battling-the-beast), [En el lecho de muerte](https://www.witcher.tools/quests/on-deaths-bed), [Audiencia imperial](https://www.witcher.tools/quests/imperial-audience). Las fuentes discrepan en la cifra exacta de recompensa del capitán; no se agrega una cifra sin verificación en el juego.
 
 La nueva compilación ha de comprobarse para confirmar que los textos caben y que los folios físicos se mantienen; las imágenes pendientes no se declaran validadas.
+
+## Revisión de portada, prólogo y señuelo — 11 de diciembre de 2026
+
+- **Página 1.** Se recupera la mesa alta con patas largas y se revisa el aspecto fotográfico de la madera, la piedra y la luz. El logotipo y el subtítulo se superponen en el maquetador.
+- **Página 6.** El fondo del prólogo muestra un tronco suspendido y apoyos verticales de madera para el entrenamiento de equilibrio. Queda pendiente el contraste del equipo. [Referencia de la escena](https://www.youtube.com/watch?v=v_3OCNJS4S0)
+- **Página 8.** El señuelo está representado como un armazón de madera cubierto de piel cosida y paja. Queda pendiente el contraste de la ballesta y el resto del equipo.
+- **Página 2.** Sigue pendiente una fotografía colectiva que cumpla el listado de personajes y el equipo. La revisión de fidelidad de las ilustraciones restantes sigue abierta.

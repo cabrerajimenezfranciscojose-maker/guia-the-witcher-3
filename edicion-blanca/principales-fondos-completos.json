@@ -15,13 +15,14 @@
     "origen": 18,
     "titulo": "Prólogo · Kaer Morhen",
     "pagina": 6,
-    "ilustracion": "edicion-blanca/color/prologo-kaer-morhen-pendulo.png",
+    "ilustracion": "edicion-blanca/color/prologo-kaer-morhen-tronco-suspendido.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Ciri practica el equilibrio con los ojos vendados, junto al péndulo de entrenamiento, en el sueño de Geralt.",
       "fuente": "https://www.youtube.com/watch?v=v_3OCNJS4S0",
-      "pendiente": "El fondo previo no reproduce el péndulo con suficiente fidelidad (estructura y postes). La nueva propuesta no pudo generarse; mantener provisionalmente y revisar.",
-      "fecha_revision": "2026-12-09"
+      "pendiente": "Cotejar el equipo y la escena completa.",
+      "fecha_revision": "2026-12-11",
+      "correccion": "Tronco suspendido y apoyos de madera separados para el ejercicio de equilibrio."
     }
   },
   {
@@ -43,13 +44,14 @@
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
     "pagina": 8,
-    "ilustracion": "edicion-blanca/color/renovada-mision-022-senuelo-folio.png",
+    "ilustracion": "edicion-blanca/color/huerto-blanco-grifo-senuelo-artificial.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
       "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
       "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
-      "pendiente": "El señuelo se parece a una oveja viva en lugar de un señuelo artificial; cotejar ballesta y equipo. Nueva propuesta rechazada por el generador.",
-      "fecha_revision": "2026-12-09"
+      "pendiente": "Cotejar ballesta y equipo de los personajes.",
+      "fecha_revision": "2026-12-11",
+      "correccion": "Señuelo artificial de piel cosida, paja y patas de madera."
     }
   },
   {
