@@ -83,3 +83,5 @@ Se ajustó la figura de espaldas sobre el fondo fotográfico de la portada. La m
 ### Montaje de las espadas en la portada
 
 Se recuperaron las dos espadas de la portada anterior mediante recorte y montaje manual. Se ajustaron su inclinación y las sombras de contacto con la mesa y las losas. La espada de plata queda a la izquierda y la de acero a la derecha.
+
+Se pulieron las uniones del montaje y se completó el recorte de las dos guardas. Los brazos de la guarda de plata se ajustaron simétricamente respecto al eje de la hoja.
