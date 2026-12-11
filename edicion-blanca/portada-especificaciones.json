@@ -1,5 +1,5 @@
 {
-  "ilustracion": "edicion-blanca/color/portada-fotografica-geralt-melena-armadura.png",
+  "ilustracion": "edicion-blanca/color/portada-fotografica-espadas-recolocadas.png",
   "composicion": "Ilustración a color a página completa, sin márgenes",
   "titulo_principal": "Logotipo original The Witcher 3 Wild Hunt Remastered",
   "logotipo": "edicion-blanca/color/logotipo-remastered-oficial.png",
@@ -8,7 +8,7 @@
   "titulo_inferior": "El diario de Geralt",
   "caligrafia_inferior": "Cinzel 24 pt, rojo #FF0000 con contorno blanco #FFFFFF fino, centrado bajo el logotipo original",
   "espadas": "Las dos espadas descansan junto a la mesa. Geralt lleva la espalda libre de espadas y vainas. Guarda de plata inclinada hacia la hoja. Guarda de acero recta.",
-  "revision_visual": "Escena fotográfica con mesa alta. Se revisó la figura de Geralt a partir de la portada anterior de la guía, con melena blanca larga semirrecogida y las capas del atuendo de referencia. Los detalles del vestuario quedan pendientes de visto bueno.",
+  "revision_visual": "Escena fotográfica con mesa alta y figura de Geralt revisada. Las espadas se recuperaron de la portada anterior por montaje manual, con la de plata a la izquierda y la de acero a la derecha, apoyadas contra la mesa y con las puntas en el suelo.",
   "validacion_usuario": "Aprobada por el usuario: 2026-11-07",
   "tratamiento_fondo": {
     "saturacion": 1,

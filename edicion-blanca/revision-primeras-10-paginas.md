@@ -79,3 +79,7 @@ Se rehízo la escena completa con acabado fotográfico y luz natural. Se mantien
 ### Ajuste de Geralt en la portada
 
 Se ajustó la figura de espaldas sobre el fondo fotográfico de la portada. La melena blanca larga y semirrecogida y las capas de cuero, malla y mangas claras se tomaron de la portada anterior de la guía. Se conservó la composición de mesa alta y el tratamiento del fondo.
+
+### Montaje de las espadas en la portada
+
+Se recuperaron las dos espadas de la portada anterior mediante recorte y montaje manual. Se ajustaron su inclinación y las sombras de contacto con la mesa y las losas. La espada de plata queda a la izquierda y la de acero a la derecha.
