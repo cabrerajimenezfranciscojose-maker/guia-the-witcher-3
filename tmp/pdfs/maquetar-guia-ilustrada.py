@@ -353,7 +353,7 @@ def build_story(pdf, index_pages=None):
         if 471 <= origin <= 518:
             if origin == 471:
                 append_glossary_page(story, editorial_entries["bestiario"][0], "bestiario", 0,
-                                     fallback=illustrations[origin])
+                                     fallback=illustrations[470])
             if re.match(r"^4\.\d+ · ", label):
                 family = label.partition(" · ")[2]
                 family_background = glossary_art.get(f"familia:{family}", illustrations[origin])
