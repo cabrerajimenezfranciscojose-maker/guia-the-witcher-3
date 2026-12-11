@@ -75,3 +75,7 @@ La nueva compilación ha de comprobarse para confirmar que los textos caben y qu
 ### Segunda revisión de la portada
 
 Se rehízo la escena completa con acabado fotográfico y luz natural. Se mantiene la mesa alta con patas largas, el libro, el candelabro y las dos espadas, junto al arco y la figura de espaldas. Se conservan el logotipo y el subtítulo maquetados. La nueva interpretación simplifica el estandarte y altera detalles del vestuario y las guardas, que quedan pendientes de cotejo.
+
+### Ajuste de Geralt en la portada
+
+Se ajustó la figura de espaldas sobre el fondo fotográfico de la portada. La melena blanca larga y semirrecogida y las capas de cuero, malla y mangas claras se tomaron de la portada anterior de la guía. Se conservó la composición de mesa alta y el tratamiento del fondo.
