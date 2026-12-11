@@ -71,3 +71,7 @@ La nueva compilación ha de comprobarse para confirmar que los textos caben y qu
 - **Página 6.** El fondo del prólogo muestra un tronco suspendido y apoyos verticales de madera para el entrenamiento de equilibrio. Queda pendiente el contraste del equipo. [Referencia de la escena](https://www.youtube.com/watch?v=v_3OCNJS4S0)
 - **Página 8.** El señuelo está representado como un armazón de madera cubierto de piel cosida y paja. Queda pendiente el contraste de la ballesta y el resto del equipo.
 - **Página 2.** Sigue pendiente una fotografía colectiva que cumpla el listado de personajes y el equipo. La revisión de fidelidad de las ilustraciones restantes sigue abierta.
+
+### Segunda revisión de la portada
+
+Se rehízo la escena completa con acabado fotográfico y luz natural. Se mantiene la mesa alta con patas largas, el libro, el candelabro y las dos espadas, junto al arco y la figura de espaldas. Se conservan el logotipo y el subtítulo maquetados. La nueva interpretación simplifica el estandarte y altera detalles del vestuario y las guardas, que quedan pendientes de cotejo.
