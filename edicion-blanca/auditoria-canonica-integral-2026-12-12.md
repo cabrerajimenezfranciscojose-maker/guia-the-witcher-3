@@ -93,3 +93,12 @@ Se ha recuperado el acceso a fuentes:
 - «La bestia de Huerto Blanco» (guía complementaria): https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/now-its-time-to-chec — señuelo de oveja preparado por Vesemir con espino cerval y ballesta entregada a Geralt antes de combatir al grifo. **Folio 8:** cotejar materiales del señuelo, ballesta y momento narrativo; no aprobar sin inspección de la imagen efectiva.
 
 Estas comprobaciones confirman **requisitos de canon narrativo**, no una aprobación visual ni la existencia de nuevas ilustraciones generadas.
+
+
+## Inspección visual REAL de archivos binarios — folios 6 y 8
+Se ha descubierto y utilizado `fetch_file(encoding="base64")` para recuperar y visualizar los PNG del repositorio, no solo sus fichas de metadatos.
+
+- **Folio 6** — `edicion-blanca/color/prologo-kaer-morhen-tronco-suspendido.png`: imagen inspeccionada. Ciri aparece vendada, con espada, apoyada en dos postes; Geralt está agachado y Vesemir detrás. A su derecha hay un tronco horizontal colgante de dos cuerdas. **Estado: inspeccionado, pendiente de validación canónica fina** (proporciones, atuendos, mecanismo exacto de entrenamiento y momento narrativo). No se afirma aprobación.
+- **Folio 8** — `edicion-blanca/color/huerto-blanco-grifo-senuelo-artificial.png`: imagen inspeccionada. Geralt sostiene una ballesta; Vesemir aparece al otro lado del señuelo, oveja artificial de lana cosida y patas de madera; un grifo se abalanza sobre el señuelo. **Estado: inspeccionado, pendiente de validación canónica fina** (anatomía exacta del grifo, atuendos, ballesta y correspondencia con la secuencia). No se afirma aprobación.
+
+Esta es la primera recuperación efectiva de los archivos de imagen y su inspección visual en esta fase. No hay sustituciones nuevas generadas ni PDF recompilado.
