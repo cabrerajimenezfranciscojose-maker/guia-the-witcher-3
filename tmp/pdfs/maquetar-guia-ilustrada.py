@@ -426,10 +426,39 @@ def build_story(pdf, index_pages=None):
 running_header = ""  # Modelo de página 9: sin encabezado
 
 
+# Retirar el nombre de la lista cuando se apruebe la ilustración.
+ilustraciones_en_revision = {
+    "revision-646.png",
+    "revision-647.png",
+    "revision-648.png",
+    "revision-649.png",
+    "revision-650.png",
+    "revision-651.png",
+    "revision-653.png",
+    "revision-705.png",
+    "revision-753.png",
+    "revision-754.png",
+    "revision-808.png",
+    "revision-947.png",
+    "revision-960.png",
+}
+
+
 def furniture(canvas, document):
     width, height = A4
     folio = str(document.page)
-    # Únicamente el folio, sin cabecera repetida, línea ni nombre de la guía.
+    fondo = page_backgrounds[document.page - 1]
+    if fondo and fondo.name in ilustraciones_en_revision:
+        etiqueta = "Ilustración pendiente de revisión"
+        canvas.saveState()
+        canvas.setFont("Cinzel", 10)
+        canvas.setFillColor(colors.HexColor("#671B20"))
+        canvas.roundRect(document.leftMargin, 23,
+                         canvas.stringWidth(etiqueta, "Cinzel", 10) + 22, 23, 3,
+                         fill=1, stroke=0)
+        canvas.setFillColor(white)
+        canvas.drawString(document.leftMargin + 11, 31, etiqueta)
+        canvas.restoreState()
     canvas.saveState()
     canvas.setFillColor(red)
     canvas.setStrokeColor(white)
@@ -470,7 +499,6 @@ fondos_pendientes = {
     530: "edicion-blanca/color/glosario-personaje-geralt-de-rivia.jpg",
     544: "edicion-blanca/color/glosario-personaje-hubert-rejk.jpg",
     581: "edicion-blanca/color/glosario-personaje-profesor-moreau.jpg",
-    705: "edicion-blanca/color/glosario-alghul.jpg",
     957: "edicion-blanca/color/vibora-camara-subasta-hd.png",
     961: "edicion-blanca/color/pagina-777.jpg",
     969: "edicion-blanca/color/pagina-785.jpg",
