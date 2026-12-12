@@ -84,3 +84,12 @@ Al cruzar el registro prioritario `principales-fondos-completos.json` con `ilust
 **Corrección del registro anterior:** las rutas de 6 y 8 anotadas en la tercera pasada eran rutas genéricas sobrescritas, no los fondos efectivos. No se debe generar una propuesta basándose en una imagen que el PDF ya no usa. Tampoco se deben excluir los fondos efectivos 6 y 8 por defectos de versiones antiguas sin inspeccionar primero las revisiones nuevas.
 
 Este paso identifica archivos reales y evita falsas sustituciones; no constituye validación visual canónica.
+
+
+## Reintento de consulta en Internet: referencias contrastadas
+Se ha recuperado el acceso a fuentes:
+- Oficial CD PROJEKT RED: https://www.thewitcher.com/us/en/witcher3 — personajes, mundo y equipamiento; https://press.cdprojektred.com/en/160/848 — capturas oficiales de Remastered, incluidos Kaer Morhen, Geralt y Ciri.
+- Entrenamiento en Kaer Morhen (fuente complementaria, no oficial): https://witcher.fandom.com/wiki/Kaer_Morhen_training_equipment — péndulo con pinchos, postes separados, entrenamiento de equilibrio y Ciri con los ojos vendados. **Folio 6:** verificar que la escena ilustra el aparato y no un tronco genérico; no aprobar sin inspección de la imagen efectiva.
+- «La bestia de Huerto Blanco» (guía complementaria): https://www.gamerguides.com/the-witcher-3-wild-hunt/guide/walkthrough/white-orchard/the-beast-of-white-orchard/now-its-time-to-chec — señuelo de oveja preparado por Vesemir con espino cerval y ballesta entregada a Geralt antes de combatir al grifo. **Folio 8:** cotejar materiales del señuelo, ballesta y momento narrativo; no aprobar sin inspección de la imagen efectiva.
+
+Estas comprobaciones confirman **requisitos de canon narrativo**, no una aprobación visual ni la existencia de nuevas ilustraciones generadas.
