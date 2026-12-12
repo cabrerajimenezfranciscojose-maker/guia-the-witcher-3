@@ -460,6 +460,29 @@ if missing_destinations:
 editorial_folios = [layout.bookmark_pages[key] for key in expected_destinations]
 if editorial_folios != sorted(editorial_folios):
     raise ValueError("El orden de destinos del índice difiere del orden del PDF.")
+# Ocultar únicamente el fondo provisional en su folio, incluso si se reutiliza
+# en otra ficha. Al asignar un archivo nuevo se muestra automáticamente.
+fondos_pendientes = {
+    2: "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg",
+    498: "edicion-blanca/color/glosario-personaje-cirilla-ciri.jpg",
+    514: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
+    518: "edicion-blanca/color/glosario-personaje-eveline-gallo.jpg",
+    530: "edicion-blanca/color/glosario-personaje-geralt-de-rivia.jpg",
+    544: "edicion-blanca/color/glosario-personaje-hubert-rejk.jpg",
+    581: "edicion-blanca/color/glosario-personaje-profesor-moreau.jpg",
+    705: "edicion-blanca/color/glosario-alghul.jpg",
+    957: "edicion-blanca/color/vibora-camara-subasta-hd.png",
+    961: "edicion-blanca/color/pagina-777.jpg",
+    969: "edicion-blanca/color/pagina-785.jpg",
+    977: "edicion-blanca/color/pagina-793.jpg",
+    985: "edicion-blanca/color/pagina-801.jpg",
+    994: "edicion-blanca/color/manticora-camino-peregrinacion-hd.png",
+    998: "edicion-blanca/color/glosario-seccion-825.jpg",
+}
+for folio, provisional in fondos_pendientes.items():
+    if folio <= len(page_backgrounds) and page_backgrounds[folio - 1] == root / provisional:
+        page_backgrounds[folio - 1] = None
+
 for folio, background in enumerate(page_backgrounds, start=1):
     if background is not None:
         background_folios[background].append(folio)
