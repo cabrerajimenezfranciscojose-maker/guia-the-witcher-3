@@ -29,3 +29,13 @@ No colocar propuestas en el PDF sin cotejo. Cuando no se pueda incorporar una re
 
 ## Próximo lote
 Inspeccionar físicamente los folios 1–10 del PDF más reciente; después avanzar por lotes consecutivos hasta el final. Registrar para cada imagen fuente oficial, defecto concreto, estado y archivo sustituto o exclusión. No declarar la guía completa ni corregida sin esta comprobación.
+
+
+## Segunda pasada — inventario completo del repositorio (2026-12-12)
+Se ha recorrido el árbol completo de `main` (2.639 entradas). Hay **2.337 archivos de imagen** PNG/JPG/JPEG directamente en `edicion-blanca/color/`; esta cifra es de archivos, **no** de folios ni de ilustraciones canónicamente aprobadas. `ilustraciones.json` contiene **822 asignaciones**; `ilustraciones-glosario.json` contiene **507 claves** y `paginacion.json` **769 entradas**. Estos inventarios usan unidades distintas y no deben sumarse ni interpretarse como páginas validadas.
+
+`estructura-editorial.json` contiene nueve partes, pero su primera parte se titula «Misiones principales», mientras que el índice editorial aprobado por el usuario comienza con «Mapas y regiones». Por tanto, **tener nueve partes y 72 capítulos no garantiza que la estructura y el orden sean los aprobados**. Requiere cotejo y corrección estructural, además de revisar la paginación del PDF.
+
+**Límite de esta pasada:** se ha comprobado la estructura de archivos y los registros, no la fidelidad visual de las 2.337 imágenes. No se han aprobado imágenes en bloque ni se ha modificado la maquetación; tampoco se han sustituido o excluido fondos sin localizar primero el uso exacto de cada uno.
+
+**Regla operativa pendiente de implementar:** exclusión por folio/entrada de origen, no solo por ruta, porque algunos fondos se comparten entre fichas y cartas. Debe impedirse que una imagen incorrecta reaparezca por herencia de fondo de sección. La validación del PDF compilado es obligatoria antes de marcar un folio como «sin ilustración».
