@@ -162,12 +162,13 @@ illustrated_origins = {
 unmapped = sorted(origin for origin in illustrated_origins if section_background(origin) is None)
 if unmapped:
     parser.exit(1, "Faltan fondos asociados a las entradas: " + ", ".join(map(str, unmapped)) + "\n")
+excluidos = {root / ruta for ruta in read("pendiente-revision/fondos-excluidos.json")}
 required = (
     {cover, cover_logo, portrait}
     | {section_background(origin) for origin in illustrated_origins}
     | set(glossary_art.values())
 )
-missing = sorted(path for path in required if not path.is_file())
+missing = sorted(path for path in required - excluidos if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
 
@@ -462,7 +463,6 @@ if editorial_folios != sorted(editorial_folios):
     raise ValueError("El orden de destinos del índice difiere del orden del PDF.")
 # Los fondos pendientes no se imprimen, tampoco en las fichas que los reutilizan.
 # Al aprobar una propuesta se asigna un archivo nuevo en el mapa de ilustraciones.
-excluidos = {root / ruta for ruta in read("pendiente-revision/fondos-excluidos.json")}
 for indice, fondo in enumerate(page_backgrounds):
     if fondo in excluidos:
         page_backgrounds[indice] = None

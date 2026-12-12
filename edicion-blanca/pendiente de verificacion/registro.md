@@ -1,8 +1,8 @@
 # Revisión visual por folio
 
-1. Portada. El fondo efectivo de portada-especificaciones.json difiere del inventario. Los objetos del primer plano presentan bordes de recorte, iluminación discordante y falta de sombras de contacto. El generador rechazó la edición. Original conservado en 001-portada.png y excluido de impresión. El logotipo y el subtítulo se dibujan por separado. Pendiente comprobar el PDF.
+1. Portada. El fondo efectivo de portada-especificaciones.json difiere del inventario. Los objetos del primer plano presentan bordes de recorte, iluminación discordante y falta de sombras de contacto. El generador rechazó la edición. Original eliminado. Sin sustitución. El logotipo y el subtítulo se dibujan por separado. Pendiente comprobar el PDF.
 
-2. Retrato colectivo. La cuadrícula rotulada muestra 19 personas, incluidas Gaetan y Reinald, frente a las 17 de retrato-validado.json. El generador rechazó la escena colectiva. Se mantiene la exclusión de impresión. Copia íntegra en 002-retrato.jpg.
+2. Retrato colectivo. La cuadrícula rotulada muestra 19 personas, incluidas Gaetan y Reinald, frente a las 17 de retrato-validado.json. El generador rechazó la escena colectiva. Se mantiene la exclusión de impresión. Original eliminado. Sin sustitución.
 
 3. Relato de Geralt. Inspeccionado color/relato-pergamino-fotografico-20261209.png, asignado por seccion:2 en ilustraciones-glosario.json. Pergamino vertical sin texto incrustado, con centro despejado. Se conserva a falta de comprobar el contraste y el recorte en el PDF.
 
@@ -10,10 +10,10 @@
 
 5. Misiones principales. Revisado apertura-misiones-fotografica-20261209.png. Mapa desplegado, correspondencia sellada y ventana a las montañas. La asignación coincide en ambos listados. Pendientes el cotejo geográfico y el contraste del encabezado en el PDF.
 
-6. Prólogo. La ilustración sitúa a Vesemir de pie junto a Geralt y Ciri vendada en los postes. En la [secuencia del tutorial](https://www.witcher.tools/quests/kaer-morhen), Geralt encuentra a Ciri y Vesemir espera abajo. El generador rechazó la alternativa de la carrera por la muralla. Original archivado y excluido. Verificar el folio sin fondo al compilar.
+6. Prólogo. La ilustración sitúa a Vesemir de pie junto a Geralt y Ciri vendada en los postes. En la [secuencia del tutorial](https://www.witcher.tools/quests/kaer-morhen), Geralt encuentra a Ciri y Vesemir espera abajo. El generador rechazó la alternativa de la carrera por la muralla. Original eliminado. Sin sustitución. Verificar el folio sin fondo al compilar.
 
 7. Lila y grosellas. El fondo muestra a Geralt siguiendo a Vesemir a caballo hacia la aldea entre frutales, coherente con [la misión](https://www.witcher.tools/quests/lilac-and-gooseberries). Quedan por cotejar el vestuario, el acabado fotográfico y la composición impresa.
 
-8. La bestia de Huerto Blanco. La escena incluye el señuelo, pero el grifo presenta cuatro patas además de las dos alas. En [el modelo del juego](https://wiedzmin.pl/en/encyclopedia/monsters/griffin) las extremidades anteriores forman parte de las alas. El generador rechazó la nueva escena del grifo sobre el señuelo. Original archivado y excluido. Pendiente comprobar la página impresa.
+8. La bestia de Huerto Blanco. La escena incluye el señuelo, pero el grifo presenta cuatro patas además de las dos alas. En [el modelo del juego](https://wiedzmin.pl/en/encyclopedia/monsters/griffin) las extremidades anteriores forman parte de las alas. El generador rechazó la nueva escena del grifo sobre el señuelo. Original eliminado. Sin sustitución. Pendiente comprobar la página impresa.
 
 9. El incidente de Huerto Blanco. Se conserva la imagen aprobada renovada-mision-023-geralt-vesemir.png. Se ven Geralt y Vesemir frente al grupo en la taberna, con mobiliario volcado, coherente con [la escena](https://www.witcher.tools/quests/the-incident-at-white-orchard). El origen 23 tiene fondo activo. El maquetador aplica 0,80 solo al fondo y dibuja aparte el número rojo con contorno blanco, sin línea ni leyenda. Pendiente comprobar la superposición en la página renderizada.
