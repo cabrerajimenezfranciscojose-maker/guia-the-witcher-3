@@ -72,3 +72,15 @@ La afirmación anterior del documento de que el maquetador no admite exclusiones
 Se ha leído el JSON efectivo `edicion-blanca/pendiente-revision/fondos-excluidos.json`: contiene **55 rutas** y **sí incluye exactamente** `edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg`, la imagen apuntada por `retrato-validado.json`. En `maquetar-guia-ilustrada.py` las rutas excluidas se transforman en `None` antes de pintar el PDF. **Conclusión comprobada a nivel de código:** la composición provisional de la página 2 está configurada para no imprimirse, a pesar de continuar registrada como ruta del retrato. No confundir este resultado con la comprobación física del PDF más reciente: aún debe recompilarse y examinarse.
 
 **Estado canónico del retrato:** rechazado por composición (montaje de fichas, no fotografía colectiva), no aprobado como ilustración. El criterio de los 17 personajes y su equipo permanece vigente. No se ha generado ni insertado una sustitución nueva en esta pasada.
+
+
+## Cuarta pasada — resolver prioridades reales de fondos principales
+Al cruzar el registro prioritario `principales-fondos-completos.json` con `ilustraciones.json`, se detectó que **las imágenes efectivas de los folios 6 y 8 no son las indicadas por el mapa genérico**, porque el maquetador sobrescribe las claves con el registro de fondos principales:
+- Folio **6** (origen 18): fondo efectivo `edicion-blanca/color/prologo-kaer-morhen-tronco-suspendido.png`, no `prologo-kaer-morhen-pendulo.png`. La ficha describe un tronco suspendido y soportes de madera separados; todavía pide cotejar equipo y escena.
+- Folio **8** (origen 22): fondo efectivo `edicion-blanca/color/huerto-blanco-grifo-senuelo-artificial.png`, no `renovada-mision-022-senuelo-folio.png`. La ficha declara señuelo artificial de piel cosida, paja y patas de madera; todavía pide cotejar ballesta y equipo.
+- Folio **9** (origen 23): `edicion-blanca/color/renovada-mision-023-geralt-vesemir.png`; escena de taberna aún provisional y pendiente de comprobación de atuendos y acabado fotográfico.
+- Folio **7** (origen 21): `edicion-blanca/color/mision-021-camino-paisaje-corregido-20261209.png`; ficha documenta corrección de pelaje de Sardinilla y paisaje, sin aprobación del equipo.
+
+**Corrección del registro anterior:** las rutas de 6 y 8 anotadas en la tercera pasada eran rutas genéricas sobrescritas, no los fondos efectivos. No se debe generar una propuesta basándose en una imagen que el PDF ya no usa. Tampoco se deben excluir los fondos efectivos 6 y 8 por defectos de versiones antiguas sin inspeccionar primero las revisiones nuevas.
+
+Este paso identifica archivos reales y evita falsas sustituciones; no constituye validación visual canónica.
