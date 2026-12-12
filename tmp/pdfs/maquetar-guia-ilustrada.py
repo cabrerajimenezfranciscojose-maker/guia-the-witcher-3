@@ -426,39 +426,10 @@ def build_story(pdf, index_pages=None):
 running_header = ""  # Modelo de página 9: sin encabezado
 
 
-# Retirar el nombre de la lista cuando se apruebe la ilustración.
-ilustraciones_en_revision = {
-    "revision-646.png",
-    "revision-647.png",
-    "revision-648.png",
-    "revision-649.png",
-    "revision-650.png",
-    "revision-651.png",
-    "revision-653.png",
-    "revision-705.png",
-    "revision-753.png",
-    "revision-754.png",
-    "revision-808.png",
-    "revision-947.png",
-    "revision-960.png",
-}
-
-
 def furniture(canvas, document):
     width, height = A4
     folio = str(document.page)
-    fondo = page_backgrounds[document.page - 1]
-    if fondo and fondo.name in ilustraciones_en_revision:
-        etiqueta = "Ilustración pendiente de revisión"
-        canvas.saveState()
-        canvas.setFont("Cinzel", 10)
-        canvas.setFillColor(colors.HexColor("#671B20"))
-        canvas.roundRect(document.leftMargin, 23,
-                         canvas.stringWidth(etiqueta, "Cinzel", 10) + 22, 23, 3,
-                         fill=1, stroke=0)
-        canvas.setFillColor(white)
-        canvas.drawString(document.leftMargin + 11, 31, etiqueta)
-        canvas.restoreState()
+    # Únicamente el folio, sin cabecera repetida, línea ni nombre de la guía.
     canvas.saveState()
     canvas.setFillColor(red)
     canvas.setStrokeColor(white)
@@ -489,34 +460,12 @@ if missing_destinations:
 editorial_folios = [layout.bookmark_pages[key] for key in expected_destinations]
 if editorial_folios != sorted(editorial_folios):
     raise ValueError("El orden de destinos del índice difiere del orden del PDF.")
-# Ocultar únicamente el fondo provisional en su folio, incluso si se reutiliza
-# en otra ficha. Al asignar un archivo nuevo se muestra automáticamente.
-fondos_pendientes = {
-    2: "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg",
-    498: "edicion-blanca/color/glosario-personaje-cirilla-ciri.jpg",
-    514: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    518: "edicion-blanca/color/glosario-personaje-eveline-gallo.jpg",
-    530: "edicion-blanca/color/glosario-personaje-geralt-de-rivia.jpg",
-    544: "edicion-blanca/color/glosario-personaje-hubert-rejk.jpg",
-    581: "edicion-blanca/color/glosario-personaje-profesor-moreau.jpg",
-    862: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    863: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    864: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    865: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    866: "edicion-blanca/color/glosario-personaje-eredin-breacc-glas.jpg",
-    933: "edicion-blanca/color/glosario-personaje-geralt-de-rivia.jpg",
-    934: "edicion-blanca/color/glosario-personaje-cirilla-ciri.jpg",
-    957: "edicion-blanca/color/vibora-camara-subasta-hd.png",
-    961: "edicion-blanca/color/pagina-777.jpg",
-    969: "edicion-blanca/color/pagina-785.jpg",
-    977: "edicion-blanca/color/pagina-793.jpg",
-    985: "edicion-blanca/color/pagina-801.jpg",
-    994: "edicion-blanca/color/manticora-camino-peregrinacion-hd.png",
-    998: "edicion-blanca/color/glosario-seccion-825.jpg",
-}
-for folio, provisional in fondos_pendientes.items():
-    if folio <= len(page_backgrounds) and page_backgrounds[folio - 1] == root / provisional:
-        page_backgrounds[folio - 1] = None
+# Los fondos pendientes no se imprimen, tampoco en las fichas que los reutilizan.
+# Al aprobar una propuesta se asigna un archivo nuevo en el mapa de ilustraciones.
+excluidos = {root / ruta for ruta in read("pendiente-revision/fondos-excluidos.json")}
+for indice, fondo in enumerate(page_backgrounds):
+    if fondo in excluidos:
+        page_backgrounds[indice] = None
 
 for folio, background in enumerate(page_backgrounds, start=1):
     if background is not None:

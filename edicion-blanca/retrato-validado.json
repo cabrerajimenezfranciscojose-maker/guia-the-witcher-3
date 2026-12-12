@@ -1,6 +1,6 @@
 {
   "pagina": 2,
-  "imagen": "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg",
+  "imagen": "edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg",
   "personas": 17,
   "personajes": [
     "Geralt de Rivia",
@@ -117,5 +117,5 @@
     "uso": "Referencia de composición solamente; no usar reparto completo de brujos de trilogía ni sustituir imagen actual sin aprobación",
     "url": "https://github.com/cabrerajimenezfranciscojose-maker/guia-the-witcher-3/blob/67ef93b3a652285f3d0245c0b91457f6c132c73c/edicion-blanca/color/retrato-trilogia-fichas.jpg"
   },
-  "imagen_provisional": "edicion-blanca/color/retrato-brujos-aliados-kaer-morhen.jpg"
+  "imagen_provisional": "edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg"
 }
