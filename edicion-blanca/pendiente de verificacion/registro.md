@@ -15,3 +15,5 @@
 7. Lila y grosellas. El fondo muestra a Geralt siguiendo a Vesemir a caballo hacia la aldea entre frutales, coherente con [la misión](https://www.witcher.tools/quests/lilac-and-gooseberries). Quedan por cotejar el vestuario, el acabado fotográfico y la composición impresa.
 
 8. La bestia de Huerto Blanco. La escena incluye el señuelo, pero el grifo presenta cuatro patas además de las dos alas. En [el modelo del juego](https://wiedzmin.pl/en/encyclopedia/monsters/griffin) las extremidades anteriores forman parte de las alas. El generador rechazó la nueva escena del grifo sobre el señuelo. Original archivado y excluido. Pendiente comprobar la página impresa.
+
+9. El incidente de Huerto Blanco. Se conserva la imagen aprobada renovada-mision-023-geralt-vesemir.png. Se ven Geralt y Vesemir frente al grupo en la taberna, con mobiliario volcado, coherente con [la escena](https://www.witcher.tools/quests/the-incident-at-white-orchard). El origen 23 tiene fondo activo. El maquetador aplica 0,80 solo al fondo y dibuja aparte el número rojo con contorno blanco, sin línea ni leyenda. Pendiente comprobar la superposición en la página renderizada.
