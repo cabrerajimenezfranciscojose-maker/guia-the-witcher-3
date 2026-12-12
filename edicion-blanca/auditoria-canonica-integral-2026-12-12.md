@@ -39,3 +39,14 @@ Se ha recorrido el árbol completo de `main` (2.639 entradas). Hay **2.337 archi
 **Límite de esta pasada:** se ha comprobado la estructura de archivos y los registros, no la fidelidad visual de las 2.337 imágenes. No se han aprobado imágenes en bloque ni se ha modificado la maquetación; tampoco se han sustituido o excluido fondos sin localizar primero el uso exacto de cada uno.
 
 **Regla operativa pendiente de implementar:** exclusión por folio/entrada de origen, no solo por ruta, porque algunos fondos se comparten entre fichas y cartas. Debe impedirse que una imagen incorrecta reaparezca por herencia de fondo de sección. La validación del PDF compilado es obligatoria antes de marcar un folio como «sin ilustración».
+
+
+## Tercera pasada — trazabilidad efectiva de los folios 1–10
+Se cruzaron `paginacion.json`, `ilustraciones.json`, `portada-especificaciones.json` y `retrato-validado.json`. Resultado:
+- **Folio 1:** `ilustraciones.json` registra `color/portada-kaer-morhen-guardas-corregidas.png`, pero el maquetador usa la ruta específica de `portada-especificaciones.json`: `edicion-blanca/color/portada-fotografica-espadas-replicas.png`. Auditar la **segunda** como portada efectiva; no confundir el registro residual con la salida.
+- **Folio 2:** se carga desde `retrato-validado.json` la referencia `edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg`, aunque el propio registro indica `revision.estado=pendiente` y composición de retratos provisional. Es una inconsistencia de producción concreta: una imagen expresamente pendiente sigue siendo la imagen configurada para el folio. Según la nueva regla editorial, debe retirarse del PDF si no hay sustituta canónica aprobada.
+- **Folio 3:** `paginacion.json` asigna origen 2, sin clave directa en `ilustraciones.json`; el fondo debe verificarse en el tratamiento específico del relato, no declararse ausente por esa sola clave.
+- **Folio 4:** origen 3 → `color/indice-diario-mesa-kaer-morhen.png`; discrepancia estructural del índice ya documentada.
+- **Folios 5–10:** fondos asignados: 5 `color/apertura-misiones-fotografica-20261209.png`; 6 `color/prologo-kaer-morhen-pendulo.png`; 7 `color/mision-021-camino-paisaje-corregido-20261209.png`; 8 `color/renovada-mision-022-senuelo-folio.png`; 9 `color/renovada-mision-023-geralt-vesemir.png`; 10 `color/renovada-mision-025.png`.
+
+Estas son **asignaciones de archivos verificadas**, no aprobaciones canónicas. Antes de editar, inspeccionar el PDF físico y el mecanismo de exclusión, y asegurar que retirar una imagen no produzca un fondo heredado de otro folio.
