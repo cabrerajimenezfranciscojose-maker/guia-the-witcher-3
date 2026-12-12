@@ -50,3 +50,11 @@ Se cruzaron `paginacion.json`, `ilustraciones.json`, `portada-especificaciones.j
 - **Folios 5–10:** fondos asignados: 5 `color/apertura-misiones-fotografica-20261209.png`; 6 `color/prologo-kaer-morhen-pendulo.png`; 7 `color/mision-021-camino-paisaje-corregido-20261209.png`; 8 `color/renovada-mision-022-senuelo-folio.png`; 9 `color/renovada-mision-023-geralt-vesemir.png`; 10 `color/renovada-mision-025.png`.
 
 Estas son **asignaciones de archivos verificadas**, no aprobaciones canónicas. Antes de editar, inspeccionar el PDF físico y el mecanismo de exclusión, y asegurar que retirar una imagen no produzca un fondo heredado de otro folio.
+
+
+## Fuentes canónicas oficiales verificadas en Internet — 2026-12-12
+1. Página oficial del videojuego y personajes: https://www.thewitcher.com/us/es/witcher3 (Geralt, Ciri, Yennefer, Triss y Eredin; armas y mundo; expansiones).
+2. Centro de prensa de CD PROJEKT RED, proyecto Remastered: https://press.cdprojektred.com/en/160/848 (capturas de lanzamiento, logos, ilustraciones y material audiovisual). Fuente prioritaria para apariencia visual actualizada.
+3. Soporte oficial, modo foto: https://support.cdprojektred.com/es/witcher-3/pc/gameplay/issue/2272/modo-foto (capturas directas del juego como fuente visual primaria cuando el material de prensa no cubra una escena).
+
+**Criterio de evidencia:** contrastar primero con captura oficial de la versión pertinente, después con materiales oficiales adicionales, y usar guías comunitarias solo para precisar escenas, variantes y decisiones. Registrar URL concreta por folio, no una fuente genérica para aprobar todas las imágenes. Estas fuentes han sido localizadas, pero **no** constituyen cotejo visual individual ni aprobación de ilustraciones.
