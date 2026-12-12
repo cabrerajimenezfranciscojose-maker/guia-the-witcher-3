@@ -13,3 +13,5 @@
 6. Prólogo. La ilustración sitúa a Vesemir de pie junto a Geralt y Ciri vendada en los postes. En la [secuencia del tutorial](https://www.witcher.tools/quests/kaer-morhen), Geralt encuentra a Ciri y Vesemir espera abajo. El generador rechazó la alternativa de la carrera por la muralla. Original archivado y excluido. Verificar el folio sin fondo al compilar.
 
 7. Lila y grosellas. El fondo muestra a Geralt siguiendo a Vesemir a caballo hacia la aldea entre frutales, coherente con [la misión](https://www.witcher.tools/quests/lilac-and-gooseberries). Quedan por cotejar el vestuario, el acabado fotográfico y la composición impresa.
+
+8. La bestia de Huerto Blanco. La escena incluye el señuelo, pero el grifo presenta cuatro patas además de las dos alas. En [el modelo del juego](https://wiedzmin.pl/en/encyclopedia/monsters/griffin) las extremidades anteriores forman parte de las alas. El generador rechazó la nueva escena del grifo sobre el señuelo. Original archivado y excluido. Pendiente comprobar la página impresa.
