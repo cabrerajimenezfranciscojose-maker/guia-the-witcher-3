@@ -15,14 +15,11 @@
     "origen": 18,
     "titulo": "Prólogo · Kaer Morhen",
     "pagina": 6,
-    "ilustracion": "edicion-blanca/color/prologo-kaer-morhen-tronco-suspendido.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Ciri practica el equilibrio con los ojos vendados, junto al péndulo de entrenamiento, en el sueño de Geralt.",
-      "fuente": "https://www.youtube.com/watch?v=v_3OCNJS4S0",
-      "pendiente": "Cotejar el equipo y la escena completa.",
-      "fecha_revision": "2026-12-11",
-      "correccion": "Tronco suspendido y apoyos de madera separados para el ejercicio de equilibrio."
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Posición incorrecta de Vesemir durante el entrenamiento."
     }
   },
   {
@@ -44,14 +41,11 @@
     "origen": 22,
     "titulo": "La bestia de Huerto Blanco · Huerto Blanco",
     "pagina": 8,
-    "ilustracion": "edicion-blanca/color/huerto-blanco-grifo-senuelo-artificial.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt sostiene la ballesta que acaba de entregarle Vesemir. El grifo desciende hacia el señuelo de oveja en el prado.",
-      "fuente": "https://www.youtube.com/watch?v=ZRPo4zrtICU",
-      "pendiente": "Cotejar ballesta y equipo de los personajes.",
-      "fecha_revision": "2026-12-11",
-      "correccion": "Señuelo artificial de piel cosida, paja y patas de madera."
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Anatomía incorrecta del grifo."
     }
   },
   {

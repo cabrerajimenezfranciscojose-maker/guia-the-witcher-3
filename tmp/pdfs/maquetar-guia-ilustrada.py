@@ -51,12 +51,14 @@ if len(part_entries) != 9 or len(chapter_entries) != 72 or len(editorial_entries
     raise ValueError("La estructura editorial requiere 9 partes y 72 capítulos con destinos únicos.")
 decisions = read("recuadros-decisiones.json")
 illustrations = {int(key): edition / path for key, path in read("ilustraciones.json").items()}
-illustrations.update({item["origen"]: root / item["ilustracion"] for item in read("principales-fondos-completos.json")})
+main_art = read("principales-fondos-completos.json")
+without_art = {item["origen"] for item in main_art if item["ilustracion"] is None}
+illustrations.update({item["origen"]: root / item["ilustracion"] for item in main_art if item["ilustracion"]})
 cover_specs = read("portada-especificaciones.json")
-cover = root / cover_specs["ilustracion"]
+cover = root / cover_specs["ilustracion"] if cover_specs["ilustracion"] else None
 cover_logo = root / cover_specs["logotipo"]
 portrait_entry = read("retrato-validado.json")
-portrait = root / portrait_entry["imagen"]
+portrait = root / portrait_entry["imagen"] if portrait_entry["imagen"] else None
 glossary_art = {
     key: edition / path for key, path in read("ilustraciones-glosario.json").items()
 }
@@ -96,7 +98,7 @@ def unillustrated_origins():
             result.add(entry["origen"])
     return result
 
-no_background = unillustrated_origins()
+no_background = unillustrated_origins() | without_art
 background_folios = defaultdict(list)
 
 
@@ -164,7 +166,7 @@ if unmapped:
     parser.exit(1, "Faltan fondos asociados a las entradas: " + ", ".join(map(str, unmapped)) + "\n")
 excluidos = {root / ruta for ruta in read("pendiente-revision/fondos-excluidos.json")}
 required = (
-    {cover, cover_logo, portrait}
+    {path for path in (cover, cover_logo, portrait) if path is not None}
     | {section_background(origin) for origin in illustrated_origins}
     | set(glossary_art.values())
 )
