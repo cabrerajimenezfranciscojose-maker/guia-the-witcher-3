@@ -66,3 +66,9 @@ Estas son **asignaciones de archivos verificadas**, no aprobaciones canónicas. 
 **Limitación real:** la exclusión se hace por **ruta de archivo**, no por folio. Si una imagen se reutiliza en varias páginas, se elimina en todas; para retirar un solo uso habría que añadir una exclusión selectiva o desdoblar la asignación. Además, `retrato-validado.json` apunta a `edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg`; es preciso verificar si **esa ruta exacta** está incluida en `fondos-excluidos.json`, y no asumirlo por estar en el directorio de referencias. No se declara ningún PDF recompilado en esta pasada.
 
 La afirmación anterior del documento de que el maquetador no admite exclusiones debe considerarse **superada por esta comprobación del código**.
+
+
+## Verificación puntual de exclusión canónica — retrato de página 2
+Se ha leído el JSON efectivo `edicion-blanca/pendiente-revision/fondos-excluidos.json`: contiene **55 rutas** y **sí incluye exactamente** `edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg`, la imagen apuntada por `retrato-validado.json`. En `maquetar-guia-ilustrada.py` las rutas excluidas se transforman en `None` antes de pintar el PDF. **Conclusión comprobada a nivel de código:** la composición provisional de la página 2 está configurada para no imprimirse, a pesar de continuar registrada como ruta del retrato. No confundir este resultado con la comprobación física del PDF más reciente: aún debe recompilarse y examinarse.
+
+**Estado canónico del retrato:** rechazado por composición (montaje de fichas, no fotografía colectiva), no aprobado como ilustración. El criterio de los 17 personajes y su equipo permanece vigente. No se ha generado ni insertado una sustitución nueva en esta pasada.
