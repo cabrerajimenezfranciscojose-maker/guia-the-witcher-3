@@ -89,7 +89,12 @@
     "titulo": "La conexión nilfgaardiana · Velen",
     "pagina": 17,
     "ilustracion": "edicion-blanca/color/renovada-mision-028.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "estado": "Sustituida en la maquetación",
+      "motivo": "El fondo de los folios 17 y 18 muestra el libro de cuentas oculto junto al candelero en el sótano de Hendrik. Retirados los dos testigos y el cofre de objetos de valor que sirve de distracción. [Referencia](https://www.witcher.tools/quests/the-nilfgaardian-connection).",
+      "sha": "e2f5483ee2f85b91d032679e0fda3468836eb895"
+    }
   },
   {
     "origen": 29,

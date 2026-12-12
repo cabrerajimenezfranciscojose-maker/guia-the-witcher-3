@@ -21,3 +21,5 @@
 10–15. El registro de paginación pasa del origen 25 al 26 sin otro fondo entre ambos. Geralt viste de negro en la audiencia y se ven estandartes nilfgaardianos. Se mantiene pendiente el cotejo del trono y la posición de Emhyr. El maquetador conserva el fondo de sección en las continuaciones.
 
 16. Tras los pasos de Ciri · Wyzima. Geralt aparece equipado ante cuatro cortesanos, sin Yennefer. En [Wyzima](https://www.witcher.tools/quests/imperial-audience) habla con Yennefer antes de recuperar su equipo. El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+17. La conexión nilfgaardiana · Velen. El fondo de los folios 17 y 18 muestra el libro de cuentas oculto junto al candelero en el sótano de Hendrik. Retirados los dos testigos y el cofre de objetos de valor que sirve de distracción. [Referencia](https://www.witcher.tools/quests/the-nilfgaardian-connection). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-028.png.
