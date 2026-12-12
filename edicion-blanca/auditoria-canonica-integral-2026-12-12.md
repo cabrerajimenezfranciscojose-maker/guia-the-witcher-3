@@ -1,0 +1,31 @@
+# Auditoría canónica integral de ilustraciones — inicio 2026-12-12
+
+## Alcance y método
+Revisar desde la portada hasta el último folio, contrastando cada imagen con referencias canónicas del juego base, Hearts of Stone y Blood and Wine; verificar escena, identidad, indumentaria, armas, anatomía, arquitectura y entorno, además de los criterios de maquetación de `criterio-ilustraciones-guia.md`. Una imagen atractiva no equivale a una imagen canónicamente válida.
+
+Estados: **conservar** (aprobada tras cotejo), **recrear** (error documentado), **pendiente-revision** (propuesta no aprobada o no incorporable), **sin ilustración** (folio que no debe seguir mostrando la original errónea), **sin comprobar** (no afirmar validación).
+
+No colocar propuestas en el PDF sin cotejo. Cuando no se pueda incorporar una recreación, conservarla en `edicion-blanca/pendiente-revision`, retirar la asignación de la ilustración anterior y permitir la compilación del folio sin fondo, preservando texto, tipografía y folio. La parte II carece de ilustraciones por criterio editorial.
+
+## Primera pasada: portada y folios iniciales (auditoría documental, no aprobación visual)
+| Folio | Evidencia de repositorio | Estado de auditoría | Acción |
+|---|---|---|---|
+| 1 | `portada-especificaciones.json` registra aprobación del usuario el 2026-11-07, aunque `revision-primeras-10-paginas.md` pide verificar acabado fotográfico. | Sin comprobar visualmente | Respetar aprobación previa; cotejar el PDF y detalles canónicos antes de cualquier sustitución. |
+| 2 | `retrato-validado.json` declara `revision.estado=pendiente`; la revisión de compilación 201 describe una cuadrícula provisional, no una foto colectiva. | Recrear; no aprobada | Una única fotografía de los 17 personajes en Kaer Morhen, sin rótulos, rostros/equipos canónicos; Ciri con una espada y sin medallón. Si no es incorporable, folio sin ilustración y propuesta apartada. |
+| 3 | Revisión registra pergamino marrón a sangre sin título. | Sin comprobar visualmente | Conservar provisionalmente hasta inspección del PDF. |
+| 4 | Revisión registra índice impreso de siete secciones frente a estructura editorial de nueve partes y 72 capítulos. | Corrección estructural pendiente | Corregir paginación/destinos reales, no solo rótulos. |
+| 5 | Revisión registra fondo de mesa cartográfica a sangre. | Sin comprobar visualmente | Cotejar el PDF antes de aprobar. |
+| 6 | Revisión registra accesorios del entrenamiento todavía provisionales. | Recrear tras cotejo | Corregir escena y equipo canónicos. |
+| 7 | Revisión registra mejora del paisaje, equipo de jinetes aún pendiente. | Sin comprobar equipo | Contrastar ambos jinetes y escena. |
+| 8 | Revisión registra señuelo de oveja y accesorios pendientes. | Recrear tras cotejo | Corregir señuelo, ballesta y equipo según misión. |
+| 9 | Revisión registra escena de taberna pendiente de mejora. | Recrear tras cotejo | Mantener pie únicamente con «9». |
+| 10 | Revisión registra fondo conservado, equipo y entorno pendientes. | Sin comprobar | Contrastar audiencia imperial. |
+
+## Casos ya segregados
+`pendiente-revision/README.md` declara propuestas PNG no aprobadas; `folios.csv` enumera propuestas, referencias y usos compartidos; `cotejo.md` registra 67 folios en 27 grupos. El folio 705 (alghul) presenta una propuesta previa con ropa/accesorios impropios, según el README. Una nueva imagen generada en conversación aún no está incorporada al repositorio ni aprobada: no considerarla sustitución realizada.
+
+## Bloqueo técnico identificado
+`tmp/pdfs/maquetar-guia-ilustrada.py` construye `illustrated_origins` y termina con error si falta un fondo (`unmapped`); debe adaptarse para admitir exclusiones explícitas por folio y comprobar que nunca reaparezca la imagen original en la salida. Después, recompilar y examinar visualmente el PDF.
+
+## Próximo lote
+Inspeccionar físicamente los folios 1–10 del PDF más reciente; después avanzar por lotes consecutivos hasta el final. Registrar para cada imagen fuente oficial, defecto concreto, estado y archivo sustituto o exclusión. No declarar la guía completa ni corregida sin esta comprobación.
