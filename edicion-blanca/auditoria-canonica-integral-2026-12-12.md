@@ -58,3 +58,11 @@ Estas son **asignaciones de archivos verificadas**, no aprobaciones canónicas. 
 3. Soporte oficial, modo foto: https://support.cdprojektred.com/es/witcher-3/pc/gameplay/issue/2272/modo-foto (capturas directas del juego como fuente visual primaria cuando el material de prensa no cubra una escena).
 
 **Criterio de evidencia:** contrastar primero con captura oficial de la versión pertinente, después con materiales oficiales adicionales, y usar guías comunitarias solo para precisar escenas, variantes y decisiones. Registrar URL concreta por folio, no una fuente genérica para aprobar todas las imágenes. Estas fuentes han sido localizadas, pero **no** constituyen cotejo visual individual ni aprobación de ilustraciones.
+
+
+## Corrección de hallazgo técnico tras lectura íntegra del maquetador
+**Rectificación:** el supuesto bloqueo general por ausencia de fondos no describe correctamente la lógica de exclusión existente. El script `tmp/pdfs/maquetar-guia-ilustrada.py`, en sus líneas 465–470, **sí carga** `pendiente-revision/fondos-excluidos.json` y cambia a `None` los fondos coincidentes **después de construir el listado de páginas y antes de pintarlas**. El chequeo `unmapped` (líneas 158–164) se ejecuta antes de esa exclusión, de modo que los fondos registrados siguen existiendo para validar las asignaciones. No hace falta modificar ese chequeo para excluir rutas ya incluidas en el JSON.
+
+**Limitación real:** la exclusión se hace por **ruta de archivo**, no por folio. Si una imagen se reutiliza en varias páginas, se elimina en todas; para retirar un solo uso habría que añadir una exclusión selectiva o desdoblar la asignación. Además, `retrato-validado.json` apunta a `edicion-blanca/pendiente-revision/referencias/retrato-brujos-aliados-kaer-morhen.jpg`; es preciso verificar si **esa ruta exacta** está incluida en `fondos-excluidos.json`, y no asumirlo por estar en el directorio de referencias. No se declara ningún PDF recompilado en esta pasada.
+
+La afirmación anterior del documento de que el maquetador no admite exclusiones debe considerarse **superada por esta comprobación del código**.
