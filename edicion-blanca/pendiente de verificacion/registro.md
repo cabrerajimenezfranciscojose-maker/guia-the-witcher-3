@@ -17,3 +17,7 @@
 8. La bestia de Huerto Blanco. La escena incluye el señuelo, pero el grifo presenta cuatro patas además de las dos alas. En [el modelo del juego](https://wiedzmin.pl/en/encyclopedia/monsters/griffin) las extremidades anteriores forman parte de las alas. El generador rechazó la nueva escena del grifo sobre el señuelo. Original eliminado. Sin sustitución. Pendiente comprobar la página impresa.
 
 9. El incidente de Huerto Blanco. Se conserva la imagen aprobada renovada-mision-023-geralt-vesemir.png. Se ven Geralt y Vesemir frente al grupo en la taberna, con mobiliario volcado, coherente con [la escena](https://www.witcher.tools/quests/the-incident-at-white-orchard). El origen 23 tiene fondo activo. El maquetador aplica 0,80 solo al fondo y dibuja aparte el número rojo con contorno blanco, sin línea ni leyenda. Pendiente comprobar la superposición en la página renderizada.
+
+10–15. El registro de paginación pasa del origen 25 al 26 sin otro fondo entre ambos. Geralt viste de negro en la audiencia y se ven estandartes nilfgaardianos. Se mantiene pendiente el cotejo del trono y la posición de Emhyr. El maquetador conserva el fondo de sección en las continuaciones.
+
+16. Tras los pasos de Ciri · Wyzima. Geralt aparece equipado ante cuatro cortesanos, sin Yennefer. En [Wyzima](https://www.witcher.tools/quests/imperial-audience) habla con Yennefer antes de recuperar su equipo. El generador rechazó la sustitución. Original eliminado y asignación vacía.

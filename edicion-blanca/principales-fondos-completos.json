@@ -77,8 +77,12 @@
     "origen": 26,
     "titulo": "Tras los pasos de Ciri · Wyzima",
     "pagina": 16,
-    "ilustracion": "edicion-blanca/color/renovada-mision-026.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Geralt aparece equipado ante cuatro cortesanos, sin Yennefer. En [Wyzima](https://www.witcher.tools/quests/imperial-audience) habla con Yennefer antes de recuperar su equipo."
+    }
   },
   {
     "origen": 28,
