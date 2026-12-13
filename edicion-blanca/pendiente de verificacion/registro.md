@@ -52,3 +52,6 @@
 
 
 43. La Loma de los Susurros · Velen. Folios 43 y 44. El guardián de la entrada aparece como una figura erguida con bastón. En [la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/the-whispering-hillock/) es un hombre lobo. El árbol y el paisaje tienen acabado pictórico. El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+
+45. La historia de Ciri: La huida de la ciénaga · Velen. Folios 45 y 46. La persecución por los sabuesos corresponde a la misión, pero la cicatriz se dibujó en la mejilla derecha. La [ficha de Ciri](https://witcher.net.ru/uploads/Ciri_cosplay.pdf#page=3) la sitúa bajo el ojo izquierdo. El generador rechazó la sustitución. Original eliminado y asignación vacía.

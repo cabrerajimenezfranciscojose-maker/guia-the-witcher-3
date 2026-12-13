@@ -251,12 +251,11 @@
     "origen": 42,
     "titulo": "La historia de Ciri: La huida de la ciénaga · Velen",
     "pagina": 45,
-    "ilustracion": "edicion-blanca/color/renovada-mision-042-sabuesos.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Ciri huye por la ciénaga con dos sabuesos de la Cacería Salvaje al fondo.",
-      "pendiente": "Cotejar el equipo y las criaturas con el videojuego y verificar la legibilidad en el PDF.",
-      "fuente": "https://www.youtube.com/watch?v=STFlC66JniU"
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Folios 45 y 46. La persecución por los sabuesos corresponde a la misión, pero la cicatriz se dibujó en la mejilla derecha. La [ficha de Ciri](https://witcher.net.ru/uploads/Ciri_cosplay.pdf#page=3) la sitúa bajo el ojo izquierdo."
     }
   },
   {
