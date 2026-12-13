@@ -197,8 +197,9 @@
     "ilustracion": "edicion-blanca/color/renovada-mision-037.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "ajuste_aplicado": "La golondrina y la cabeza de caballo sustituyen los signos geométricos para representar Zireael y la pista de Kelpie.",
-      "fuente": "https://www.witcher.tools/quests/wandering-in-the-dark"
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 35 y 36. La galería con inscripciones y emblemas de árbol se ha sustituido por las ruinas con la [golondrina que orienta a Ciri](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/) pintada sobre la pared.",
+      "sha": "4d657ebf7ab9e6a51140c3c238e1b191cab1ac80"
     }
   },
   {
