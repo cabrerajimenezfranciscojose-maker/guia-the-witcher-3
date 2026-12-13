@@ -34,3 +34,7 @@
 25. Una princesa en apuros · Velen. Folios 25 y 26. Princesa sigue la llamada en el bosque. Se ha corregido el pelaje bicolor y retirado el cencerro. La campana la lleva Geralt. [Referencia de juego](https://vandal.elespanol.com/guias/the-witcher-3-wild-hunt/una-princesa-en-apuros). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-032.png.
 
 31. La historia de Ciri: La carrera · Velen. Folios 31 y 32. Se reemplaza la carrera de acabado pictórico por la yegua negra junto a la hoguera, motivo de la [apuesta entre Ciri y el barón](https://www.witcher.tools/quests/ciris-story-the-race). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-035-sendero-camino.png.
+
+27–28. Establo en llamas. Puertas abiertas, caballo fuera y fuego en el altillo compatibles con el momento posterior al [rescate opcional](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/). Pendiente comparar el muro de piedra y la torre con la vista del patio interior.
+
+29–30. [Ritual de la sangre](https://www.witcher.tools/quests/family-matters). Se ven exactamente tres braseros encendidos en torno al conjurador y Geralt en primer término. Pendientes la silueta del conjurador y la posición del molino respecto del claro.
