@@ -138,8 +138,9 @@
     "ilustracion": "edicion-blanca/color/renovada-mision-032.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "Geralt llama con la campana a la cabra del hechicero, tal como sucede en la misión.",
-      "fuente": "https://www.witcher.tools/quests/family-matters"
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 25 y 26. Princesa sigue la llamada en el bosque. Se ha corregido el pelaje bicolor y retirado el cencerro. La campana la lleva Geralt. [Referencia de juego](https://vandal.elespanol.com/guias/the-witcher-3-wild-hunt/una-princesa-en-apuros).",
+      "sha": "0b8c78f24265cd09404d6c416af301a2e193daf7"
     }
   },
   {
