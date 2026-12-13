@@ -229,12 +229,11 @@
     "origen": 40,
     "titulo": "Las Damas del Bosque — El encargo de las Damas · Velen",
     "pagina": 41,
-    "ilustracion": "edicion-blanca/color/renovada-mision-040-tapiz.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt y la anciana aparecen ante el tapiz en la escena del encargo.",
-      "pendiente": "Cotejar el equipo y los detalles del escenario con el videojuego y verificar la legibilidad en el PDF.",
-      "fuente": "https://www.youtube.com/watch?v=7G6J55wvvMA"
+      "estado": "Original eliminado. Nueva propuesta pendiente de validar.",
+      "motivo": "Folios 41 y 42. El tapiz mostraba a las brujas en su forma monstruosa en vez de [tres mujeres jóvenes](https://www.gamesradar.com/witcher-3-ladies-of-the-wood/). La propuesta representa su apariencia humana, pero varían el vestuario y la composición."
     }
   },
   {

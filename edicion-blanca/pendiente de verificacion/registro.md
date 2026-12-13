@@ -45,3 +45,7 @@
 
 
 37. Deambulando en la oscuridad — La Cacería y la salida · Velen. Folios 37 y 38. La galería palaciega con flores y el vestido de gala de Keira no corresponden a la [exploración de las ruinas subterráneas](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/). El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+39–40. Se conserva de momento el fondo con Geralt, dulces colgados y la pasarela hacia el asentamiento de la ciénaga. [Recorrido](https://guides4gamers.com/witcher-3-wild-hunt/quests/ladies-of-the-wood/). Pendiente cotejar la torre del edificio y las bolsas transparentes.
+
+41. Las Damas del Bosque — El encargo de las Damas · Velen. Folios 41 y 42. El tapiz mostraba a las brujas en su forma monstruosa en vez de [tres mujeres jóvenes](https://www.gamesradar.com/witcher-3-ladies-of-the-wood/). La propuesta representa su apariencia humana, pero varían el vestuario y la composición. Nueva propuesta en pendiente de validar. Original eliminado y asignación vacía.
