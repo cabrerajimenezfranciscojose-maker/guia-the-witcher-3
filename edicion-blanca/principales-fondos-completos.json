@@ -101,7 +101,12 @@
     "titulo": "El Barón Sanguinario · Velen",
     "pagina": 19,
     "ilustracion": "edicion-blanca/color/renovada-mision-029.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 19 y 20. La sala palaciega y el atuendo señorial de la imagen anterior no correspondían al encuentro en el jardín. La nueva escena muestra la [ruta alternativa por la cueva y la escalera del pozo](https://guides4gamers.com/witcher-3-wild-hunt/quests/bloody-baron/) que desemboca en el jardín de Percha del Cuervo.",
+      "sha": "028dbcfe743ed24fd1e06cf91efcd74aebb99a5c"
+    }
   },
   {
     "origen": 30,

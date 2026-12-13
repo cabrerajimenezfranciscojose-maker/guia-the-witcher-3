@@ -23,3 +23,5 @@
 16. Tras los pasos de Ciri · Wyzima. Geralt aparece equipado ante cuatro cortesanos, sin Yennefer. En [Wyzima](https://www.witcher.tools/quests/imperial-audience) habla con Yennefer antes de recuperar su equipo. El generador rechazó la sustitución. Original eliminado y asignación vacía.
 
 17. La conexión nilfgaardiana · Velen. El fondo de los folios 17 y 18 muestra el libro de cuentas oculto junto al candelero en el sótano de Hendrik. Retirados los dos testigos y el cofre de objetos de valor que sirve de distracción. [Referencia](https://www.witcher.tools/quests/the-nilfgaardian-connection). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-028.png.
+
+19. El Barón Sanguinario · Velen. Folios 19 y 20. La sala palaciega y el atuendo señorial de la imagen anterior no correspondían al encuentro en el jardín. La nueva escena muestra la [ruta alternativa por la cueva y la escalera del pozo](https://guides4gamers.com/witcher-3-wild-hunt/quests/bloody-baron/) que desemboca en el jardín de Percha del Cuervo. Imagen sustituida directamente en edicion-blanca/color/renovada-mision-029.png.
