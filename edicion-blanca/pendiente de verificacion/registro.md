@@ -38,3 +38,5 @@
 27–28. Establo en llamas. Puertas abiertas, caballo fuera y fuego en el altillo compatibles con el momento posterior al [rescate opcional](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/). Pendiente comparar el muro de piedra y la torre con la vista del patio interior.
 
 29–30. [Ritual de la sangre](https://www.witcher.tools/quests/family-matters). Se ven exactamente tres braseros encendidos en torno al conjurador y Geralt en primer término. Pendientes la silueta del conjurador y la posición del molino respecto del claro.
+
+33. La persecución de la bruja · Velen. Folios 33 y 34. En la cabaña vacía se ve el cráneo en la estantería, antes de activar el portal. Se elimina el encuentro prematuro con Keira y el marco de cristales. [Secuencia de la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/hunting-a-witch/). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-036.png.

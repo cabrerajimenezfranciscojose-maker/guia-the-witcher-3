@@ -185,9 +185,9 @@
     "ilustracion": "edicion-blanca/color/renovada-mision-036.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "Geralt encuentra el cráneo que abre el portal en la cabaña antes de reunirse con Keira.",
-      "pendiente": "Representar el hallazgo del cráneo con Geralt en la cabaña. El generador bloqueó la primera edición.",
-      "fuente": "https://www.youtube.com/watch?v=PrREluJShUM"
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 33 y 34. En la cabaña vacía se ve el cráneo en la estantería, antes de activar el portal. Se elimina el encuentro prematuro con Keira y el marco de cristales. [Secuencia de la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/hunting-a-witch/).",
+      "sha": "74641c4721ecc2256b6aca1ed301549aa67a129c"
     }
   },
   {
