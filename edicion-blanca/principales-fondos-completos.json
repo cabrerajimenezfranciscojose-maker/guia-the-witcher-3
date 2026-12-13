@@ -281,7 +281,12 @@
     "titulo": "Soñando en Novigrado · Novigrado",
     "pagina": 51,
     "ilustracion": "edicion-blanca/color/renovada-mision-046.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "revision_visual": {
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 51 y 52. Sarah aparece al examinar el horno, no como una aparición sobre la cama durante la entrevista. La nueva ilustración muestra [la muñeca de trapo colocada en la cuna](https://guides4gamers.com/witcher-3-wild-hunt/quests/novigrad-dreaming/) y la puerta cerrada.",
+      "sha": "0e62e3a503e58b4fd02c20296e8aec6a039de6d2"
+    }
   },
   {
     "origen": 47,

@@ -58,3 +58,5 @@
 
 
 47. La historia de Ciri: Desde las sombras · Velen. Folios 47 y 48. El barón aparece ayudando a Ciri a subir. En [Desde las sombras](https://guides4gamers.com/witcher-3-wild-hunt/quests/ciris-story-out-of-the-shadows/) ella empieza a escalar y se teletransporta para rescatarlo. La cicatriz también está en el lado incorrecto. El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+51. Soñando en Novigrado · Novigrado. Folios 51 y 52. Sarah aparece al examinar el horno, no como una aparición sobre la cama durante la entrevista. La nueva ilustración muestra [la muñeca de trapo colocada en la cuna](https://guides4gamers.com/witcher-3-wild-hunt/quests/novigrad-dreaming/) y la puerta cerrada. Imagen sustituida directamente en edicion-blanca/color/renovada-mision-046.png.
