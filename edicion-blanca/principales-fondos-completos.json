@@ -126,9 +126,9 @@
     "ilustracion": "edicion-blanca/color/renovada-mision-031-candelabro-folio.png",
     "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
     "revision_visual": {
-      "escena": "Geralt examina el candelabro roto junto al armario dañado. Se ven el vino derramado y el retrato del barón y Anna.",
-      "pendiente": "El título y el cuerpo se leen en la página física 14 del PDF. El folio 14 se lee sobre el suelo de piedra en una prueba local del maquetador. Cotejar el equipo y la posición de los fragmentos y el retrato.",
-      "fuente": "https://www.witcher.tools/quests/family-matters"
+      "estado": "Sustituida en la maquetación",
+      "motivo": "Folios 23 y 24. Sustituida la representación del candelabro en el suelo por la [pista sobre la mesa del dormitorio](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/), con un brazo roto y las manchas de vino.",
+      "sha": "4985f571c51705a7fcda2960fa43dc8073b695a0"
     }
   },
   {

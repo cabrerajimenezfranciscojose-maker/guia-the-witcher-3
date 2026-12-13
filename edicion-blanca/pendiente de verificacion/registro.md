@@ -28,3 +28,5 @@
 
 
 21. La historia de Ciri: El Rey de los Lobos · Velen. Folios 21 y 22. El arroyo de agua corriente contradice el [cauce seco del recorrido de Ciri y Gretka](https://guides4gamers.com/witcher-3-wild-hunt/quests/ciris-story-the-king-of-the-wolves/). El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+23. Asuntos familiares — La investigación · Velen. Folios 23 y 24. Sustituida la representación del candelabro en el suelo por la [pista sobre la mesa del dormitorio](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/), con un brazo roto y las manchas de vino. Imagen sustituida directamente en edicion-blanca/color/renovada-mision-031-candelabro-folio.png.
