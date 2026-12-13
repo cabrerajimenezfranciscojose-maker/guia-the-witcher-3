@@ -262,8 +262,12 @@
     "origen": 43,
     "titulo": "La historia de Ciri: Desde las sombras · Velen",
     "pagina": 47,
-    "ilustracion": "edicion-blanca/color/renovada-mision-043.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Folios 47 y 48. El barón aparece ayudando a Ciri a subir. En [Desde las sombras](https://guides4gamers.com/witcher-3-wild-hunt/quests/ciris-story-out-of-the-shadows/) ella empieza a escalar y se teletransporta para rescatarlo. La cicatriz también está en el lado incorrecto."
+    }
   },
   {
     "origen": 45,

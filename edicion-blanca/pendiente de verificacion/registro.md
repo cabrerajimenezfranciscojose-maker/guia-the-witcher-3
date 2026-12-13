@@ -55,3 +55,6 @@
 
 
 45. La historia de Ciri: La huida de la ciénaga · Velen. Folios 45 y 46. La persecución por los sabuesos corresponde a la misión, pero la cicatriz se dibujó en la mejilla derecha. La [ficha de Ciri](https://witcher.net.ru/uploads/Ciri_cosplay.pdf#page=3) la sitúa bajo el ojo izquierdo. El generador rechazó la sustitución. Original eliminado y asignación vacía.
+
+
+47. La historia de Ciri: Desde las sombras · Velen. Folios 47 y 48. El barón aparece ayudando a Ciri a subir. En [Desde las sombras](https://guides4gamers.com/witcher-3-wild-hunt/quests/ciris-story-out-of-the-shadows/) ella empieza a escalar y se teletransporta para rescatarlo. La cicatriz también está en el lado incorrecto. El generador rechazó la sustitución. Original eliminado y asignación vacía.
