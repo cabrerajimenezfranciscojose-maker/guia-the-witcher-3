@@ -32,3 +32,5 @@
 23. Asuntos familiares — La investigación · Velen. Folios 23 y 24. Sustituida la representación del candelabro en el suelo por la [pista sobre la mesa del dormitorio](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/), con un brazo roto y las manchas de vino. Imagen sustituida directamente en edicion-blanca/color/renovada-mision-031-candelabro-folio.png.
 
 25. Una princesa en apuros · Velen. Folios 25 y 26. Princesa sigue la llamada en el bosque. Se ha corregido el pelaje bicolor y retirado el cencerro. La campana la lleva Geralt. [Referencia de juego](https://vandal.elespanol.com/guias/the-witcher-3-wild-hunt/una-princesa-en-apuros). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-032.png.
+
+31. La historia de Ciri: La carrera · Velen. Folios 31 y 32. Se reemplaza la carrera de acabado pictórico por la yegua negra junto a la hoguera, motivo de la [apuesta entre Ciri y el barón](https://www.witcher.tools/quests/ciris-story-the-race). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-035-sendero-camino.png.
