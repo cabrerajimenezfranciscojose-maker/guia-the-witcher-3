@@ -42,3 +42,6 @@
 33. La persecución de la bruja · Velen. Folios 33 y 34. En la cabaña vacía se ve el cráneo en la estantería, antes de activar el portal. Se elimina el encuentro prematuro con Keira y el marco de cristales. [Secuencia de la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/hunting-a-witch/). Imagen sustituida directamente en edicion-blanca/color/renovada-mision-036.png.
 
 35. Deambulando en la oscuridad — Los símbolos del mago · Velen. Folios 35 y 36. La galería con inscripciones y emblemas de árbol se ha sustituido por las ruinas con la [golondrina que orienta a Ciri](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/) pintada sobre la pared. Imagen sustituida directamente en edicion-blanca/color/renovada-mision-037.png.
+
+
+37. Deambulando en la oscuridad — La Cacería y la salida · Velen. Folios 37 y 38. La galería palaciega con flores y el vestido de gala de Keira no corresponden a la [exploración de las ruinas subterráneas](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/). El generador rechazó la sustitución. Original eliminado y asignación vacía.

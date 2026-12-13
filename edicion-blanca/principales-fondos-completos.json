@@ -206,12 +206,11 @@
     "origen": 38,
     "titulo": "Deambulando en la oscuridad — La Cacería y la salida · Velen",
     "pagina": 37,
-    "ilustracion": "edicion-blanca/color/renovada-mision-038-nithral.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt y Keira se enfrentan a Nithral en las ruinas subterráneas. La imagen muestra a Nithral con un hacha y retira la cúpula del combate.",
-      "pendiente": "Cotejar la arquitectura, la armadura y el hacha de Nithral y verificar la legibilidad en el PDF.",
-      "fuente": "https://www.youtube.com/watch?v=W62TX8-03tI"
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Folios 37 y 38. La galería palaciega con flores y el vestido de gala de Keira no corresponden a la [exploración de las ruinas subterráneas](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/)."
     }
   },
   {
