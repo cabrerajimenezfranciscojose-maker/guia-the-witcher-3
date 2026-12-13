@@ -240,12 +240,11 @@
     "origen": 41,
     "titulo": "La Loma de los Susurros · Velen",
     "pagina": 43,
-    "ilustracion": "edicion-blanca/color/renovada-mision-041-arbol.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt se acerca a la gruta bajo el árbol, con el guardián al fondo.",
-      "pendiente": "Cotejar el equipo y las criaturas con el videojuego y verificar la legibilidad en el PDF.",
-      "fuente": "https://www.youtube.com/watch?v=i4dvcr2y1eQ"
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Folios 43 y 44. El guardián de la entrada aparece como una figura erguida con bastón. En [la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/the-whispering-hillock/) es un hombre lobo. El árbol y el paisaje tienen acabado pictórico."
     }
   },
   {

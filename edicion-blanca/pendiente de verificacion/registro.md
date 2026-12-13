@@ -49,3 +49,6 @@
 39–40. Se conserva de momento el fondo con Geralt, dulces colgados y la pasarela hacia el asentamiento de la ciénaga. [Recorrido](https://guides4gamers.com/witcher-3-wild-hunt/quests/ladies-of-the-wood/). Pendiente cotejar la torre del edificio y las bolsas transparentes.
 
 41. Las Damas del Bosque — El encargo de las Damas · Velen. Folios 41 y 42. El tapiz mostraba a las brujas en su forma monstruosa en vez de [tres mujeres jóvenes](https://www.gamesradar.com/witcher-3-ladies-of-the-wood/). La propuesta representa su apariencia humana, pero varían el vestuario y la composición. Nueva propuesta en pendiente de validar. Original eliminado y asignación vacía.
+
+
+43. La Loma de los Susurros · Velen. Folios 43 y 44. El guardián de la entrada aparece como una figura erguida con bastón. En [la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/the-whispering-hillock/) es un hombre lobo. El árbol y el paisaje tienen acabado pictórico. El generador rechazó la sustitución. Original eliminado y asignación vacía.
