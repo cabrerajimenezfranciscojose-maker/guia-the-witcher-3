@@ -112,13 +112,11 @@
     "origen": 30,
     "titulo": "La historia de Ciri: El Rey de los Lobos · Velen",
     "pagina": 21,
-    "ilustracion": "edicion-blanca/color/renovada-mision-030-ciri-gretka-cielo-folio.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Ciri acompaña a Gretka por el cauce arbolado, antes del encuentro posterior con el Rey de los Lobos.",
-      "comprobacion_pdf": "Encabezado, título y cuerpo legibles en la página física 13 de la compilación 143.",
-      "pendiente": "El folio 13 se lee sobre la piedra del cauce en una prueba local del maquetador. Cotejar con el juego la indumentaria y la espada de Ciri.",
-      "fuente": "https://www.youtube.com/watch?v=R4Uv-8KZHQc"
+      "estado": "Original eliminado. Sin propuesta generada.",
+      "motivo": "Folios 21 y 22. El arroyo de agua corriente contradice el [cauce seco del recorrido de Ciri y Gretka](https://guides4gamers.com/witcher-3-wild-hunt/quests/ciris-story-the-king-of-the-wolves/)."
     }
   },
   {
