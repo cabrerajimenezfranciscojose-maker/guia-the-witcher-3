@@ -26,15 +26,10 @@
     "origen": 21,
     "titulo": "Lila y grosellas · Huerto Blanco",
     "pagina": 7,
-    "ilustracion": "edicion-blanca/color/mision-021-camino-paisaje-corregido-20261209.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt y Vesemir se dirigen a caballo hacia Huerto Blanco. Se corrigió el pelaje de Sardinilla a alazán.",
-      "fuente": "https://www.youtube.com/watch?v=9dhXxqysJBo",
-      "pendiente": "Fidelidad individual de las dos espadas, vainas y equipo de Vesemir y Geralt; confirmar acabado fotográfico estricto y encuadre del PDF. No declarada aprobada.",
-      "fecha_revision": "2026-12-09",
-      "revision": "Nueva composición inspeccionada: cielo limitado a la parte superior, camino, huertos, arquitectura rural y terreno detallados de borde a borde; se conserva la escena de viaje a caballo.",
-      "anterior": "edicion-blanca/color/renovada-mision-021-sardinilla-camino.png"
+      "motivo": "Folio 7. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
@@ -88,24 +83,20 @@
     "origen": 28,
     "titulo": "La conexión nilfgaardiana · Velen",
     "pagina": 17,
-    "ilustracion": "edicion-blanca/color/renovada-mision-028.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "El fondo de los folios 17 y 18 muestra el libro de cuentas oculto junto al candelero en el sótano de Hendrik. Retirados los dos testigos y el cofre de objetos de valor que sirve de distracción. [Referencia](https://www.witcher.tools/quests/the-nilfgaardian-connection).",
-      "sha": "e2f5483ee2f85b91d032679e0fda3468836eb895"
+      "motivo": "Folio 12. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
     "origen": 29,
     "titulo": "El Barón Sanguinario · Velen",
     "pagina": 19,
-    "ilustracion": "edicion-blanca/color/renovada-mision-029.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 19 y 20. La sala palaciega y el atuendo señorial de la imagen anterior no correspondían al encuentro en el jardín. La nueva escena muestra la [ruta alternativa por la cueva y la escalera del pozo](https://guides4gamers.com/witcher-3-wild-hunt/quests/bloody-baron/) que desemboca en el jardín de Percha del Cuervo.",
-      "sha": "028dbcfe743ed24fd1e06cf91efcd74aebb99a5c"
+      "motivo": "Folio 13. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
@@ -123,24 +114,20 @@
     "origen": 31,
     "titulo": "Asuntos familiares — La investigación · Velen",
     "pagina": 23,
-    "ilustracion": "edicion-blanca/color/renovada-mision-031-candelabro-folio.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 23 y 24. Sustituida la representación del candelabro en el suelo por la [pista sobre la mesa del dormitorio](https://guides4gamers.com/witcher-3-wild-hunt/quests/family-matters/), con un brazo roto y las manchas de vino.",
-      "sha": "4985f571c51705a7fcda2960fa43dc8073b695a0"
+      "motivo": "Folio 15. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
     "origen": 32,
     "titulo": "Una princesa en apuros · Velen",
     "pagina": 25,
-    "ilustracion": "edicion-blanca/color/renovada-mision-032.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 25 y 26. Princesa sigue la llamada en el bosque. Se ha corregido el pelaje bicolor y retirado el cencerro. La campana la lleva Geralt. [Referencia de juego](https://vandal.elespanol.com/guias/the-witcher-3-wild-hunt/una-princesa-en-apuros).",
-      "sha": "0b8c78f24265cd09404d6c416af301a2e193daf7"
+      "motivo": "Folio 16. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
@@ -280,12 +267,10 @@
     "origen": 46,
     "titulo": "Soñando en Novigrado · Novigrado",
     "pagina": 51,
-    "ilustracion": "edicion-blanca/color/renovada-mision-046.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 51 y 52. Sarah aparece al examinar el horno, no como una aparición sobre la cama durante la entrevista. La nueva ilustración muestra [la muñeca de trapo colocada en la cuna](https://guides4gamers.com/witcher-3-wild-hunt/quests/novigrad-dreaming/) y la puerta cerrada.",
-      "sha": "0e62e3a503e58b4fd02c20296e8aec6a039de6d2"
+      "motivo": "Folio 29. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
     }
   },
   {
@@ -446,8 +431,11 @@
     "origen": 72,
     "titulo": "Va fail, Elaine · Kaer Morhen",
     "pagina": 89,
-    "ilustracion": "edicion-blanca/color/pagina-072.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Folio 52. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
+    }
   },
   {
     "origen": 74,
@@ -887,8 +875,11 @@
     "origen": 152,
     "titulo": "Pasar el trance · Toussaint",
     "pagina": 174,
-    "ilustracion": "edicion-blanca/color/pagina-152.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Folio 115. Retirada sin sustitución aceptada por el usuario el 14 de diciembre de 2026."
+    }
   },
   {
     "origen": 153,
