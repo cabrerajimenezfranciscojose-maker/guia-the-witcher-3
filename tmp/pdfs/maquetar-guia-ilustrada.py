@@ -246,22 +246,12 @@ ORNAMENT_SLICES = tuple(
 )
 
 class OrnamentalHeading(OutlinedParagraph):
-    """Centra título y medallón, extiende los extremos al ancho real del título."""
+    """Centra título y medallón, extiende los extremos hasta ambos bordes del papel."""
     def wrap(self, availWidth, availHeight):
         width, text_height = super().wrap(availWidth, availHeight)
-        # ReportLab sabe el ancho exacto de cada línea tras ajustarla.
-        lines = self.blPara.lines
-        if self.blPara.kind == 0:
-            line_widths = [self._wrapWidths[min(i, len(self._wrapWidths)-1)] - line[0]
-                           for i, line in enumerate(lines)]
-        else:
-            line_widths = [self._wrapWidths[min(i, len(self._wrapWidths)-1)] - line.extraSpace
-                           for i, line in enumerate(lines)]
-        self.orn_width = min(width, max(line_widths, default=0))
-        # Reducción del medallón al 60 % del tamaño original proporcional;
-        # los dos extremos se extienden sin deformar la pieza circular.
-        self.orn_scale = typography["ornamento"]["escala_medallon"] * self.orn_width / ORN_W
-        self.orn_height = ORN_H * self.orn_scale
+        self.orn_width = A4[0]
+        self.orn_height = typography["ornamento"]["alto_fijo_pt"]
+        self.orn_scale = self.orn_height / ORN_H
         self.text_height = text_height
         self.orn_gap = 3
         self.height = text_height + self.orn_height + self.orn_gap
@@ -286,7 +276,7 @@ class OrnamentalHeading(OutlinedParagraph):
         wing_width = (self.orn_width - center_width) / 2
         x = (self.width - self.orn_width) / 2
         # Cada lado ocupa la mitad del espacio restante; el medallón se
-        # mantiene centrado y los extremos coinciden con el título.
+        # mantiene centrado y los extremos alcanzan ambos bordes del papel.
         for image, draw_width in zip(ORNAMENT_SLICES, (wing_width, center_width, wing_width)):
             if draw_width > 0:
                 canvas.drawImage(image, x, 0, width=draw_width, height=self.orn_height, mask="auto")
@@ -397,6 +387,27 @@ def build_story(pdf, index_pages=None):
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
                 story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
+        if 17 <= origin <= 182 and boxes:
+            for group in boxes:
+                def cell(value, bold=False):
+                    text = escape(value)
+                    return OutlinedParagraph("<b>"+text+"</b>" if bold else text, choice)
+                data = [[cell(group["tema"], True),cell("Consecuencias", True)]]
+                data.extend([cell(option["respuesta"], True),cell(option["consecuencia"])] for option in group["opciones"])
+                usable = pdf.width - 12
+                table = Table(data, colWidths=[usable*.37,usable*.63], repeatRows=1, splitByRow=1)
+                table.setStyle(TableStyle([
+                    ("VALIGN",(0,0),(-1,-1),"TOP"),
+                    ("GRID",(0,0),(-1,-1),1.7,white),
+                    ("GRID",(0,0),(-1,-1),.65,red),
+                    ("LINEBELOW",(0,0),(-1,0),1.1,red),
+                    ("LEFTPADDING",(0,0),(-1,-1),8),
+                    ("RIGHTPADDING",(0,0),(-1,-1),8),
+                    ("TOPPADDING",(0,0),(-1,-1),5),
+                    ("BOTTOMPADDING",(0,0),(-1,-1),5)
+                ]))
+                story.append(KeepTogether([table,Spacer(1,8)]))
+            continue
         for group in boxes:
             elements = [OutlinedParagraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
@@ -475,6 +486,9 @@ for folio, background in enumerate(page_backgrounds, start=1):
 
 def paint_page(canvas, doc):
     path = page_backgrounds[doc.page - 1]
+    # El pergamino no ocupa el hueco de la ilustración en el inventario.
+    if path is None and layout.bookmark_pages[parts[0]["clave"]] <= doc.page < layout.bookmark_pages[parts[1]["clave"]]:
+        path = root / typography["manuscrito_provisional"]
     if path is not None:
         width, height = A4
         image, image_width, image_height = background_image(path)

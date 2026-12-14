@@ -17,12 +17,13 @@
   "alineacion_titulos": "centrada",
   "ornamento": {
     "archivo": "maquetacion/ornamento-cabecera.png",
-    "escala_medallon": 0.6,
     "alineacion": "centrado bajo el título",
-    "ancho": "ancho real de la línea más larga del título",
-    "descripcion": "Medallón circular original de cabeza de lobo rojo y blanco, con líneas ornamentales simétricas puntiagudas; sin espadas."
+    "ancho": "De borde a borde del A4",
+    "descripcion": "Medallón circular original de cabeza de lobo rojo y blanco, con líneas ornamentales simétricas puntiagudas; sin espadas.",
+    "alto_fijo_pt": 57.75
   },
   "folio": "Únicamente el número de página; sin línea ni nombre de la guía.",
   "portada": "Preservar logotipo y composición aprobados; saturación de la ilustración al 100 % y opacidad al 80 %, igual que el resto de páginas ilustradas.",
-  "narracion": "Primera persona de Geralt de Rivia; evitar duplicidades, preservar exactitud y decisiones."
+  "narracion": "Primera persona de Geralt de Rivia; evitar duplicidades, preservar exactitud y decisiones.",
+  "manuscrito_provisional": "edicion-blanca/color/relato-pergamino-fotografico-20261209.png"
 }

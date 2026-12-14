@@ -60,12 +60,12 @@
     "origen": 25,
     "titulo": "Una audiencia con el emperador · Wyzima",
     "pagina": 10,
-    "ilustracion": "edicion-blanca/color/renovada-mision-025.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Audiencia imperial; se conserva el fondo de la sala del trono.",
-      "pendiente": "Contrastar atuendo, posición del emperador y arquitectura con referencias del juego.",
-      "fecha_revision": "2026-12-09"
+      "motivo": "Emhyr recibe a Geralt tras el escritorio, no en un trono elevado.",
+      "edicion": "f2e5169f-98bb-46c5-a6b7-2d69aeda5fa1",
+      "generacion": "0e6a1c1e-adea-4a3e-a184-d4f0ac7d5d8c"
     }
   },
   {
@@ -134,59 +134,57 @@
     "origen": 33,
     "titulo": "Asuntos familiares — La maldición y la doméstica · Velen",
     "pagina": 27,
-    "ilustracion": "edicion-blanca/color/renovada-mision-033.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "El incendio del establo forma parte de la misión. La puerta abierta y el caballo fuera son compatibles con un momento posterior al rescate.",
-      "fuente": "https://www.witcher.tools/quests/family-matters"
+      "motivo": "Faltan Geralt y el acceso elevado al establo.",
+      "edicion": "d8d44643-d03b-442a-83ff-cb0f0a15dcf0",
+      "generacion": "18afe176-6679-4a68-a26a-35039774f893"
     }
   },
   {
     "origen": 34,
     "titulo": "Asuntos familiares — El ritual y los testigos · Velen",
     "pagina": 29,
-    "ilustracion": "edicion-blanca/color/renovada-mision-034-braseros.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "El ritual del hechicero con la sangre del monstruo corresponde a una de las rutas. La otra ruta sigue al espíritu protector hasta el pescador.",
-      "fuente": "https://www.witcher.tools/quests/family-matters",
-      "pendiente": "La imagen corresponde a la rama del ritual de sangre: Geralt protege al hechicero y mantiene encendidos tres braseros mientras aparecen espectros. Se retiraron el tótem y las alfombras y se simplificaron los tres braseros. Cotejar la forma de los braseros y el paraje con la grabación. En la página física 17 de la compilación 147, las ramas y el cielo oscuro reducen el contraste; despejar la parte superior de la composición. Referencia de juego: https://www.youtube.com/watch?v=dqC285NLbuU"
+      "motivo": "Fuegos elevados en campo abierto en vez del claro rocoso.",
+      "estado": "Retirada directa por criterio del usuario"
     }
   },
   {
     "origen": 35,
     "titulo": "La historia de Ciri: La carrera · Velen",
     "pagina": 31,
-    "ilustracion": "edicion-blanca/color/renovada-mision-035-sendero-camino.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 31 y 32. Se reemplaza la carrera de acabado pictórico por la yegua negra junto a la hoguera, motivo de la [apuesta entre Ciri y el barón](https://www.witcher.tools/quests/ciris-story-the-race).",
-      "sha": "952db9ec54f2eae865ef05018093016a3c48e4c4"
+      "motivo": "El caballo atado no muestra la carrera de Ciri y el Barón. Ambas solicitudes rechazadas por moderación.",
+      "edicion": "9094fb8f-1ae8-44ff-a73c-362970ecb2cf",
+      "generacion": "092ba86e-fdf0-410b-8549-b9967c865bf6"
     }
   },
   {
     "origen": 36,
     "titulo": "La persecución de la bruja · Velen",
     "pagina": 33,
-    "ilustracion": "edicion-blanca/color/renovada-mision-036.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 33 y 34. En la cabaña vacía se ve el cráneo en la estantería, antes de activar el portal. Se elimina el encuentro prematuro con Keira y el marco de cristales. [Secuencia de la misión](https://guides4gamers.com/witcher-3-wild-hunt/quests/hunting-a-witch/).",
-      "sha": "74641c4721ecc2256b6aca1ed301549aa67a129c"
+      "motivo": "Geralt equipado explora la habitación de troncos con libros y estante de pared. La calavera aislada junto a la ventana pierde la acción del brujo. La captura no resuelve el detalle del cráneo. Madera y barro convincentes.",
+      "estado": "Retirada directa por criterio del usuario"
     }
   },
   {
     "origen": 37,
     "titulo": "Deambulando en la oscuridad — Los símbolos del mago · Velen",
     "pagina": 35,
-    "ilustracion": "edicion-blanca/color/renovada-mision-037.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "estado": "Sustituida en la maquetación",
-      "motivo": "Folios 35 y 36. La galería con inscripciones y emblemas de árbol se ha sustituido por las ruinas con la [golondrina que orienta a Ciri](https://guides4gamers.com/witcher-3-wild-hunt/quests/wandering-in-the-dark/) pintada sobre la pared.",
-      "sha": "4d657ebf7ab9e6a51140c3c238e1b191cab1ac80"
+      "motivo": "La marca y el paso rocoso húmedo se reconocen. En el juego Geralt equipado y Keira con blusa clara y falda oscura están ante la señal. Ambos faltan en la ilustración. Piedra detallada.",
+      "estado": "Retirada directa por criterio del usuario"
     }
   },
   {
@@ -204,12 +202,11 @@
     "origen": 39,
     "titulo": "Las Damas del Bosque — El rastro de dulces · Velen",
     "pagina": 39,
-    "ilustracion": "edicion-blanca/color/renovada-mision-039-camino.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados",
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
     "revision_visual": {
-      "escena": "Geralt sigue el rastro de dulces por la ciénaga hasta el asentamiento.",
-      "pendiente": "Cotejar el equipo y los detalles del escenario con el videojuego y verificar la legibilidad en el PDF.",
-      "fuente": "https://www.youtube.com/watch?v=7G6J55wvvMA"
+      "motivo": "Casas y vegetación del pantano con trazos pictóricos visibles en la ampliación.",
+      "estado": "Retirada directa por criterio del usuario"
     }
   },
   {
@@ -260,8 +257,12 @@
     "origen": 45,
     "titulo": "Las piras de Novigrado · Novigrado",
     "pagina": 49,
-    "ilustracion": "edicion-blanca/color/renovada-mision-045.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Fondo urbano pintado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 46,
@@ -277,155 +278,243 @@
     "origen": 47,
     "titulo": "Flores rotas · Novigrado",
     "pagina": 53,
-    "ilustracion": "edicion-blanca/color/renovada-mision-047.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El chaleco rojo de Zoltan no reproduce el oscuro de la conversación de referencia.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 48,
     "titulo": "En busca de Bastardo Hijo — Las pistas de la ciudad · Novigrado",
     "pagina": 55,
-    "ilustracion": "edicion-blanca/color/renovada-mision-048.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En el acceso Geralt encuentra dos guardias enmascarados, uno tatuado, junto a un muro. Aquí están descubiertos con armadura ante cortinas de casino abierto al puerto. Cielo y ciudad pintados.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 49,
     "titulo": "En busca de Bastardo Hijo — Roche y Oxenfurt · Novigrado",
     "pagina": 58,
-    "ilustracion": "edicion-blanca/color/renovada-mision-049.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Radovid con corona sencilla y águilas blancas habla con Geralt equipado dentro del club de madera. La terraza monumental, el manto de piel y la corona de pedrería difieren. Roche sí conserva tocado oscuro. Fondo pictórico.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 50,
     "titulo": "La historia de Ciri: La visita a Bastardo Hijo · Novigrado",
     "pagina": 60,
-    "ilustracion": "edicion-blanca/color/renovada-mision-050.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Tejados pintados.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 51,
     "titulo": "Un favor para Radovid · Novigrado",
     "pagina": 62,
-    "ilustracion": "edicion-blanca/color/renovada-mision-051.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Corregir atuendo. En cubierta están Geralt y Radovid de barba corta, corona estrecha y túnica con águilas. Aquí cambia la fisonomía y lleva manto de piel y corona alta. Mástiles coherentes, cielo pictórico.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 52,
     "titulo": "El tesoro del conde Reuven — El robo y sus huellas · Novigrado",
     "pagina": 64,
-    "ilustracion": "edicion-blanca/color/renovada-mision-052.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt investiga un agujero bajo arco de ladrillo en el sótano oscuro con escombros. La galería palaciega abierta al exterior y las argollas del suelo desplazan la pista. La referencia no permite certificar el modelo del trol.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 53,
     "titulo": "El tesoro del conde Reuven — Menge y las decisiones · Novigrado",
     "pagina": 66,
-    "ilustracion": "edicion-blanca/color/renovada-mision-053.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Despacho de tablas, escritorio con carta y libro, no salón de mármol con emblemas solares. El encuentro de Triss y Geralt con el dignatario no representa el registro. Revisar a Menge y su uniforme.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 54,
     "titulo": "Una solución teatral · Novigrado",
     "pagina": 69,
-    "ilustracion": "edicion-blanca/color/renovada-mision-054.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Corregir ubicación. Priscilla rubia de gorro rojo, mangas rojas y corpiño azul habla con Geralt en una estancia de madera con vidriera. La escritura ante el escenario exterior mezcla momentos. Vestuario parcialmente coherente. Fondo pintado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 55,
     "titulo": "Poeta bajo presión · Novigrado",
     "pagina": 71,
-    "ilustracion": "edicion-blanca/color/renovada-mision-055.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Ciudad pintada tras el convoy.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 56,
     "titulo": "La historia de Ciri: A velocidad de vértigo · Novigrado",
     "pagina": 72,
-    "ilustracion": "edicion-blanca/color/renovada-mision-056.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Ciri sobre caballo claro y Jaskier vestido de morado son pertinentes. La huida ocurre de noche en calle adoquinada con braseros y barricada. La ilustración diurna bajo arco monumental y cielo pintado pierde la persecución.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 58,
     "titulo": "Destino: Skellige · Skellige",
     "pagina": 73,
-    "ilustracion": "edicion-blanca/color/renovada-mision-058.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Pinceladas visibles en cielo y torre.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 59,
     "titulo": "El rey ha muerto: ¡larga vida al rey! · Skellige",
     "pagina": 75,
-    "ilustracion": "edicion-blanca/color/renovada-mision-059.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Nubes pintadas.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 60,
     "titulo": "Ecos del pasado · Skellige",
     "pagina": 77,
-    "ilustracion": "edicion-blanca/color/renovada-mision-060.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En el bosque arrasado aparecen dos siluetas y un remolino azulado. Geralt en la ilustración sostiene una máscara sobre huellas luminosas entre flores y monolitos, con Yennefer. La magia y el escenario no coinciden. Cielo texturado como pintura.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 61,
     "titulo": "Desaparecidos · Skellige",
     "pagina": 78,
-    "ilustracion": "edicion-blanca/color/renovada-mision-061.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cielo pictórico.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 62,
     "titulo": "El que no tiene nombre · Skellige",
     "pagina": 79,
-    "ilustracion": "edicion-blanca/color/renovada-mision-062.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Vegetación y flores con acabado de ilustración.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 63,
     "titulo": "La calma antes de la tormenta · Skellige",
     "pagina": 80,
-    "ilustracion": "edicion-blanca/color/renovada-mision-063.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Ciri y el joven Skjall miran la puerta de madera durante la alarma. La capa roja y las pieles de un guerrero maduro estrechando su mano fuera del establo cambian al interlocutor y la acción. Cielo y nieve pictóricos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 64,
     "titulo": "Un pasajero misterioso · Skellige",
     "pagina": 81,
-    "ilustracion": "edicion-blanca/color/renovada-mision-064.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Donar es mayor, de cabello gris peinado atrás, barba canosa con trenzas finas y jubón ocre sobre azul. El señor pelirrojo de capa roja y pieles cambia su identidad. La referencia de primer plano no acredita la sala.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 66,
     "titulo": "Patito feo · Velen",
     "pagina": 82,
-    "ilustracion": "edicion-blanca/color/renovada-mision-066.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cielo pintado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 68,
     "titulo": "Alteraciones · Kaer Morhen",
     "pagina": 83,
-    "ilustracion": "edicion-blanca/color/pagina-068.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt lleva en la mano el detector con dos puntos luminosos junto a jaulas y cajas del salón. El telescopio de Yennefer y el anciano en el observatorio no muestran esa búsqueda. Los cristales detallados no compensan el cambio de instrumento.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 69,
     "titulo": "La prueba final · Kaer Morhen",
     "pagina": 84,
-    "ilustracion": "edicion-blanca/color/renovada-mision-069.png",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Vista del valle y lago pertinente. Geralt deposita la filacteria en un altar rectangular con velas sobre una terraza enlosada. La mesa circular excavada con monolitos y sin brujos no coincide. Piedra detallada.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 70,
     "titulo": "Cebo para un colihendido · Kaer Morhen",
     "pagina": 86,
-    "ilustracion": "edicion-blanca/color/pagina-070.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La cabra y la criatura aluden al cebo. Faltan los brujos. El encuentro muestra a Eskel de rostro marcado y chaqueta roja con franjas oscuras en un claro de coníferas. La vista del barranco no documenta la intervención.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 71,
     "titulo": "No hay sitio como el hogar · Kaer Morhen",
     "pagina": 87,
-    "ilustracion": "edicion-blanca/color/pagina-071.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El salón tiene bancos, columnas de ladrillo, Vesemir, Geralt, Yennefer y los brujos con Uma al comienzo. El brindis añade una joven de pelo claro antes del reencuentro con Ciri. No se reconocen Lambert y Eskel. Salón palaciego impropio.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 72,
@@ -441,267 +530,419 @@
     "origen": 74,
     "titulo": "Camaradas de armas: Velen · Velen",
     "pagina": 90,
-    "ilustracion": "edicion-blanca/color/pagina-074.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La invitación a Keira ocurre entre ruinas con árboles desnudos. Ella lleva corpiño azul y mangas rojas. La pareja de mujeres con capas en la cabaña no incluye a Geralt. Revisar caballo y ubicación.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 75,
     "titulo": "Camaradas de armas: Velen · Velen",
     "pagina": 91,
-    "ilustracion": "edicion-blanca/color/pagina-075.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El juego muestra a Geralt conversando con Letho, calvo, corpulento y vestido de cuero con brazos descubiertos, ante madera. La estancia con equipaje y jarras omite a ambos. Texturas de heno y madera legibles.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 77,
     "titulo": "Camaradas de armas: Novigrado · Novigrado",
     "pagina": 92,
-    "ilustracion": "edicion-blanca/color/pagina-077.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En una petición verificable Zoltan de cresta y barba roja ofrece apoyo a Geralt al aire libre. La tertulia en la mesa del canal no muestra a Geralt ni permite identificar el compromiso. Sustituir por una conversación del paso.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 79,
     "titulo": "Camaradas de armas: Skellige · Skellige",
     "pagina": 93,
-    "ilustracion": "edicion-blanca/color/pagina-079.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt con equipo y Crach con piel y malla observan la pieza expuesta en la pared junto a un candelabro. La entrega de un cofre a una mujer de cabello blanco en compañía de un druida cambia objeto y destinatario.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 81,
     "titulo": "Camaradas de armas: Nilfgaard · Wyzima",
     "pagina": 94,
-    "ilustracion": "edicion-blanca/color/pagina-081-corregida.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt armado y Emhyr de mangas rojas están de pie ante el retrato de Ciri niña. La escena de trono negro y oro con una viajera de capa sin el equipo del brujo altera personajes, vestuario y lugar.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 83,
     "titulo": "La Isla de las Brumas · Isla de las Brumas",
     "pagina": 95,
-    "ilustracion": "edicion-blanca/color/pagina-083.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cabaña y bruma pertinentes. Geralt con su equipo habla en la puerta de madera. La luz solitaria sin el brujo omite la búsqueda. No añadir a Ciri fuera, se encuentra dentro. Buen detalle de roca y hierba.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 85,
     "titulo": "La batalla de Kaer Morhen · Kaer Morhen",
     "pagina": 96,
-    "ilustracion": "edicion-blanca/color/pagina-085.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El mapa y la mesa corresponden al consejo. En juego se distinguen Geralt de pie, Ciri y Vesemir con aliados ante escalera y vidriera. El grupo genérico de cinco no los reproduce. Revisar escudos de ciervos y patio abierto.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 86,
     "titulo": "La batalla de Kaer Morhen · Kaer Morhen",
     "pagina": 98,
-    "ilustracion": "edicion-blanca/color/pagina-086.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Ciri corre por pasarela de madera y parapeto de piedra con blusa clara, cabello recogido y vaina roja. Aquí posa con copos mágicos, pelo suelto y sin avanzar hacia Triss. El efecto gráfico de nieve resta realismo.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 87,
     "titulo": "Sangre en el campo de batalla · Kaer Morhen",
     "pagina": 99,
-    "ilustracion": "edicion-blanca/color/pagina-087.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El rostro de Ciri no muestra su cicatriz característica en la mejilla izquierda y el peinado cambia.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 89,
     "titulo": "Montaña Calva · Velen",
     "pagina": 102,
-    "ilustracion": "edicion-blanca/color/pagina-089.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Durante el acceso al pico avanzan juntos Geralt y Ciri con su equipo antes de dividirse. El paisaje con raíz y cueva vacía omite la pareja y el guardián. Textura de corteza detallada.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 90,
     "titulo": "Montaña Calva · Velen",
     "pagina": 103,
-    "ilustracion": "edicion-blanca/color/pagina-090.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El juego muestra el duelo de Geralt con Imlerith acorazado junto a un árbol retorcido en terreno pedregoso. La figura solitaria de capa granate al amanecer no identifica al rival ni representa el combate. Valle idealizado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 92,
     "titulo": "Preparativos finales · Novigrado",
     "pagina": 105,
-    "ilustracion": "edicion-blanca/color/pagina-092.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt y Ciri en la posada son pertinentes. Ella conserva camisa clara, cinturón y equipo de viaje ante la reunión, no vestido de gala azul. La vista no acredita la distribución de hechiceras. Detalle de interior legible.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 93,
     "titulo": "La gran fuga · Novigrado",
     "pagina": 107,
-    "ilustracion": "edicion-blanca/color/pagina-093.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt busca a Margarita entre barrotes, con luz tenue bajo arcos de ladrillo. Las dos figuras morenas con capas y una barca en el canal no muestran al brujo ni la celda. Reflejos convincentes.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 94,
     "titulo": "Agradecimiento · Novigrado",
     "pagina": 109,
-    "ilustracion": "edicion-blanca/color/pagina-094.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La visita a Bea sucede en el interior con Geralt y Ciri. El regalo a un anciano ante carpas y elefante mezcla la entrega con otra visita. Falta Geralt. Ciudad y cielo de aspecto pintado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 95,
     "titulo": "Obviedad aplastante · Novigrado",
     "pagina": 111,
-    "ilustracion": "edicion-blanca/color/pagina-095.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt sigue a Philippa entre columnas gruesas en baños interiores con luz cálida. La pareja de hechiceras en terraza abierta a la luna pierde al protagonista y la persecución. Vestidos de gala sin acreditar.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 96,
     "titulo": "Un último favor · Novigrado",
     "pagina": 113,
-    "ilustracion": "edicion-blanca/color/pagina-096.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Triss encapuchada sostiene a Keira en los peldaños de una plaza nocturna con ventanas iluminadas. El canal desierto al ocaso con joya y lirios pierde ese momento. Mostrar la llegada de Geralt y Triss a la plaza.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 97,
     "titulo": "Tres no son multitud · Novigrado",
     "pagina": 115,
-    "ilustracion": "edicion-blanca/color/pagina-097.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En la proposición Geralt conversa con Yennefer de negro y Triss pelirroja de verde y amarillo en una habitación de vigas. El dormitorio vacío solo alude a la cita. Recrear la conversación. Buen detalle de tejidos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 99,
     "titulo": "A través del tiempo y el espacio · Otros mundos",
     "pagina": 117,
-    "ilustracion": "edicion-blanca/color/pagina-099.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El primer mundo es árido, con círculo de piedras, Geralt y Avallac’h esperando el paso. La panorámica con flores, lagos, nieve y lunas combina biomas y omite ambos viajeros. Revisar el acabado de fantasía.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 101,
     "titulo": "Preparativos de batalla · Skellige",
     "pagina": 118,
-    "ilustracion": "edicion-blanca/color/pagina-101.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En cubierta Geralt y Yennefer hablan con Avallac’h de cuello rojo junto a la borda. El consejo de guerreros, druida y lobo sobre un mapa no reproduce esa conversación. Revisar la piedra ya encendida.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 102,
     "titulo": "Veni Vidi Vigo · Skellige",
     "pagina": 119,
-    "ilustracion": "edicion-blanca/color/pagina-102.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt llega nadando de noche junto al ancla con haces de vigilancia. La mujer bajando al bote al ocaso no muestra la infiltración. Emblemas y puesta de sol sin respaldo.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 103,
     "titulo": "La piedra solar · Skellige",
     "pagina": 120,
-    "ilustracion": "edicion-blanca/color/pagina-103.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Armiño de barba oscura y tocado alto conversa con Geralt fuera, con pinos y mar detrás. La piedra ya sobre la mesa del druida canoso anticipa el hallazgo en la ruina. Buen detalle de tejidos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 104,
     "titulo": "La piedra solar · Skellige",
     "pagina": 121,
-    "ilustracion": "edicion-blanca/color/pagina-104.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt manipula el sistema en cámara subterránea azul, con haces entre soportes élficos. La terraza diurna de espejos dorados con Philippa sola altera el espacio y quién actúa.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 105,
     "titulo": "Una hija de la vieja sangre · Skellige",
     "pagina": 122,
-    "ilustracion": "edicion-blanca/color/pagina-105.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El laboratorio muestra columnas interiores, Yennefer de negro, Ciri de claro y la elfa de rosa. El bodegón en ruina costera vacía omite la visita. Incluir a Geralt en la investigación. Buen detalle de vidrio y óxido.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 106,
     "titulo": "La tumba de Skjall · Skellige",
     "pagina": 124,
-    "ilustracion": "edicion-blanca/color/pagina-106.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Orilla con barcos en lugar de la sepultura bajo el pino.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 107,
     "titulo": "Hielo quebradizo · Skellige",
     "pagina": 125,
-    "ilustracion": "edicion-blanca/color/pagina-107.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En la primera fase Ciri de blanco y botas altas alcanza a Caranthir en el hielo. El hombre con lobo ante el poblado helado no muestra esa acción ni la intervención posterior de Geralt. Hielo legible.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 108,
     "titulo": "Hielo quebradizo · Skellige",
     "pagina": 126,
-    "ilustracion": "edicion-blanca/color/pagina-108.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El enfrentamiento muestra a Geralt y Eredin sobre cubierta junto al portal luminoso. Un rey solitario con capa mirando desde una nave de remos no reproduce el duelo. Revisar el diseño de la nave.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 109,
     "titulo": "Tedd Deireadh, la Era Final · Skellige",
     "pagina": 127,
-    "ilustracion": "edicion-blanca/color/pagina-109.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cabello, vaina e indumentaria de Ciri distintos al cruzar el portal. Se añade una biblioteca abierta al mar.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 111,
     "titulo": "Algo termina, algo comienza · Velen",
     "pagina": 129,
-    "ilustracion": "edicion-blanca/color/pagina-111.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt sostiene el medallón fuera de la cabaña en vez de dentro, contradiciendo el desenlace del texto.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 113,
     "titulo": "Algo termina, algo comienza · Wyzima",
     "pagina": 131,
-    "ilustracion": "edicion-blanca/color/pagina-113.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Emhyr de espaldas ante la vidriera y Geralt equipado junto a la mesa hablan del destino de Ciri. Trono vacío y carta sellada sustituyen la conversación. Luz y superficies cuidadas.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 115,
     "titulo": "Algo termina, algo comienza · Huerto Blanco",
     "pagina": 132,
-    "ilustracion": "edicion-blanca/color/pagina-115.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La vista del encargo muestra la inscripción y las manos que lo sostienen al aire libre. La pieza sin inscripción en mesa interior no muestra la recogida de Geralt. Madera y tejidos detallados.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 116,
     "titulo": "Algo termina, algo comienza · Huerto Blanco",
     "pagina": 133,
-    "ilustracion": "edicion-blanca/color/pagina-116.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La despedida de Ciri y Geralt tiene lugar en Huerto Blanco nevado ante la comitiva. La primavera en flor, la ciudad en la colina y la indumentaria sin equipo contradicen la escena.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 117,
     "titulo": "Hearts of Stone",
     "pagina": 134,
-    "ilustracion": "edicion-blanca/color/pagina-117.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Acabado pintado en el castillo, laderas y nubes del cruce.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 119,
     "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
     "pagina": 135,
-    "ilustracion": "edicion-blanca/color/pagina-119.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Olgierd con bigote rojizo y pelo rapado a los lados recibe a Geralt en un sofá con cojines y tapiz urbano. El paseo fluvial con pendones solares omite el contrato. Textura detallada de adoquines.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 120,
     "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
     "pagina": 136,
-    "ilustracion": "edicion-blanca/color/pagina-120.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt ante el príncipe sapo de piel abultada en cloaca oscura con suelo encharcado. El estanque de nenúfares iluminado y arcos dorados idealiza la guarida y falta Geralt.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 121,
     "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
     "pagina": 137,
-    "ilustracion": "edicion-blanca/color/pagina-121.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Después del naufragio Geralt está en playa de arena a plena luz con los ofiri. La cubierta rota y grilletes tienen detalle pero no muestran la intervención del protagonista. El fotograma no determina el estado del barco durante la tormenta.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 122,
     "titulo": "Las primeras víctimas del mal · Novigrado y Oxenfurt",
     "pagina": 138,
-    "ilustracion": "edicion-blanca/color/pagina-122.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt y cruce nocturno adecuados. O’Dimm aparece calvo, de túnica amarilla con bandas azules, capucha baja y correas cruzadas. La persona de cabello oscuro bajo harapos mirándose en un espejo no corresponde.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 123,
     "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt",
     "pagina": 140,
-    "ilustracion": "edicion-blanca/color/pagina-123.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Piedra, sarcófagos y velas coherentes. Falta Geralt con antorcha inspeccionando el sepulcro con inscripción y símbolo familiar. Shani corresponde a la cita previa. Humedad y luz detalladas.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 124,
     "titulo": "La fiesta del hombre muerto · Novigrado y Oxenfurt",
     "pagina": 141,
-    "ilustracion": "edicion-blanca/color/pagina-124.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La cicatriz vertical aparece sobre el ojo derecho en vez del izquierdo. Discontinuidad con el folio 91.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 125,
@@ -714,162 +955,254 @@
     "origen": 126,
     "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
     "pagina": 143,
-    "ilustracion": "edicion-blanca/color/pagina-126.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La casa de subastas tiene ventanas emplomadas y paneles de madera. Geralt marcado, Vivaldi con barba y Horst calvo son identificables en juego. La audiencia genérica con águila no permite reconocer al brujo. Verificar el lote.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 127,
     "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
     "pagina": 144,
-    "ilustracion": "edicion-blanca/color/pagina-127.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt de cabello blanco y el organizador moreno de negro estudian dos planos en una mesa. La ilustración muestra dos mujeres en una posada lujosa. La coincidencia del papel no salva el reparto.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 128,
     "titulo": "Ábrete, sésamo: Allanamiento de morada · Novigrado y Oxenfurt",
     "pagina": 145,
-    "ilustracion": "edicion-blanca/color/pagina-128.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Eveline lleva cabello corto oscuro y atuendo de acróbata junto al carromato del circo. Geralt negocia con ella. La pelirroja de trenza en tejado urbano anticipa el atraco y cambia modelo y lugar.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 129,
     "titulo": "Ábrete, sésamo: El ladrón de cajas fuertes · Novigrado y Oxenfurt",
     "pagina": 146,
-    "ilustracion": "edicion-blanca/color/pagina-129.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La rama de Casimir muestra al enano calvo de barba roja sobre barriles en un tejado y a Geralt en el camino. El taller vacío con llaves no representa el reclutamiento. Metal y madera bien definidos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 130,
     "titulo": "Ábrete, sésamo: Condimentos de brujo · Novigrado y Oxenfurt",
     "pagina": 148,
-    "ilustracion": "edicion-blanca/color/pagina-130.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt habla con el cocinero de gorro blanco que pesca en el embarcadero bajo un puente. Dos mujeres en un puesto de guisos no representan a ninguno de ellos ni su negociación.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 131,
     "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
     "pagina": 150,
-    "ilustracion": "edicion-blanca/color/pagina-131.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Se distinguen guardias con blasón redaniano y negociación de rehenes por la ventana. El salón vacío con bóveda abierta al fondo reúne dos plantas y omite al equipo de Geralt. Revisar la arquitectura.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 132,
     "titulo": "¡Ábrete, sésamo! · Novigrado y Oxenfurt",
     "pagina": 151,
-    "ilustracion": "edicion-blanca/color/pagina-132.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Ewald de negro y Horst de brocado rojo se enfrentan en la cámara. Dos jóvenes de capa examinando la casa en miniatura no corresponden al conflicto. Falta la decisión de Geralt. Buen detalle del objeto.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 133,
     "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
     "pagina": 153,
-    "ilustracion": "edicion-blanca/color/pagina-133.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt se enfrenta al guardián de oscuro en un sendero de piedra con escaleras. El jardinero barbudo en reposo frente al portón no muestra el encuentro. Mantener el jardín húmedo y los animales solo en su momento.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 134,
     "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
     "pagina": 154,
-    "ilustracion": "edicion-blanca/color/pagina-134.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt investiga un corredor oscuro de paneles de madera con el espectro y resplandor verde junto al cuadro. El dormitorio diurno con paisaje en el caballete no representa la investigación. Acabado pictórico extendido a toda la escena.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 135,
     "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
     "pagina": 155,
-    "ilustracion": "edicion-blanca/color/pagina-135.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Textura de lienzo fuera del cuadro.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 136,
     "titulo": "Escenas de matrimonio · Novigrado y Oxenfurt",
     "pagina": 156,
-    "ilustracion": "edicion-blanca/color/pagina-136.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt observa el cuadro alterado de Iris y la rosa violeta. La flor blanca junto a los animales negros no respeta el color decisivo ni la elección. La referencia pertenece a la rama del cuadro.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 137,
     "titulo": "Quien siembra vientos... · Novigrado y Oxenfurt",
     "pagina": 158,
-    "ilustracion": "edicion-blanca/color/pagina-137.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt sigue a Shani al recinto de la academia de día. La ruina nocturna anticipa el templo sin mostrar la entrega del mensaje ni la investigación opcional. Texturas de piedra legibles.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 139,
     "titulo": "Quien siembra vientos... · Velen",
     "pagina": 159,
-    "ilustracion": "edicion-blanca/color/pagina-139.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La cita nocturna muestra a Geralt entre Olgierd pelirrojo y O’Dimm de amarillo. El altar vacío con rosa roja pierde el intercambio y el color violeta. Revisar la rotonda.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 140,
     "titulo": "Quien siembra vientos... · Velen",
     "pagina": 161,
-    "ilustracion": "edicion-blanca/color/pagina-140.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El pacto reúne a Geralt, Olgierd y O’Dimm en el templo. Un joven moreno ante un espejo no es ninguno de los tres. La referencia acredita el reparto previo, no el cobro exacto de la deuda.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 141,
     "titulo": "Quien siembra vientos... · Velen",
     "pagina": 163,
-    "ilustracion": "edicion-blanca/color/pagina-141.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En la solución Geralt descubre el agua tras el muro de la estancia oscura. La fuente ornamental en funcionamiento al aire libre rodeada de espejos sin Geralt no muestra la resolución.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 142,
     "titulo": "Blood and Wine",
     "pagina": 164,
-    "ilustracion": "edicion-blanca/color/pagina-142.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cielo y vegetación pintados en la apertura.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 144,
     "titulo": "Embajadores de la tierra del vino · Velen",
     "pagina": 165,
-    "ilustracion": "edicion-blanca/color/pagina-144.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En juego dos caballeros con armadura de colores y penachos reciben a Geralt ante casa de madera. La pareja de hombre y mujer con capas y lirios no corresponde a Palmerín y Milton. Referencia limitada para los escudos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 146,
     "titulo": "La bestia de Toussaint · Toussaint",
     "pagina": 167,
-    "ilustracion": "edicion-blanca/color/pagina-146.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Golyat se alza ante Geralt con protección improvisada sobre el rostro y una gran rueda de piedra. El gigante sonriente con bastón ante molino y jinetes diminutos no muestra el rescate de Guillaume. Viñedo ilustrado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 147,
     "titulo": "La bestia de Toussaint · Toussaint",
     "pagina": 168,
-    "ilustracion": "edicion-blanca/color/pagina-147.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Las huellas en la orilla y el agua concuerdan con la búsqueda. Faltan Geralt y el caballero presente al inicio de la inspección. No se acredita el puente de piedra con esta vista. Buen detalle del barro.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 148,
     "titulo": "La bestia de Toussaint · Toussaint",
     "pagina": 169,
-    "ilustracion": "edicion-blanca/color/pagina-148.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "En la bodega oscura la criatura presenta rostro alterado y cabello lacio, detrás hay rejas. Una dama de gala negra en una galería soleada no representa el encuentro de Geralt. Mostrar al brujo investigando antes del enfrentamiento.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 149,
     "titulo": "La bestia de Toussaint · Toussaint",
     "pagina": 170,
-    "ilustracion": "edicion-blanca/color/pagina-149.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Caparazón rocoso y arena de torneo pertinentes. En juego el cuerpo es compacto sin la trompa prominente de la ilustración. Faltan Geralt y el caballero junto al monstruo. Polvo y piedra detallados.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 150,
     "titulo": "La bestia de Toussaint · Toussaint",
     "pagina": 172,
-    "ilustracion": "edicion-blanca/color/pagina-150.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Anna Henrietta viste de amarillo y crema con tocado en la presentación previa. El vestido azul, el acompañante de pelo gris oscuro con bastón y los discos de suelo no acreditan a Geralt resolviendo las pistas. Cotejar el recorrido a caballo.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 151,
     "titulo": "Regueros de sangre · Toussaint",
     "pagina": 173,
-    "ilustracion": "edicion-blanca/color/pagina-151.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La figura de negro recuerda a Dettlaff pero no basta para identificarlo. El choque con Geralt sucede en almacén con suelo de madera, no en invernadero abierto al muelle. Para la primera escena faltan Geralt y Milton.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 152,
@@ -885,196 +1218,308 @@
     "origen": 153,
     "titulo": "Pasar el trance · Toussaint",
     "pagina": 175,
-    "ilustracion": "edicion-blanca/color/pagina-153.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El sótano oscuro está cubierto de cucharas y Geralt se acerca al coleccionista. Los frascos con especímenes, fósiles y mariposas cambian el objeto de la colección. No hay protagonista. Buena textura de vidrio.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 154,
     "titulo": "Pasar el trance · Toussaint",
     "pagina": 177,
-    "ilustracion": "edicion-blanca/color/pagina-154.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La prueba en Tesham Mutna muestra a Geralt entre monstruos en una estancia oscura. El alquimista barbudo de la terraza soleada no muestra el frenesí de Regis. La vista no permite certificar el rostro de Regis.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 155,
     "titulo": "Dime quién te limpia las botas y te diré quién eres · Toussaint",
     "pagina": 178,
-    "ilustracion": "edicion-blanca/color/pagina-155.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El taburete, cepillos y calle corresponden al oficio. La conversación muestra a Geralt de pie frente al muchacho con gorra. Faltan ambos. La captura pequeña no permite certificar adornos del puesto.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 156,
     "titulo": "El vino es sagrado · Toussaint",
     "pagina": 179,
-    "ilustracion": "edicion-blanca/color/pagina-156.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Bodega soleada y acción de inspección asignada a la duquesa.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 157,
     "titulo": "El vino es sagrado · Toussaint",
     "pagina": 180,
-    "ilustracion": "edicion-blanca/color/pagina-157.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El intercambio desemboca en emboscada nocturna junto al carro de Fort Astre. La conversación diurna de dos hombres morenos con barril frente a un portón no muestra a Geralt. El uniforme de Damien necesita otra vista.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 158,
     "titulo": "El hombre de Cintra · Toussaint",
     "pagina": 181,
-    "ilustracion": "edicion-blanca/color/pagina-158.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La fiesta de máscaras es pertinente. En el juego se ve a Geralt de traje formal investigando a la mujer con orquídea. El jardín de invitados no permite reconocer a Geralt y Anna ni la pista. Revisar flores y cielo pictóricos.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 159,
     "titulo": "El hombre de Cintra · Toussaint",
     "pagina": 182,
-    "ilustracion": "edicion-blanca/color/pagina-159.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El registro lo realiza Geralt con traje de fiesta en estancia oscura de piso ajedrezado y librería. La galería soleada sin investigador, con flores y espejo, no muestra esa acción. Las pinturas de los cuadros sí son justificables.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 160,
     "titulo": "La toma del castillo · Toussaint",
     "pagina": 183,
-    "ilustracion": "edicion-blanca/color/pagina-160.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La cita de Geralt con la guardia es después de medianoche ante el molino cubierto de hiedra. El grupo de cortesanos en capas sobre la ribera al ocaso carece del brujo equipado y del punto de reunión. Cielo pictórico.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 161,
     "titulo": "La toma del castillo · Toussaint",
     "pagina": 185,
-    "ilustracion": "edicion-blanca/color/pagina-161.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt atraviesa de noche un recinto defendido, con casas y antorchas. Una puerta vacía al sol con pendón derribado no representa el asalto ni la llegada a Syanna. Textura de madera cuidada.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 162,
     "titulo": "La noche de los colmillos largos · Toussaint",
     "pagina": 186,
-    "ilustracion": "edicion-blanca/color/pagina-162.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La noche y la ciudad son adecuadas. En juego Geralt se enfrenta a una bruxa en la calle adoquinada entre braseros. La pareja lejana y los murciélagos sobre el puente no explican el ataque. Revisar la silueta del palacio.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 163,
     "titulo": "La noche de los colmillos largos · Toussaint",
     "pagina": 188,
-    "ilustracion": "edicion-blanca/color/pagina-163.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La calle dañada y los incendios son pertinentes. Falta Geralt siguiendo el rastro hasta la unidad de Damien en el banco, junto al parterre redondo. El vino derramado no describe la búsqueda.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 164,
     "titulo": "La noche de los colmillos largos · Toussaint",
     "pagina": 189,
-    "ilustracion": "edicion-blanca/color/pagina-164.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt examina escritorio, notas y caja bajo luz de velas con paneles de madera. La habitación luminosa con cuna, juguetes y libro sobre mesa solo traslada el motivo. Falta el investigador.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 166,
     "titulo": "Por colinas y valles... · País de las Mil Fábulas",
     "pagina": 190,
-    "ilustracion": "edicion-blanca/color/pagina-166.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La vegetación fantástica y la casita remiten a la fábula. En juego Geralt interviene frente a la bruja sobre el sendero cerca del horno. La estampa sin personajes con cascada no muestra el rescate. Acabado de cuento ilustrado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 167,
     "titulo": "Por colinas y valles... · País de las Mil Fábulas",
     "pagina": 191,
-    "ilustracion": "edicion-blanca/color/pagina-167.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Los tres cerditos están vinculados a una casa de ladrillos que Geralt derriba. Los cerdos dormidos y las tres habichuelas juntas con casas de dulces y torre funden pruebas distintas. Fondo pictórico.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 168,
     "titulo": "Por colinas y valles... · País de las Mil Fábulas",
     "pagina": 193,
-    "ilustracion": "edicion-blanca/color/pagina-168.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La enredadera alude al ascenso. En el juego se ve a Geralt plantando las habichuelas junto a estacas. El primer plano de hojas con gotas omite la acción y los dos viajeros. No se certifica el diseño del castillo desde este ángulo.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 170,
     "titulo": "Sangre fácil · Toussaint",
     "pagina": 195,
-    "ilustracion": "edicion-blanca/color/pagina-170.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt rastrea de noche la salida del orfanato entre cercas rústicas. La mujer morena sola al ocaso no representa al investigador ni la apariencia pelirroja de Orianna. Pórtico eclesiástico sin acreditar.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 171,
     "titulo": "Sangre fácil · Toussaint",
     "pagina": 196,
-    "ilustracion": "edicion-blanca/color/pagina-171.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El fotograma corresponde a la conversación posterior de Geralt equipado con Regis junto al agua bajo la lluvia. No permite validar el diseño de la llave. La mesa sin personajes no muestra la entrega por Orianna ni la decisión posterior.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 172,
     "titulo": "De lo antiguo y lo oculto · Toussaint",
     "pagina": 197,
-    "ilustracion": "edicion-blanca/color/pagina-172.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt y Regis de negro ante la pared rocosa cerrada durante la noche. La pareja morena con una mujer de farol ante escalinata y lago azul cambia protagonistas y acceso. Roca bien detallada.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 173,
     "titulo": "De lo antiguo y lo oculto · Toussaint",
     "pagina": 198,
-    "ilustracion": "edicion-blanca/color/pagina-173.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El Anciano Oculto tiene cabeza calva, cuerpo enjuto, uñas largas y collar circular. El sabio barbudo de túnica junto al jarrón y flores no corresponde. Falta Geralt presentando la ofrenda.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 174,
     "titulo": "Tesham Mutna · Toussaint",
     "pagina": 199,
-    "ilustracion": "edicion-blanca/color/pagina-174.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "La intervención del lazo devuelve a Syanna de pelo oscuro recogido y ropa negra de viaje a la tierra de las fábulas. La cinta marfil unida a una argolla en un claustro no representa el efecto. Revisar el encuentro previo de Geralt y Dettlaff.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 175,
     "titulo": "Tesham Mutna · Toussaint",
     "pagina": 201,
-    "ilustracion": "edicion-blanca/color/pagina-175.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt y Dettlaff transformado se enfrentan en terreno abierto y pedregoso con muro bajo. El patio con estanque, glicinias y castillo sin ninguno de los dos no corresponde. La iluminación nocturna sí es coherente.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 176,
     "titulo": "Pompa y extraña circunstancia · Toussaint",
     "pagina": 202,
-    "ilustracion": "edicion-blanca/color/pagina-176.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt con traje de ceremonia turquesa y Regis de oscuro investigan la entrada del refugio de ladrillo con puerta de tablas. La carta sobre mesa sin investigadores solo evoca la pista. Tejidos detallados.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 177,
     "titulo": "Pompa y extraña circunstancia · Toussaint",
     "pagina": 203,
-    "ilustracion": "edicion-blanca/color/pagina-177.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "El ventanal al ocaso encaja. Geralt con traje de ceremonia y Syanna de negro con pelo recogido hablan junto al vidrio. La celda vacía con vestido morado carece del diálogo.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 178,
     "titulo": "Pompa y extraña circunstancia · Toussaint",
     "pagina": 205,
-    "ilustracion": "edicion-blanca/color/pagina-178.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Corregir vestuario. El abrazo es coherente con la reconciliación. Anna lleva corona, mangas doradas y crema, anillo azul y joyas turquesas. Syanna viste de oscuro con pelo recogido. Los dos vestidos de brocado azul y marrón y los peinados difieren.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 179,
     "titulo": "Pompa y extraña circunstancia · Toussaint",
     "pagina": 206,
-    "ilustracion": "edicion-blanca/color/pagina-179.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Cerca de las lápidas Geralt recoge mandrágora de noche. Las raíces y dos vasos son pertinentes pero las sillas vacías al ocaso no representan la conversación con Regis. Revisar panorama pintado.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 180,
     "titulo": "Las arpilleras son las nuevas rayas · Toussaint",
     "pagina": 207,
-    "ilustracion": "edicion-blanca/color/pagina-180.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Geralt prisionero va con camisa parda basta y cabello suelto, sin equipo de viaje. La colada se reconoce, pero el patio florido, arneses, medallón y acompañante femenina no están acreditados. La referencia muestra el inicio de la tarea.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 181,
     "titulo": "Las arpilleras son las nuevas rayas · Toussaint",
     "pagina": 208,
-    "ilustracion": "edicion-blanca/color/pagina-181.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Antes de salir, Geralt con ropa de preso recoge sus pertenencias de un cofre. La mujer de capa y mochila con un dignatario dorado ante el portón no muestra a Geralt ni identifica a Damien. No se certifica el uniforme de este último.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   },
   {
     "origen": 182,
     "titulo": "Por muy humilde que sea... · Toussaint",
     "pagina": 210,
-    "ilustracion": "edicion-blanca/color/pagina-182.jpg",
-    "formato": "Fondo a toda página; texto y folio directamente sobre la ilustración, sin difuminados ni aclarados"
+    "ilustracion": null,
+    "formato": "Sin fondo. Conservar texto y folio.",
+    "revision_visual": {
+      "motivo": "Una rama verificable muestra a Geralt recibido en el interior por Jaskier con gorro de pluma y jubón morado. La escena de viajeros ante el arco y perro no identifica al brujo y su invitado. Elegir una sola rama sin mezclar visitas.",
+      "estado": "Retirada directa por criterio del usuario"
+    }
   }
 ]
