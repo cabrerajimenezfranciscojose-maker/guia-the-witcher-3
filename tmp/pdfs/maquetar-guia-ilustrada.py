@@ -164,7 +164,7 @@ body = ParagraphStyle("Texto", fontName="LibreBaskerville", fontSize=sizes["cuer
 index_folio = ParagraphStyle("Folio del índice", parent=body, fontName="Cinzel",
                              fontSize=sizes["folio"], alignment=TA_RIGHT)
 choice = ParagraphStyle("Nota y decisión", parent=body, fontSize=sizes["notas"], leading=15, spaceAfter=5)
-illustrated_profile = ParagraphStyle("Ficha ilustrada", parent=body, rightIndent=185)
+profile_body = ParagraphStyle("Ficha", parent=body, leftIndent=42, rightIndent=42)
 
 class OutlinedParagraph(Paragraph):
     """Texto rojo vivo, con un contorno blanco que no tape el relleno."""
@@ -236,13 +236,13 @@ def editorial_bookmark(key, label, level):
 
 def append_glossary_page(story, label, key, level, content=""):
     story.append(PageBreak())
-    if key.startswith("personaje:"):
-        story.append(Spacer(1, 250))
+    if level == 2:
+        story.append(Spacer(1, 60))
     section_heading = OrnamentalHeading(escape(label), title if level == 0 else subtitle)
     section_heading.guide_bookmark = editorial_bookmark(key, label, level)
     story.append(section_heading)
     if content:
-        style = illustrated_profile if level == 2 else body
+        style = profile_body if level == 2 else body
         story.append(OutlinedParagraph(escape(content).replace("\n", "<br/>"), style))
 
 
@@ -350,6 +350,7 @@ def build_story(pdf, index_pages=None):
                            else OrnamentalHeading(escape(label), section_style))
         if editorial_entry or origin == 2:
             section_heading.guide_bookmark = editorial_bookmark(key, label, 0)
+        section_start = len(story)
         story.append(section_heading)
         if origin == 3:
             entries = part_entries + [("indice-capitulos", "Índice de capítulos")]
@@ -358,6 +359,9 @@ def build_story(pdf, index_pages=None):
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
                 story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
+        if 815 <= origin <= 824:
+            # Mantener cada entrada del Atlas con su encabezado y sus referencias.
+            story[section_start:] = [KeepTogether(story[section_start:])]
         if 17 <= origin <= 182 and boxes:
             for group in boxes:
                 def cell(value, bold=False):
