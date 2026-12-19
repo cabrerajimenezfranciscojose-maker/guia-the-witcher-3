@@ -262,6 +262,45 @@ def index_table(pdf, entries, index_pages):
                  ]))
 
 
+class DecisionTable(Table):
+    """Marco de filetes y rombos dibujado dentro del espacio de la tabla."""
+    def draw(self):
+        super().draw()
+        c = self.canv
+        w, h = self._width, self._height
+        c.saveState()
+        try:
+            c.setLineJoin(1)
+            for color, thickness in ((white, 1.65), (red, .65)):
+                c.setStrokeColor(color)
+                c.setLineWidth(thickness)
+                c.rect(0, 0, w, h)
+                c.setLineWidth(thickness * .65)
+                c.rect(2.4, 2.4, w - 4.8, h - 4.8)
+                for y in self._rowpositions[1:-1]:
+                    c.line(2.4, y, w - 2.4, y)
+                if self._ncols == 2:
+                    x = self._colpositions[1]
+                    c.line(x, 2.4, x, h - 2.4)
+            c.setStrokeColor(white)
+            c.setFillColor(red)
+            c.setLineWidth(.65)
+            for y in (1.2, h - 1.2):
+                for x, radius in ((1.2, 4), (w - 1.2, 4), (w / 2, 5),
+                                  (w / 2 - 10, 2), (w / 2 + 10, 2)):
+                    gem = c.beginPath()
+                    gem.moveTo(x - radius * 1.5, y)
+                    gem.lineTo(x, y + radius)
+                    gem.lineTo(x + radius * 1.5, y)
+                    gem.lineTo(x, y - radius)
+                    gem.close()
+                    c.drawPath(gem, fill=1, stroke=1)
+                    if radius >= 4:
+                        c.circle(x, y, 1, fill=0, stroke=1)
+        finally:
+            c.restoreState()
+
+
 def build_story(pdf, index_pages=None):
     cover_page = Spacer(1, 1)
     portrait_page = Spacer(1, 1)
@@ -327,12 +366,9 @@ def build_story(pdf, index_pages=None):
                 data = [[cell(group["tema"], True),cell("Consecuencias", True)]]
                 data.extend([cell(option["respuesta"], True),cell(option["consecuencia"])] for option in group["opciones"])
                 usable = pdf.width - 12
-                table = Table(data, colWidths=[usable*.37,usable*.63], repeatRows=1, splitByRow=1)
+                table = DecisionTable(data, colWidths=[usable*.37,usable*.63], repeatRows=1, splitByRow=1)
                 table.setStyle(TableStyle([
                     ("VALIGN",(0,0),(-1,-1),"TOP"),
-                    ("GRID",(0,0),(-1,-1),1.7,white),
-                    ("GRID",(0,0),(-1,-1),.65,red),
-                    ("LINEBELOW",(0,0),(-1,0),1.1,red),
                     ("LEFTPADDING",(0,0),(-1,-1),8),
                     ("RIGHTPADDING",(0,0),(-1,-1),8),
                     ("TOPPADDING",(0,0),(-1,-1),5),
@@ -344,8 +380,10 @@ def build_story(pdf, index_pages=None):
             elements = [OutlinedParagraph("<b>" + escape(group["tema"]) + "</b>", choice)]
             for option in group["opciones"]:
                 elements.append(OutlinedParagraph("<b>" + escape(option["respuesta"]) + "</b><br/>" + escape(option["consecuencia"]), choice))
-            table = Table([[element] for element in elements], colWidths=[pdf.width], splitByRow=1)
+            table = DecisionTable([[element] for element in elements], colWidths=[pdf.width - 12], repeatRows=1, splitByRow=1)
             table.setStyle(TableStyle([
+                ("TOPPADDING", (0, 0), (-1, -1), 5),
+                ("BOTTOMPADDING", (0, 0), (-1, -1), 5),
                 ("LEFTPADDING", (0, 0), (-1, -1), 11),
                 ("RIGHTPADDING", (0, 0), (-1, -1), 11),
                 ("VALIGN", (0, 0), (-1, -1), "TOP"),

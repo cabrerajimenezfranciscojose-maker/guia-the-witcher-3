@@ -1009,7 +1009,7 @@
         },
         {
           "respuesta": "Acusarlo de mentir.",
-          "consecuencia": "Huye a caballo y Geralt puede alcanzarlo y escuchar su versión."
+          "consecuencia": "Huye a caballo y puedo alcanzarlo y escuchar su versión."
         }
       ]
     }
@@ -1084,7 +1084,7 @@
       "opciones": [
         {
           "respuesta": "Defender al Conjurador.",
-          "consecuencia": "Geralt combate a los cazadores y puede terminar el rito."
+          "consecuencia": "Combato a los cazadores y puedo terminar el rito."
         },
         {
           "respuesta": "Mantenerse al margen.",
@@ -1192,7 +1192,7 @@
         },
         {
           "respuesta": "Ayudar a su cuñado.",
-          "consecuencia": "Si Albin sobrevive, Geralt puede reclamar la rebaja."
+          "consecuencia": "Si Albin sobrevive, puedo reclamar la rebaja."
         }
       ]
     }
@@ -1203,7 +1203,7 @@
       "opciones": [
         {
           "respuesta": "Aceptar el dinero.",
-          "consecuencia": "El sacerdote se marcha y Geralt cobra el soborno."
+          "consecuencia": "El sacerdote se marcha y cobro el soborno."
         },
         {
           "respuesta": "Rechazarlo.",
@@ -1218,11 +1218,11 @@
       "opciones": [
         {
           "respuesta": "Detenerlos.",
-          "consecuencia": "Geralt se enfrenta al grupo para defender los altares."
+          "consecuencia": "Me enfrento al grupo para defender los altares."
         },
         {
           "respuesta": "Dejarlos seguir.",
-          "consecuencia": "Geralt abandona el encargo de proteger los altares."
+          "consecuencia": "Abandono el encargo de proteger los altares."
         }
       ]
     }
@@ -1248,11 +1248,11 @@
       "opciones": [
         {
           "respuesta": "Poner fin a su sufrimiento.",
-          "consecuencia": "Geralt acepta la petición de Gert y puede quemar el cadáver."
+          "consecuencia": "Acepto la petición de Gert y puedo quemar el cadáver."
         },
         {
           "respuesta": "Dejarlo con vida.",
-          "consecuencia": "Geralt se marcha sin atender la petición."
+          "consecuencia": "Me marcho sin atender la petición."
         }
       ]
     }
@@ -1541,7 +1541,7 @@
       "opciones": [
         {
           "respuesta": "Ganar una partida de gwynt.",
-          "consecuencia": "Geralt consigue los documentos mediante el juego."
+          "consecuencia": "Consigo los documentos mediante el juego."
         },
         {
           "respuesta": "Usar Axii.",
@@ -1549,7 +1549,7 @@
         },
         {
           "respuesta": "Ganar a puñetazos.",
-          "consecuencia": "Geralt se impone por la fuerza y recupera los papeles."
+          "consecuencia": "Me impongo por la fuerza y recupero los papeles."
         }
       ]
     }
@@ -1628,7 +1628,7 @@
       "opciones": [
         {
           "respuesta": "Aceptar la cena.",
-          "consecuencia": "Geralt se reúne con Sasha en El Martín Pescador."
+          "consecuencia": "Me reúno con Sasha en El Martín Pescador."
         },
         {
           "respuesta": "Rechazarla.",
