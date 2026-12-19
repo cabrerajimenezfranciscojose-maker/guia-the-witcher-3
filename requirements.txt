@@ -1,0 +1,4 @@
+Pillow
+reportlab
+pypdf
+fonttools>=4.53

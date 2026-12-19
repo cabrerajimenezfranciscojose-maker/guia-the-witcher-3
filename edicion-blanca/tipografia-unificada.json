@@ -1,0 +1,29 @@
+{
+  "familias": {
+    "titulos": "Cinzel",
+    "cuerpo": "Libre Baskerville",
+    "folio": "Cinzel"
+  },
+  "tamanos_pt": {
+    "titulo_principal": 24,
+    "mision": 18,
+    "subtitulo": 14,
+    "cuerpo": 11.5,
+    "notas": 10,
+    "folio": 9
+  },
+  "relleno": "#FF0000",
+  "contorno": "#FFFFFF",
+  "alineacion_titulos": "centrada",
+  "ornamento": {
+    "archivo": "maquetacion/ornamento-cabecera.png",
+    "alineacion": "centrado bajo el título",
+    "ancho": "De borde a borde del A4",
+    "descripcion": "Medallón circular original de cabeza de lobo rojo y blanco, con líneas ornamentales simétricas puntiagudas; sin espadas.",
+    "alto_fijo_pt": 57.75
+  },
+  "folio": "Únicamente el número de página; sin línea ni nombre de la guía.",
+  "portada": "Preservar logotipo y composición aprobados; saturación de la ilustración al 100 % y opacidad al 80 %, igual que el resto de páginas ilustradas.",
+  "narracion": "Primera persona de Geralt de Rivia; evitar duplicidades, preservar exactitud y decisiones.",
+  "manuscrito_provisional": "edicion-blanca/color/relato-pergamino-fotografico-20261209.png"
+}

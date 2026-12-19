@@ -1,0 +1,356 @@
+[
+  {
+    "clave": "seccion-17",
+    "titulo": "Misiones principales",
+    "capitulos": [
+      {
+        "clave": "seccion-18",
+        "titulo": "Prólogo y Huerto Blanco"
+      },
+      {
+        "clave": "seccion-25",
+        "titulo": "Wyzima"
+      },
+      {
+        "clave": "seccion-28",
+        "titulo": "Velen"
+      },
+      {
+        "clave": "seccion-45",
+        "titulo": "Novigrado"
+      },
+      {
+        "clave": "seccion-58",
+        "titulo": "Skellige"
+      },
+      {
+        "clave": "seccion-66",
+        "titulo": "La maldición de Uma y los aliados"
+      },
+      {
+        "clave": "seccion-83",
+        "titulo": "La Isla de las Brumas y el desenlace"
+      },
+      {
+        "clave": "seccion-117",
+        "titulo": "Hearts of Stone"
+      },
+      {
+        "clave": "seccion-142",
+        "titulo": "Blood and Wine"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-183",
+    "titulo": "Misiones secundarias",
+    "capitulos": [
+      {
+        "clave": "seccion-184",
+        "titulo": "Huerto Blanco"
+      },
+      {
+        "clave": "seccion-191",
+        "titulo": "Velen"
+      },
+      {
+        "clave": "seccion-227",
+        "titulo": "Novigrado y Oxenfurt"
+      },
+      {
+        "clave": "seccion-282",
+        "titulo": "Skellige"
+      },
+      {
+        "clave": "seccion-337",
+        "titulo": "Kaer Morhen"
+      },
+      {
+        "clave": "seccion-344",
+        "titulo": "Velen — DLC gratuitos"
+      },
+      {
+        "clave": "seccion-348",
+        "titulo": "Novigrado y Oxenfurt — Hearts of Stone"
+      },
+      {
+        "clave": "seccion-357",
+        "titulo": "Toussaint — Blood and Wine"
+      },
+      {
+        "clave": "seccion-409",
+        "titulo": "País de las Mil Fábulas"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-411",
+    "titulo": "Contratos de brujo",
+    "capitulos": [
+      {
+        "clave": "seccion-412",
+        "titulo": "Huerto Blanco"
+      },
+      {
+        "clave": "seccion-415",
+        "titulo": "Velen"
+      },
+      {
+        "clave": "seccion-427",
+        "titulo": "Novigrado y Oxenfurt"
+      },
+      {
+        "clave": "seccion-436",
+        "titulo": "Skellige"
+      },
+      {
+        "clave": "seccion-443",
+        "titulo": "Velen: contratos adicionales"
+      },
+      {
+        "clave": "seccion-445",
+        "titulo": "Skellige: contratos adicionales"
+      },
+      {
+        "clave": "seccion-449",
+        "titulo": "Toussaint"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-470",
+    "titulo": "Personajes",
+    "capitulos": [
+      {
+        "clave": "personajes",
+        "titulo": "Fichas de personajes"
+      }
+    ]
+  },
+  {
+    "clave": "bestiario",
+    "titulo": "Bestiario",
+    "capitulos": [
+      {
+        "clave": "seccion-471",
+        "titulo": "Bestias"
+      },
+      {
+        "clave": "seccion-476",
+        "titulo": "Constructos"
+      },
+      {
+        "clave": "seccion-483",
+        "titulo": "Dracónidos"
+      },
+      {
+        "clave": "seccion-487",
+        "titulo": "Espectros"
+      },
+      {
+        "clave": "seccion-491",
+        "titulo": "Híbridos"
+      },
+      {
+        "clave": "seccion-495",
+        "titulo": "Insectoides"
+      },
+      {
+        "clave": "seccion-499",
+        "titulo": "Malditos"
+      },
+      {
+        "clave": "seccion-503",
+        "titulo": "Necrófagos"
+      },
+      {
+        "clave": "seccion-507",
+        "titulo": "Ogroides"
+      },
+      {
+        "clave": "seccion-511",
+        "titulo": "Relictos"
+      },
+      {
+        "clave": "seccion-515",
+        "titulo": "Vampiros"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-519",
+    "titulo": "Gwynt",
+    "capitulos": [
+      {
+        "clave": "seccion-520",
+        "titulo": "Reinos del Norte"
+      },
+      {
+        "clave": "seccion-551",
+        "titulo": "Imperio nilfgaardiano"
+      },
+      {
+        "clave": "seccion-586",
+        "titulo": "Scoia’tael"
+      },
+      {
+        "clave": "seccion-615",
+        "titulo": "Monstruos"
+      },
+      {
+        "clave": "seccion-656",
+        "titulo": "Skellige"
+      },
+      {
+        "clave": "seccion-686",
+        "titulo": "Cartas neutrales"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-772",
+    "titulo": "Equipo de brujo",
+    "capitulos": [
+      {
+        "clave": "seccion-773",
+        "titulo": "Escuela de la Víbora"
+      },
+      {
+        "clave": "seccion-777",
+        "titulo": "Escuela del Grifo"
+      },
+      {
+        "clave": "seccion-785",
+        "titulo": "Escuela del Gato"
+      },
+      {
+        "clave": "seccion-793",
+        "titulo": "Escuela del Oso"
+      },
+      {
+        "clave": "seccion-801",
+        "titulo": "Escuela del Lobo"
+      },
+      {
+        "clave": "seccion-810",
+        "titulo": "Escuela de la Mantícora"
+      },
+      {
+        "clave": "seccion-825",
+        "titulo": "Escuela del Lobo Olvidado"
+      }
+    ]
+  },
+  {
+    "clave": "seccion-814",
+    "titulo": "Atlas",
+    "capitulos": [
+      {
+        "clave": "seccion-815",
+        "titulo": "Orientación y señales"
+      },
+      {
+        "clave": "seccion-816",
+        "titulo": "Huerto Blanco"
+      },
+      {
+        "clave": "seccion-817",
+        "titulo": "Wyzima"
+      },
+      {
+        "clave": "seccion-818",
+        "titulo": "Velen"
+      },
+      {
+        "clave": "seccion-819",
+        "titulo": "Novigrado y Oxenfurt"
+      },
+      {
+        "clave": "seccion-820",
+        "titulo": "Skellige"
+      },
+      {
+        "clave": "seccion-821",
+        "titulo": "Kaer Morhen"
+      },
+      {
+        "clave": "seccion-822",
+        "titulo": "Los caminos de Ofir y los Everec"
+      },
+      {
+        "clave": "seccion-823",
+        "titulo": "Toussaint"
+      },
+      {
+        "clave": "seccion-824",
+        "titulo": "Otros mundos"
+      }
+    ]
+  },
+  {
+    "clave": "sistemas",
+    "titulo": "Sistemas y mecánicas",
+    "capitulos": [
+      {
+        "clave": "seccion-5",
+        "titulo": "Antes de tomar el camino",
+        "texto": "Antes de partir, necesito detenerme. Una espada en la espalda no me prepara para lo que espera al otro lado del bosque. El trabajo empieza antes de desenvainar.\n\nObservo antes de actuar\nYo no entro en una pelea sin mirar alrededor. Busco espacio, distingo las amenazas y pienso por dónde podré salir. Si avanzo sin prestar atención, dejo que el enemigo decida cómo empieza el encuentro.\n\nConozco aquello que persigo\nNo todas las criaturas se combaten igual. Consulto el bestiario y estudio a mi adversario. No es una vergüenza detenerse a leer; lo absurdo es llevar el conocimiento conmigo y dejarlo cerrado cuando lo necesito.\n\nPreparo mis herramientas\nMis espadas, las señales y la alquimia forman parte del mismo oficio. Los aceites y las pociones pueden ayudarme, pero debo escogerlos con criterio. Antes de buscar pelea, decido qué voy a necesitar. Llevar frascos no sirve de mucho si olvido utilizarlos.\n\nElijo con cuidado\nEn el Continente encontraré decisiones con consecuencias para otros. Escucho antes de responder. No tengo una fórmula que resuelva cada dilema. No debo confundir la prisa con la certeza.\n\nMi primera tarea\nAntes de partir, reviso qué llevo, consulto lo que sé del peligro y decido cómo voy a afrontarlo. Debo preparar cada salida por mi cuenta. No siempre tendré ayuda."
+      },
+      {
+        "clave": "seccion-6",
+        "titulo": "Moverme y observar",
+        "texto": "No ganaré nada llegando deprisa al lugar equivocado. Yo prefiero ver dónde pongo los pies y saber qué ha pasado por el camino antes que yo.\n\nDomino mis pasos\nRepaso mis pasos: caminar, correr, saltar y trepar. Practico con obstáculos pequeños antes de buscar atajos entre las rocas. Miro dónde voy a caer y reconozco la salida antes de entrar en un sitio difícil. La soltura se aprende; la imprudencia no la sustituye.\n\nMiro con sentidos de brujo\nCuando busco una pista, concentro mis sentidos. Así distingo huellas, manchas y objetos que merecen una inspección. Me acerco y examino lo que encuentre. Detectar una marca no equivale a comprenderla.\n\nSigo el rastro con paciencia\nUna huella puede llevarme a otra pista. En algunas investigaciones también podré seguir olores o localizar sonidos. Si pierdo el rastro, me detengo y vuelvo al último indicio que entendía. No convierto una suposición en una certeza.\n\nEscucho y pregunto\nNo toda la información está en el suelo. Hablo con quienes puedan saber algo y leo las notas que encuentre. Después comparo sus palabras con las pruebas. Una buena pregunta puede ahorrarme una larga vuelta por el bosque.\n\nLo pongo en práctica\nEscojo un tramo tranquilo. Recorro sus obstáculos, observo el entorno y utilizo los sentidos de brujo. Si encuentro algo que pueda examinar, lo hago antes de seguir. Debo distinguir entre pasar por un lugar y reconocerlo.\n\nPrimero observo. Después decido por dónde avanzar."
+      },
+      {
+        "clave": "seccion-7",
+        "titulo": "Acero, plata y combate",
+        "texto": "Desenvainar es fácil. Saber cuándo golpear y cuándo apartarse requiere práctica. Yo no cuento los mandobles que doy; procuro que cada uno tenga sentido.\n\nEscojo la espada\nLlevo acero y plata porque no todos los enemigos son iguales. El acero me sirve contra humanos y animales corrientes; la plata, contra muchas criaturas monstruosas. He aprendido a reconocer al adversario y consulto el bestiario cuando tenga dudas.\n\nMido mis ataques\nDispongo de ataques rápidos y fuertes. Practico ambos y observo cuánto tardo en recuperar la posición. No encadeno golpes por costumbre: si el enemigo empieza a responder, pienso en defenderme antes de insistir.\n\nEsquivo con intención\nUna esquiva corta me permite apartarme sin alejarme demasiado. Rodar crea más distancia y puede ayudarme a salir del alcance de un ataque amplio. Repaso el momento de cada movimiento. Apartarme tarde no deja de ser tarde porque lo haga con entusiasmo.\n\nParadas y contraataques\nPuedo parar golpes y responder con un contraataque si ajusto el momento. Lo practico frente a un adversario armado. No supongo que cualquier ataque se puede detener: ante una amenaza que no conozco, mantengo la distancia y observo.\n\nNo me dejo rodear\nMientras miro a un enemigo, los demás siguen moviéndose. Busco espacio y evito quedar entre varios atacantes. Yo prefiero cambiar de posición a recibir por la espalda el golpe que no estaba mirando.\n\nMi práctica\nEnsayo ataques rápidos y fuertes, esquivas y volteretas durante el entrenamiento. Después combino un ataque con una salida segura. Debo controlar el ritmo antes de intentar una larga cadena de golpes."
+      },
+      {
+        "clave": "seccion-8",
+        "titulo": "Las señales de brujo",
+        "texto": "Mis espadas no son las únicas herramientas que llevo al combate. Utilizo cinco señales. Cada una resuelve problemas distintos; aprendo a escoger antes de levantar la mano.\n\nAard · Abro una oportunidad\nUna descarga de fuerza puede desequilibrar o derribar al adversario. Yo la uso para crear una abertura. También puede romper ciertos obstáculos dañados. Observo el resultado: no todos los enemigos caerán porque lo espere.\n\nIgni · Conozco el fuego\nProyecta fuego contra el enemigo y puede prenderlo. No doy por hecho que todas las criaturas arden igual. Antes de acercarme, consulto qué sé de ellas. Una llama vistosa no sustituye una elección acertada.\n\nYrden · Preparo el terreno\nTrazo una trampa mágica que ralentiza a los enemigos afectados dentro de su área. Yo procuro aprovechar ese espacio, en lugar de abandonar la trampa en cuanto la dibujo. La coloco donde pueda sacarle partido.\n\nQuen · Protejo mi posición\nCrea un escudo que absorbe una cantidad limitada de daño. Puede darme margen para reaccionar, pero no me vuelve invulnerable. Sigo moviéndome y observo cuándo desaparece la protección.\n\nAxii · Interrumpo al adversario\nInfluye en la mente de un enemigo y puede dejarlo temporalmente fuera de combate. Aprovecho ese respiro con criterio. No espero que la misma señal resuelva cualquier enfrentamiento.\n\nMi práctica\nEnsayo las cinco señales y reconozco sus efectos. Después elijo una según mi propósito: abrir una defensa, quemar, ralentizar, protegerme o interrumpir. Yo quiero saber por qué la he escogido, no solo si recuerdo su nombre."
+      },
+      {
+        "clave": "seccion-9",
+        "titulo": "Alquimia y preparación",
+        "texto": "Una bolsa de hierbas no hace a un alquimista. Yo preparo lo que necesito para el trabajo que tengo delante. Primero averiguo a qué me enfrento; después decido qué llevar.\n\nConsigo la fórmula\nPara elaborar una preparación necesito conocer su fórmula y reunir los ingredientes. Busco recetas durante mis viajes y consulto a herbolarios y alquimistas. Antes de gastar mis coronas, compruebo qué me falta y qué podré preparar.\n\nPociones · Escojo el efecto\nLas pociones ofrecen ventajas distintas. Leo su descripción y elijo la que responda a mi necesidad. También aumentan la toxicidad: no bebo una tras otra sin vigilarla. Mi resistencia tiene límites; no debo olvidarlo.\n\nAceites · Conozco al enemigo\nLos aceites se aplican a las espadas para mejorar su eficacia contra determinados tipos de adversarios. Consulto el bestiario y escojo el adecuado. No voy a untar la hoja al azar y esperar que la suerte haga mi trabajo.\n\nBombas · Preparo otra respuesta\nLas bombas amplían mis opciones en combate. Sus efectos varían, así que revisa qué hace cada una antes de equiparla. Aprendo a escoger el momento y el objetivo, en lugar de lanzarlas solo porque las llevo encima.\n\nRepongo mis reservas\nMeditar permite reponer las pociones gastadas si llevo alcohol fuerte en el inventario. Compruebo mis suministros antes de emprender otro viaje. Encontrar una fórmula útil es solo el comienzo: debo tener su preparación disponible cuando haga falta.\n\nMi práctica\nReviso una fórmula conocida y sus ingredientes. Después consulto un enemigo en el bestiario y elijo una preparación apropiada. Necesito tener claro para qué la llevo."
+      },
+      {
+        "clave": "seccion-10",
+        "titulo": "Equipo, artesanía y mejoras",
+        "texto": "Una espada brillante no me dice si está lista para trabajar. Yo reviso lo que llevo antes de confiarle mi vida. Hago lo mismo con mis hojas y mi armadura.\n\nComparo antes de cambiar\nLeo las características de cada pieza y sus requisitos. Pienso qué necesito antes de sustituir mi equipo. No compro por el aspecto ni vendo una pieza útil solo porque he encontrado otra más vistosa.\n\nBusco al artesano adecuado\nYo no forjo mis propias espadas. Para fabricar armas recurro a un herrero; para fabricar armaduras, a un armero. Compruebo también su destreza: algunos diagramas exigen un profesional más experimentado.\n\nReúno diagramas y materiales\nPara encargar una pieza necesito su diagrama, los componentes y las coronas del trabajo. Puedo encontrar diagramas durante mis viajes o comprarlos. Antes de acudir al taller, reviso la lista de materiales; un pergamino no se convierte en una espada por llevarlo encima.\n\nReparo lo que utilizo\nLas armas y las armaduras se deterioran. Reviso su estado y utilizo los servicios de un artesano o los kits de reparación adecuados. Yo prefiero ocuparme del desgaste antes de que empiece la pelea.\n\nPlaneo mis mejoras\nEl equipo de las escuelas de brujo tiene diagramas que puedo buscar durante mis viajes. Si quiero una mejora concreta, averiguo qué exige antes de gastar. Guardo mis coronas para una pieza que vaya a utilizar.\n\nMi práctica\nReviso una espada y una pieza de armadura. Compruebo sus requisitos y su estado. Después elijo un diagrama y averiguo qué materiales y qué artesano necesito. Llego al taller con el encargo claro."
+      },
+      {
+        "clave": "seccion-11",
+        "titulo": "Habilidades y mutaciones",
+        "texto": "Sobrevivir a una pelea no significa haber terminado de aprender. Yo elijo qué perfeccionar según mi manera de luchar. Necesito reconocer qué utilizo y qué estoy dejando al azar.\n\nEscojo una dirección\nLas habilidades se reparten entre combate, señales, alquimia y aptitudes generales. Antes de invertir puntos, leo sus efectos. Si recurro a la espada, mejoro aquello que acompaña mis ataques; si dependo de las señales o las pociones, pienso cómo reforzarlas.\n\nActivo lo que aprendo\nAprender una habilidad no basta: debo colocarla en una ranura de habilidad para aprovechar su efecto. Reviso mi selección cuando incorpore una nueva. Yo prefiero unas pocas herramientas bien escogidas a un conjunto que no sé utilizar.\n\nComprendo los mutágenos\nLos mutágenos colocados en sus ranuras conceden bonificaciones. Combinar uno con habilidades activas del mismo color aumenta su beneficio. Compruebo qué aporta cada combinación antes de decidirme. No confundo reunir mutágenos con sacarles partido.\n\nDistingo las mutaciones\nLas mutaciones avanzadas de Blood and Wine son un sistema distinto. Su investigación requiere puntos de habilidad y mutágenos mayores. Llegará el momento de estudiarlas; primero aprende a manejar las habilidades y los recursos que ya tengo.\n\nMejoro con un propósito\nNo compro una habilidad solo porque su nombre suene temible. Decido qué problema quiero resolver, leo la descripción y pruebo el resultado. Si mi manera de combatir no aprovecha el efecto, reviso mi elección.\n\nMi práctica\nAbro el panel de personaje. Compruebo mis habilidades activas y los mutágenos disponibles. Escojo una mejora y compruebo cómo encaja con mis ataques, mis señales o mi preparación."
+      },
+      {
+        "clave": "seccion-12",
+        "titulo": "Encargos y rastreo",
+        "texto": "Primero escucho. Hablo con quien solicita ayuda, leo el anuncio y examino el lugar antes de decidir qué criatura busco.\n\nActivo mis sentidos para localizar huellas, manchas, sonidos y objetos que pueda examinar. Me acerco a cada indicio y lo investigo; ver una marca no sustituye examinarla. Si el rastro se corta, vuelvo al último indicio y observo alrededor.\n\nLeo las cartas y notas recogidas. Algunas aportan la siguiente pista o conocimientos para el bestiario. Entonces preparo la respuesta adecuada.\n\nLa hoja empieza a trabajar cuando la investigación ha terminado."
+      },
+      {
+        "clave": "seccion-13",
+        "titulo": "Viajar con Sardinilla",
+        "texto": "Un silbido reúne nuestros caminos. Llamo a Sardinilla cuando necesito cubrir distancia, pero elijo el sendero antes de espolearla.\n\nLa silla mejora su resistencia; las anteojeras ayudan a contener su miedo y las alforjas aumentan la carga que puedo llevar. Si una amenaza la altera, puedo calmarla con Axii o desmontar antes de que me arroje.\n\nPara el agua busco una barca y tomo el timón. Vigilo los daños del casco y evito las rocas. Cuando buceo, controlo el aire y recurro a la ballesta si una criatura me alcanza bajo el agua.\n\nNi una buena montura ni una barca justifican tomar una ruta que no he observado."
+      },
+      {
+        "clave": "seccion-14",
+        "titulo": "Comercio y reparaciones",
+        "texto": "Reviso lo que llevo antes de buscar más botín. Comparo el precio de venta y conservo los materiales que necesitaré para fabricar mi equipo. Cada mercader dispone de fondos limitados; no siempre podrá comprarlo todo.\n\nLos herreros y armeros mantienen mis armas y protecciones. Fuera de los talleres uso los juegos de reparación adecuados. La piedra de afilar y la mesa del armero ofrecen mejoras temporales: no sustituyen reparar el desgaste.\n\nCambio las monedas extranjeras por coronas en el banco de Novigrado.\n\nUn cofre lleno vale poco si he gastado en objetos innecesarios el dinero de la próxima reparación."
+      },
+      {
+        "clave": "seccion-15",
+        "titulo": "Las runas de Ofir",
+        "texto": "Hearts of Stone.\n\nEn el Molino de Arriba encuentro al encantador ofiri. Para que vuelva a trabajar debo financiar sus herramientas y conseguir el jade de su encargo.\n\nLa primera inversión es de 5.000 coronas. Ampliar su taller exige otras 10.000 y después 15.000: los tres grados suman 30.000 coronas. Decido hasta dónde invertir antes de vaciar la bolsa.\n\nSus palabras rúnicas y glíficas cambian propiedades del equipo. Reviso los huecos, los materiales y el efecto antes de encargar nado. Un encantamiento no me sirve por ser caro: debe acompañar mi forma de combatir.\n\nLos pasos del encargo están desarrollados entre las secundarias de Hearts of Stone."
+      },
+      {
+        "clave": "seccion-16",
+        "titulo": "Antes de cruzar el umbral",
+        "texto": "Antes de un viaje decisivo repaso el diario. Hay encargos que dependen de personas o momentos de la historia y no esperan para siempre.\n\nLa entrada en la Isla de las Brumas es uno de esos umbrales. Atiendo el aviso, reúno a mis aliados y reviso los asuntos pendientes antes de continuar. Conservo una partida anterior si quiero recorrer después otra decisión.\n\nEn los capítulos siguientes distingo la historia principal, las secundarias y los contratos. Las expansiones llevan su propio nombre; sus caminos se consultan dentro de la categoría correspondiente.\n\nNo prometo resolver todas las vidas del mismo modo. Sí puedo recordar cuándo una decisión cierra una puerta."
+      }
+    ]
+  }
+]
