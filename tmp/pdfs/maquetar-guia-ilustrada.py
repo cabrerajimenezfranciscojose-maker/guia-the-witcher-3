@@ -301,6 +301,90 @@ class DecisionTable(Table):
             c.restoreState()
 
 
+# Cada grupo reúne todas las rutas de un mismo grado, en su orden de lectura.
+equipment_levels = {
+    773: [("Espadas de Huerto Blanco", (774,)), ("Equipo venenoso", (775, 776))],
+    777: [(778,), (779, 780), (781,), (782,), (783, 784)],
+    785: [(786, 787), (788, 789), (790,), (791,), (792,)],
+    793: [(794, 795), (796, 797), (798,), (799,), (800,)],
+    801: [(802,), (803, 804), (805, 806), (807, 808), (809,)],
+    810: [("Gran maestro", (811, 812, 813))],
+    825: [("Equipo básico", (826,)), ("Equipo magistral", (827,)), ("Gran maestro", ())],
+}
+grades = ("Equipo básico", "Equipo mejorado", "Equipo superior", "Equipo magistral", "Gran maestro")
+deck_notes = {
+    520: "Al ganar una ronda con los Reinos del Norte, robo una carta adicional.",
+    551: "Con Nilfgaard, un empate me basta para ganar la ronda.",
+    586: "Las cartas de Scoia’tael incluyen unidades que puedo desplegar en dos filas distintas.",
+    615: "Al preparar mi mazo de Monstruos, compruebo qué criaturas se despliegan juntas.",
+    656: "Reúno las cartas de Skellige en Toussaint durante Blood and Wine.",
+    686: "Las cartas neutras no forman una baraja independiente. Puedo combinarlas con distintas facciones.",
+}
+cover_style = ParagraphStyle("Portadilla", parent=title, keepWithNext=False, spaceAfter=0)
+sheet_style = ParagraphStyle("Ficha de colección", parent=heading, spaceBefore=0)
+field_style = ParagraphStyle("Campo de ficha", parent=body, fontName="LibreBaskerville-Bold",
+                             spaceBefore=5, spaceAfter=3, keepWithNext=True)
+route_style = ParagraphStyle("Ruta", parent=body, spaceAfter=4, leading=15)
+labels = {e["origen"]: e["titulo"].partition(" · ")[2] for e in order}
+
+
+def collection_cover(story, pdf, origin):
+    key = f"seccion-{origin}"
+    label, level = editorial_entries[key]
+    name = label if not level else label.partition(" · ")[2]
+    node = OrnamentalHeading(escape(name), cover_style)
+    node.guide_bookmark = (label, key, level)
+    _, height = node.wrap(pdf.width - 12, pdf.height)
+    gap = (A4[1] - height) / 2 - pdf.topMargin - 6
+    story.extend([PageBreak(), Spacer(1, gap), node])
+
+
+def collection_sheet(story, name, key):
+    caption = escape(name)
+    if " · " in name:
+        caption = caption.replace(" · ", "<br/>", 1)
+    node = OrnamentalHeading(caption, sheet_style)
+    node.guide_bookmark = (name, key, 2)
+    story.extend([PageBreak(), node])
+
+
+def card_sheet(story, origin):
+    collection_sheet(story, labels[origin], f"carta-{origin}")
+    for block in texts[origin].strip().split("\n\n"):
+        field, _, value = block.partition("\n")
+        if field in ("Facción", "Características", "Dónde obtener"):
+            story.append(OutlinedParagraph("Dónde obtenerla" if field == "Dónde obtener" else field, field_style))
+            block = value
+        story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
+    if origin - 1 in deck_notes:
+        story.append(OutlinedParagraph("Nota de la baraja" if origin != 687 else "Nota de uso", field_style))
+        story.append(OutlinedParagraph(escape(deck_notes[origin - 1]), body))
+
+
+def school_sheets(story, school):
+    for pos, group in enumerate(equipment_levels[school]):
+        grade, routes = (grades[pos], group) if isinstance(group[0], int) else group
+        name = f"{labels[school]} · {grade}"
+        collection_sheet(story, name, f"equipo-{school}-{pos}")
+        style = route_style if len(routes) > 1 else body
+        if pos == 0:
+            story.append(OutlinedParagraph(escape(texts[school].split("\n\n")[-1]), style))
+        if not routes:
+            story.append(OutlinedParagraph("Los diagramas de gran maestro se desbloquean junto con los de grado magistral al leer las notas de Osmund y Vesemir en Kaer Morhen.", body))
+            story.append(OutlinedParagraph(escape(texts[827].rsplit(". ", 1)[-1]), body))
+        for route in routes:
+            content = texts[route]
+            if route == 827:
+                content = content.rsplit(". ", 1)[0] + "."
+            if len(routes) > 1:
+                route_name = labels[route].split(": ")[-1]
+                story.append(OutlinedParagraph(escape(route_name.capitalize() if route_name in ("primera ruta", "segunda ruta", "la prisión de Jerome") else route_name), field_style))
+                if route in (812, 813):
+                    content = content.partition("\n\n")[2]
+            for paragraph in content.split("\n\n"):
+                story.append(OutlinedParagraph(escape(paragraph), style))
+
+
 def build_story(pdf, index_pages=None):
     cover_page = Spacer(1, 1)
     portrait_page = Spacer(1, 1)
@@ -311,6 +395,16 @@ def build_story(pdf, index_pages=None):
             continue
         label = entry["titulo"]
         content = texts[origin].strip()
+        if origin in (519, 772) or origin in deck_notes or origin in equipment_levels:
+            collection_cover(story, pdf, origin)
+            if origin in equipment_levels:
+                school_sheets(story, origin)
+            continue
+        if 521 <= origin <= 709:
+            card_sheet(story, origin)
+            continue
+        if 774 <= origin <= 813 or origin in (826, 827):
+            continue
         if origin == 470:
             introduction, _, characters = content.partition("\n\nPersonajes\n\n")
             append_glossary_page(story, editorial_entries["seccion-470"][0], "seccion-470", 0,
