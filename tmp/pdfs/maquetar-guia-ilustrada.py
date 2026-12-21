@@ -479,15 +479,22 @@ def build_story(pdf, index_pages=None):
             append_index_pages(story, pdf, entries, index_pages, label)
             continue
         # La página del relato inicial no lleva título.
-        section_heading = (Spacer(1, 1) if origin == 2
+        section_heading = (Spacer(1, index_specs["relato"]["separacion_superior_pt"]) if origin == 2
                            else OrnamentalHeading(escape(label), section_style))
         if editorial_entry or origin == 2:
             section_heading.guide_bookmark = editorial_bookmark(key, label, 0)
         section_start = len(story)
         story.append(section_heading)
+        section_body = body
+        if origin == 2:
+            # La página del relato comparte el fondo ornamental del índice.
+            inset = (pdf.width - 12 - index_specs["ancho_tabla_pt"]) / 2
+            section_body = ParagraphStyle("Relato ornamental", parent=body,
+                                          leftIndent=inset, rightIndent=inset,
+                                          leading=index_specs["relato"]["interlineado_pt"])
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
-                story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
+                story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), section_body))
         if 815 <= origin <= 824:
             # Mantener cada entrada del Atlas con su encabezado y sus referencias.
             story[section_start:] = [KeepTogether(story[section_start:])]
@@ -602,7 +609,7 @@ def paint_page(canvas, doc):
                          width=width, height=height)
         furniture(canvas, doc)
         return
-    if doc.page in layout.index_page_numbers:
+    if doc.page == 3 or doc.page in layout.index_page_numbers:
         canvas.drawImage(ImageReader(str(index_art)), 0, 0,
                          width=width, height=height)
         furniture(canvas, doc, center=True)
