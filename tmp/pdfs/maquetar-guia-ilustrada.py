@@ -54,6 +54,8 @@ cover_specs = read("portada-especificaciones.json")
 cover_art = root / cover_specs["imagen_completa"]
 portrait_specs = read("retrato-especificaciones.json")
 portrait_art = root / portrait_specs["imagen_completa"]
+index_specs = read("indice-especificaciones.json")
+index_art = root / index_specs["fondo"]
 def spanish_sort(name):
     text = unicodedata.normalize("NFD", name.casefold().replace("ñ", "n~"))
     return "".join(letter for letter in text if not unicodedata.combining(letter))
@@ -95,8 +97,11 @@ def background_image(path):
 
 class GuideDocument(SimpleDocTemplate):
     bookmark_pages = None
+    index_page_numbers = None
 
     def afterFlowable(self, flowable):
+        if getattr(flowable, "guide_index_page", False) and self.index_page_numbers is not None:
+            self.index_page_numbers.add(self.page)
         bookmark = getattr(flowable, "guide_bookmark", None)
         if bookmark is not None:
             title, key, level = bookmark
@@ -117,7 +122,7 @@ def document(destination):
 
 typography = read("tipografia-unificada.json")
 manuscript = root / typography["manuscrito_provisional"]
-required = {manuscript, cover_art, portrait_art}
+required = {manuscript, cover_art, portrait_art, index_art}
 missing = sorted(path for path in required if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
@@ -256,12 +261,40 @@ def index_table(pdf, entries, index_pages):
             OutlinedParagraph(f'<link href="#{key}">{escape(label)}</link>', body),
             OutlinedParagraph(f'<link href="#{key}">{folio}</link>', index_folio),
         ])
-    return Table(rows, colWidths=[pdf.width - 44, 32], hAlign="CENTER",
+    return Table(rows, colWidths=[index_specs["ancho_tabla_pt"] - 40, 40], hAlign="CENTER",
                  style=TableStyle([
                      ("LEFTPADDING", (0, 0), (-1, -1), 0),
                      ("RIGHTPADDING", (0, 0), (-1, -1), 0),
                      ("VALIGN", (0, 0), (-1, -1), "TOP"),
                  ]))
+
+
+def append_index_pages(story, pdf, entries, index_pages, label, bookmark_key=None):
+    """Mantiene texto y folios en el área central, libre de los ornamentos."""
+    pending = list(entries)
+    first = True
+    while pending:
+        if not first:
+            story.append(PageBreak())
+        story.append(Spacer(1, index_specs["separacion_superior_pt"]))
+        # El fondo aporta su propio ornamento: no superponer la cabecera a sangre.
+        node = OutlinedParagraph(escape(label), title)
+        node.guide_index_page = True
+        if first and bookmark_key is not None:
+            node.guide_bookmark = editorial_bookmark(bookmark_key, label, 0)
+        story.append(node)
+        count = 0
+        for size in range(1, len(pending) + 1):
+            candidate = index_table(pdf, pending[:size], index_pages)
+            _, height = candidate.wrap(pdf.width - 12, pdf.height)
+            if height > index_specs["alto_maximo_tabla_pt"]:
+                break
+            count = size
+        if count == 0:
+            raise ValueError("Una entrada del índice no cabe en la zona de lectura.")
+        story.append(index_table(pdf, pending[:count], index_pages))
+        pending = pending[count:]
+        first = False
 
 
 class DecisionTable(Table):
@@ -441,6 +474,10 @@ def build_story(pdf, index_pages=None):
             story.append(PageBreak())
         region_heading = bool(re.match(r"^\d+\.\d+ · ", label))
         section_style = title if part_opening or origin == 3 else subtitle if region_heading or not mission else heading
+        if origin == 3:
+            entries = part_entries + [("indice-capitulos", "Índice de capítulos")]
+            append_index_pages(story, pdf, entries, index_pages, label)
+            continue
         # La página del relato inicial no lleva título.
         section_heading = (Spacer(1, 1) if origin == 2
                            else OrnamentalHeading(escape(label), section_style))
@@ -448,10 +485,6 @@ def build_story(pdf, index_pages=None):
             section_heading.guide_bookmark = editorial_bookmark(key, label, 0)
         section_start = len(story)
         story.append(section_heading)
-        if origin == 3:
-            entries = part_entries + [("indice-capitulos", "Índice de capítulos")]
-            story.append(index_table(pdf, entries, index_pages))
-            continue
         for block in re.split(r"\n\s*\n", content):
             if block.strip():
                 story.append(OutlinedParagraph(escape(block).replace("\n", "<br/>"), body))
@@ -495,21 +528,21 @@ def build_story(pdf, index_pages=None):
         key = chapter["clave"]
         append_glossary_page(story, editorial_entries[key][0], key, 1, chapter["texto"])
 
-    append_glossary_page(story, "Índice de capítulos", "indice-capitulos", 0)
+    story.append(PageBreak())
+    entries = []
     for part, entry in zip(parts, part_entries):
-        entries = [entry]
+        entries.append(entry)
         for chapter in part["capitulos"]:
             key = chapter["clave"]
             entries.append((key, editorial_entries[key][0]))
-        story.append(index_table(pdf, entries, index_pages))
-        story.append(Spacer(1, 9))
+    append_index_pages(story, pdf, entries, index_pages, "Índice de capítulos", "indice-capitulos")
     return story
 
 
 running_header = ""  # Modelo de página 9: sin encabezado
 
 
-def furniture(canvas, document):
+def furniture(canvas, document, center=False):
     width, height = A4
     folio = str(document.page)
     # Únicamente el folio, sin cabecera repetida, línea ni nombre de la guía.
@@ -518,7 +551,9 @@ def furniture(canvas, document):
     canvas.setStrokeColor(white)
     canvas.setLineJoin(1)
     canvas.setLineWidth(0.28)
-    text = canvas.beginText(width - document.rightMargin - canvas.stringWidth(folio, "Cinzel", sizes["folio"]), 31)
+    folio_width = canvas.stringWidth(folio, "Cinzel", sizes["folio"])
+    x = (width - folio_width) / 2 if center else width - document.rightMargin - folio_width
+    text = canvas.beginText(x, 31)
     text.setFont("Cinzel", sizes["folio"])
     text.setTextRenderMode(2)
     text.textOut(folio)
@@ -528,6 +563,7 @@ def furniture(canvas, document):
 # Primera pasada para calcular los folios de los destinos del índice.
 layout = document(BytesIO())
 layout.bookmark_pages = {}
+layout.index_page_numbers = set()
 layout.build(build_story(layout))
 expected_destinations = [
     key
@@ -566,6 +602,11 @@ def paint_page(canvas, doc):
                          width=width, height=height)
         furniture(canvas, doc)
         return
+    if doc.page in layout.index_page_numbers:
+        canvas.drawImage(ImageReader(str(index_art)), 0, 0,
+                         width=width, height=height)
+        furniture(canvas, doc, center=True)
+        return
     # El mismo pergamino a sangre en las demás páginas.
     image, image_width, image_height = background_image(manuscript)
     canvas.saveState()
@@ -576,5 +617,8 @@ def paint_page(canvas, doc):
     furniture(canvas, doc)
 
 pdf = document(str(output))
+pdf.index_page_numbers = set()
 pdf.build(build_story(pdf, layout.bookmark_pages), onFirstPage=paint_page, onLaterPages=paint_page)
+if pdf.index_page_numbers != layout.index_page_numbers:
+    raise ValueError("La paginación del índice cambió entre las dos pasadas de maquetación.")
 print(output)
