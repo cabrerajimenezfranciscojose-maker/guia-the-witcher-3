@@ -1,6 +1,6 @@
 # The Witcher 3 · El diario de Geralt
 
-Guía en español del juego base, *Hearts of Stone* y *Blood and Wine*. La edición actual usa el pergamino a página completa al 80 % de opacidad, texto rojo con contorno blanco, el ornamento de lobo y el logotipo de portada.
+Guía en español del juego base, *Hearts of Stone* y *Blood and Wine*. La edición actual usa una portada ilustrada completa de El diario de Geralt y, en las páginas interiores, pergamino a página completa al 80 % de opacidad, texto rojo con contorno blanco y el ornamento de lobo.
 
 ## Descargar el PDF
 

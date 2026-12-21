@@ -51,7 +51,7 @@ if len(part_entries) != 9 or len(chapter_entries) != 72 or len(editorial_entries
     raise ValueError("La estructura editorial requiere 9 partes y 72 capítulos con destinos únicos.")
 decisions = read("recuadros-decisiones.json")
 cover_specs = read("portada-especificaciones.json")
-cover_logo = root / cover_specs["logotipo"]
+cover_art = root / cover_specs["imagen_completa"]
 def spanish_sort(name):
     text = unicodedata.normalize("NFD", name.casefold().replace("ñ", "n~"))
     return "".join(letter for letter in text if not unicodedata.combining(letter))
@@ -115,7 +115,7 @@ def document(destination):
 
 typography = read("tipografia-unificada.json")
 manuscript = root / typography["manuscrito_provisional"]
-required = {manuscript, cover_logo}
+required = {manuscript, cover_art}
 missing = sorted(path for path in required if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
@@ -540,38 +540,20 @@ if editorial_folios != sorted(editorial_folios):
     raise ValueError("El orden de destinos del índice difiere del orden del PDF.")
 
 def paint_page(canvas, doc):
-    # El mismo pergamino a sangre en toda la guía, incluso en páginas de continuación.
-    image, image_width, image_height = background_image(manuscript)
     width, height = A4
+    if doc.page == 1:
+        # Portada completa aprobada por el autor: sin recortes, velos,
+        # logotipos, textos ni folios adicionales. Conserva el formato A4.
+        canvas.drawImage(ImageReader(str(cover_art)), 0, 0,
+                         width=width, height=height)
+        return
+    # El mismo pergamino a sangre en las demás páginas.
+    image, image_width, image_height = background_image(manuscript)
     canvas.saveState()
     canvas.setFillAlpha(0.80)
     canvas.drawImage(image, (width - image_width) / 2, (height - image_height) / 2,
                      width=image_width, height=image_height)
     canvas.restoreState()
-    if doc.page == 1:
-        width, height = A4
-        logo = ImageReader(str(cover_logo))
-        logo_width, logo_height = logo.getSize()
-        draw_width = width * 0.68
-        draw_height = draw_width * logo_height / logo_width
-        canvas.drawImage(logo, (width - draw_width) / 2, height * 0.96 - draw_height,
-                         width=draw_width, height=draw_height, mask="auto")
-        # El título de la guía completa la portada, sin alterar el logotipo original.
-        cover_subtitle = cover_specs["titulo_inferior"]
-        canvas.saveState()
-        canvas.setFillColor(red)
-        canvas.setStrokeColor(white)
-        canvas.setLineJoin(1)
-        canvas.setLineWidth(0.45)
-        size = sizes["titulo_principal"]
-        subtitle_y = height * 0.96 - draw_height - 25
-        subtitle_x = (width - canvas.stringWidth(cover_subtitle, "Cinzel", size)) / 2
-        text = canvas.beginText(subtitle_x, subtitle_y)
-        text.setFont("Cinzel", size)
-        text.setTextRenderMode(2)
-        text.textOut(cover_subtitle)
-        canvas.drawText(text)
-        canvas.restoreState()
     furniture(canvas, doc)
 
 pdf = document(str(output))
