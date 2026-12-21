@@ -52,6 +52,8 @@ if len(part_entries) != 9 or len(chapter_entries) != 72 or len(editorial_entries
 decisions = read("recuadros-decisiones.json")
 cover_specs = read("portada-especificaciones.json")
 cover_art = root / cover_specs["imagen_completa"]
+portrait_specs = read("retrato-especificaciones.json")
+portrait_art = root / portrait_specs["imagen_completa"]
 def spanish_sort(name):
     text = unicodedata.normalize("NFD", name.casefold().replace("ñ", "n~"))
     return "".join(letter for letter in text if not unicodedata.combining(letter))
@@ -115,7 +117,7 @@ def document(destination):
 
 typography = read("tipografia-unificada.json")
 manuscript = root / typography["manuscrito_provisional"]
-required = {manuscript, cover_art}
+required = {manuscript, cover_art, portrait_art}
 missing = sorted(path for path in required if not path.is_file())
 if missing:
     parser.exit(1, "Faltan ilustraciones registradas en GitHub:\n" + "\n".join(str(path) for path in missing) + "\n")
@@ -557,6 +559,12 @@ def paint_page(canvas, doc):
         canvas.drawImage(reader, -left * sx, -(ih - bottom) * sy,
                          width=iw * sx, height=ih * sy)
         canvas.restoreState()
+        return
+    if doc.page == 2:
+        # Retrato colectivo a página completa, sin recortes ni velo.
+        canvas.drawImage(ImageReader(str(portrait_art)), 0, 0,
+                         width=width, height=height)
+        furniture(canvas, doc)
         return
     # El mismo pergamino a sangre en las demás páginas.
     image, image_width, image_height = background_image(manuscript)
