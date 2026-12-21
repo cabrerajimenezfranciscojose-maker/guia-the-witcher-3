@@ -542,10 +542,21 @@ if editorial_folios != sorted(editorial_folios):
 def paint_page(canvas, doc):
     width, height = A4
     if doc.page == 1:
-        # Portada completa aprobada por el autor: sin recortes, velos,
-        # logotipos, textos ni folios adicionales. Conserva el formato A4.
-        canvas.drawImage(ImageReader(str(cover_art)), 0, 0,
-                         width=width, height=height)
+        # El marco ornamental delimita la página A4. Recortar únicamente
+        # el pergamino exterior durante la maquetación, sin alterar el original.
+        reader = ImageReader(str(cover_art))
+        iw, ih = reader.getSize()
+        left, top, right, bottom = cover_specs["recorte_marco_px"]
+        if not (0 <= left < right <= iw and 0 <= top < bottom <= ih):
+            raise ValueError("El recorte de la portada queda fuera de la imagen.")
+        sx, sy = width / (right - left), height / (bottom - top)
+        canvas.saveState()
+        clip = canvas.beginPath()
+        clip.rect(0, 0, width, height)
+        canvas.clipPath(clip, stroke=0, fill=0)
+        canvas.drawImage(reader, -left * sx, -(ih - bottom) * sy,
+                         width=iw * sx, height=ih * sy)
+        canvas.restoreState()
         return
     # El mismo pergamino a sangre en las demás páginas.
     image, image_width, image_height = background_image(manuscript)

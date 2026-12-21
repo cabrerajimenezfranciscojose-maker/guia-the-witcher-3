@@ -1,5 +1,12 @@
 {
   "logotipo": "edicion-blanca/color/logotipo-remastered-oficial.png",
   "titulo_inferior": "El diario de Geralt",
-  "imagen_completa": "edicion-blanca/color/portada-el-diario-de-geralt.webp"
+  "imagen_completa": "edicion-blanca/color/portada-el-diario-de-geralt.webp",
+  "recorte_marco_px": [
+    23,
+    23,
+    1129,
+    1514
+  ],
+  "criterio_marco": "El marco ornamental delimita el formato A4; solo se recorta el pergamino exterior, manteniendo las cuatro esquinas completas."
 }
