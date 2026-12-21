@@ -8,5 +8,6 @@
   "criterio": "Pergamino A4 a sangre, ornamentos sepia intensos y centro claro. Mantener el fondo a intensidad original; texto y folio dentro de las zonas despejadas.",
   "ancho_tabla_pt": 390,
   "separacion_superior_pt": 18,
-  "alto_maximo_tabla_pt": 550
+  "alto_maximo_tabla_pt": 550,
+  "enlaces_interactivos": false
 }

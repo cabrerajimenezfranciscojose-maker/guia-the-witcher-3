@@ -258,8 +258,8 @@ def index_table(pdf, entries, index_pages):
     for key, label in entries:
         folio = index_pages[key] if index_pages is not None else "0"
         rows.append([
-            OutlinedParagraph(f'<link href="#{key}">{escape(label)}</link>', body),
-            OutlinedParagraph(f'<link href="#{key}">{folio}</link>', index_folio),
+            OutlinedParagraph(escape(label), body),
+            OutlinedParagraph(str(folio), index_folio),
         ])
     return Table(rows, colWidths=[index_specs["ancho_tabla_pt"] - 40, 40], hAlign="CENTER",
                  style=TableStyle([
